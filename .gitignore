@@ -1,0 +1,43 @@
+# Export allowlist: ignore everything else at the repository root.
+/*
+!/.gitignore
+!/LICENSE
+
+# Current analysis notebooks only; archives and generated assets stay local.
+!/analysis/
+/analysis/*
+!/analysis/*.ipynb
+
+# Current model inputs, including their calibration notebooks and sources.
+!/inputs/
+/inputs/*
+!/inputs/v2/
+!/inputs/v2/**
+
+# Current model outputs.
+!/outputs/
+!/outputs/**
+
+# English manuscript PDF only.
+!/main_v2_en.pdf
+
+# Notebook checkpoints and Python caches are not source data.
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+
+# Runtime dependencies of the exported analysis notebooks.
+!/analysis/methodology_audit.py
+!/analysis/transition_results.py
+!/analysis/power_figures.py
+!/analysis/enduse_figures.py
+!/analysis/summary_figures.py
+!/analysis/minimum_comparison.py
+!/analysis/paper_results.py
+!/analysis/paper_figures.py
+!/analysis/execute_notebook.py
+!/analysis/requirements.txt
+!/analysis/paper_assets/
+/analysis/paper_assets/*
+!/analysis/paper_assets/palettes.json
+!/analysis/paper_assets/geography.json

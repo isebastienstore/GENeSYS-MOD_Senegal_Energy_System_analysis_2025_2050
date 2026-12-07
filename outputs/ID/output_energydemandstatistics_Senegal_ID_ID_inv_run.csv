@@ -1,0 +1,2872 @@
+Type,Sector,Region,Fuel,Year,Value
+Final Energy Demand [TWh],Power,Dakar,Oil,2025,9.185744843809521
+Final Energy Demand [TWh],Power,Dakar,Oil,2030,4.735952520613848
+Final Energy Demand [TWh],Power,Dakar,Gas_Natural,2030,2.5430841015439833
+Final Energy Demand [TWh],Power,Dakar,Gas_Natural,2035,4.876896319209498
+Final Energy Demand [TWh],Power,Dakar,Gas_Natural,2040,5.842294594880044
+Final Energy Demand [TWh],Power,Dakar,Gas_Natural,2045,6.9116615859099575
+Final Energy Demand [TWh],Power,Dakar,Gas_Natural,2050,7.755847708181041
+Final Energy Demand [TWh],Power,Dakar,Hardcoal,2025,1.5310046198974732
+Final Energy Demand [TWh],Power,Dakar,Gas_Bio,2050,0.19430970585397397
+Final Energy Demand [TWh],Power,Thies,Oil,2025,2.905926362113116
+Final Energy Demand [TWh],Power,Thies,Oil,2030,1.8654113728642874
+Final Energy Demand [TWh],Power,Thies,Gas_Natural,2030,2.543084101543982
+Final Energy Demand [TWh],Power,Thies,Gas_Natural,2035,4.876896319209499
+Final Energy Demand [TWh],Power,Thies,Gas_Natural,2040,5.842294594879904
+Final Energy Demand [TWh],Power,Thies,Gas_Natural,2045,6.911661585909962
+Final Energy Demand [TWh],Power,Thies,Gas_Natural,2050,7.802546225234646
+Final Energy Demand [TWh],Power,Thies,Hardcoal,2025,5.880333219444445e-10
+Final Energy Demand [TWh],Power,Thies,Hardcoal,2030,2.2597557714045895e-9
+Final Energy Demand [TWh],Power,Thies,Hardcoal,2035,7.37751437458959e-9
+Final Energy Demand [TWh],Power,Thies,Hardcoal,2040,2.2762478691716757e-8
+Final Energy Demand [TWh],Power,Thies,Hardcoal,2045,2.4096385732975204e-9
+Final Energy Demand [TWh],Power,Thies,Gas_Bio,2050,0.14761118880033794
+Final Energy Demand [TWh],Power,LS,Gas_Natural,2030,1.8649283411322537
+Final Energy Demand [TWh],Power,LS,Gas_Natural,2035,3.5763906340869585
+Final Energy Demand [TWh],Power,LS,Gas_Natural,2040,4.284349369599502
+Final Energy Demand [TWh],Power,LS,Gas_Natural,2045,5.068551829667307
+Final Energy Demand [TWh],Power,LS,Gas_Natural,2050,5.611990139409503
+Final Energy Demand [TWh],Power,LS,Gas_Bio,2040,-2.090528582178953e-11
+Final Energy Demand [TWh],Power,LS,Gas_Bio,2050,0.21812529754948012
+Final Energy Demand [TWh],Power,FKK,Oil,2025,1.1810894021381322
+Final Energy Demand [TWh],Power,FKK,Hardcoal,2030,2.240905779424406e-9
+Final Energy Demand [TWh],Power,ZS,Oil,2025,0.00821034123692308
+Final Energy Demand [TWh],Power,ZS,Oil,2030,0.003480954843520113
+Final Energy Demand [TWh],Power,ZS,Hardcoal,2030,2.202866659931701e-9
+Final Energy Demand [TWh],Power,MTKK,Oil,2025,0.00948978607967693
+Final Energy Demand [TWh],Power,MTKK,Oil,2030,0.004023403639968664
+Final Energy Demand [TWh],Power,MTKK,Gas_Natural,2045,8.027158768814319e-11
+Final Energy Demand [TWh],Power,MTKK,Hardcoal,2030,2.3057570867718137e-9
+Final Energy Demand [TWh],Power,MTKK,Gas_Bio,2045,-8.027158768814319e-11
+Final Energy Demand [TWh],Industry,Dakar,Oil,2025,0.6101198129432216
+Final Energy Demand [TWh],Industry,Dakar,Oil,2035,8.327414543306155e-10
+Final Energy Demand [TWh],Industry,Dakar,Gas_Natural,2030,0.5127305441413637
+Final Energy Demand [TWh],Industry,Dakar,Gas_Natural,2035,0.5779814493841255
+Final Energy Demand [TWh],Industry,Dakar,Gas_Natural,2040,0.6277505948964202
+Final Energy Demand [TWh],Industry,Dakar,Gas_Natural,2045,0.8074030738638764
+Final Energy Demand [TWh],Industry,Dakar,Gas_Natural,2050,0.20323740202042645
+Final Energy Demand [TWh],Industry,Dakar,Hardcoal,2025,1.8875351095062338
+Final Energy Demand [TWh],Industry,Dakar,Hardcoal,2030,2.3786279592362303
+Final Energy Demand [TWh],Industry,Dakar,Hardcoal,2035,2.6522686142945364
+Final Energy Demand [TWh],Industry,Dakar,Hardcoal,2040,2.561012405444126
+Final Energy Demand [TWh],Industry,Dakar,Hardcoal,2045,2.004310841888684
+Final Energy Demand [TWh],Industry,Dakar,Hardcoal,2050,0.9441052121172675
+Final Energy Demand [TWh],Industry,Dakar,Biomass,2025,0.2611487928764991
+Final Energy Demand [TWh],Industry,Dakar,Biomass,2030,0.6586833276553269
+Final Energy Demand [TWh],Industry,Dakar,Biomass,2035,0.9533333333333308
+Final Energy Demand [TWh],Industry,Dakar,Biomass,2040,0.9766666666666677
+Final Energy Demand [TWh],Industry,Dakar,Biomass,2045,0.998888888888894
+Final Energy Demand [TWh],Industry,Dakar,Biomass,2050,1.0233333333333337
+Final Energy Demand [TWh],Industry,Dakar,Power,2025,1.6630851380670557
+Final Energy Demand [TWh],Industry,Dakar,Power,2030,1.8516917103498858
+Final Energy Demand [TWh],Industry,Dakar,Power,2035,1.8929670265703176
+Final Energy Demand [TWh],Industry,Dakar,Power,2040,2.183304129060945
+Final Energy Demand [TWh],Industry,Dakar,Power,2045,2.245479242311491
+Final Energy Demand [TWh],Industry,Dakar,Power,2050,3.41506512099506
+Final Energy Demand [TWh],Industry,Dakar,Gas_Bio,2050,0.36124584970158197
+Final Energy Demand [TWh],Industry,Diourbel,Oil,2025,0.0638249257350585
+Final Energy Demand [TWh],Industry,Diourbel,Oil,2030,5.600087727199008e-6
+Final Energy Demand [TWh],Industry,Diourbel,Oil,2035,2.2688655924494363e-5
+Final Energy Demand [TWh],Industry,Diourbel,Oil,2040,8.965865897655022e-5
+Final Energy Demand [TWh],Industry,Diourbel,Oil,2045,0.0002782265974444194
+Final Energy Demand [TWh],Industry,Diourbel,Gas_Natural,2030,0.06204431133041113
+Final Energy Demand [TWh],Industry,Diourbel,Gas_Natural,2035,0.100756563575158
+Final Energy Demand [TWh],Industry,Diourbel,Gas_Natural,2040,0.017005860722846076
+Final Energy Demand [TWh],Industry,Diourbel,Gas_Natural,2045,0.010503784856568646
+Final Energy Demand [TWh],Industry,Diourbel,Biomass,2025,0.0273189002513086
+Final Energy Demand [TWh],Industry,Diourbel,Biomass,2030,0.07782894932744688
+Final Energy Demand [TWh],Industry,Diourbel,Biomass,2035,0.16821413474916838
+Final Energy Demand [TWh],Industry,Diourbel,Biomass,2040,0.48352709314563824
+Final Energy Demand [TWh],Industry,Diourbel,Biomass,2045,0.7576129244840115
+Final Energy Demand [TWh],Industry,Diourbel,Biomass,2050,1.0296110049793987
+Final Energy Demand [TWh],Industry,Diourbel,Power,2025,0.17397613251757763
+Final Energy Demand [TWh],Industry,Diourbel,Power,2030,0.24882435945157497
+Final Energy Demand [TWh],Industry,Diourbel,Power,2035,0.4365963146297719
+Final Energy Demand [TWh],Industry,Diourbel,Power,2040,0.7224521958168437
+Final Energy Demand [TWh],Industry,Diourbel,Power,2045,1.19963053058823
+Final Energy Demand [TWh],Industry,Diourbel,Power,2050,1.8489221132216567
+Final Energy Demand [TWh],Industry,Diourbel,Gas_Bio,2050,0.015683495594540766
+Final Energy Demand [TWh],Industry,Thies,H2,2045,-4.499845587377539e-14
+Final Energy Demand [TWh],Industry,Thies,Oil,2025,0.12243469030717674
+Final Energy Demand [TWh],Industry,Thies,Oil,2030,1.9616766116525295e-5
+Final Energy Demand [TWh],Industry,Thies,Oil,2035,9.052974473215291e-5
+Final Energy Demand [TWh],Industry,Thies,Oil,2040,0.0003895751068257863
+Final Energy Demand [TWh],Industry,Thies,Oil,2045,0.0012840983612820399
+Final Energy Demand [TWh],Industry,Thies,Gas_Natural,2030,0.12814957388570267
+Final Energy Demand [TWh],Industry,Thies,Gas_Natural,2035,0.23703448579007633
+Final Energy Demand [TWh],Industry,Thies,Gas_Natural,2040,0.16993281063894455
+Final Energy Demand [TWh],Industry,Thies,Gas_Natural,2045,1.0566543016745173
+Final Energy Demand [TWh],Industry,Thies,Gas_Natural,2050,0.4775019388021091
+Final Energy Demand [TWh],Industry,Thies,Hardcoal,2025,3.5054223462258705
+Final Energy Demand [TWh],Industry,Thies,Hardcoal,2030,4.612879989760835
+Final Energy Demand [TWh],Industry,Thies,Hardcoal,2035,5.846823721980589
+Final Energy Demand [TWh],Industry,Thies,Hardcoal,2040,6.420981895316545
+Final Energy Demand [TWh],Industry,Thies,Hardcoal,2045,4.140310423909954
+Final Energy Demand [TWh],Industry,Thies,Hardcoal,2050,2.1588964834299826
+Final Energy Demand [TWh],Industry,Thies,Biomass,2025,0.052405561828398936
+Final Energy Demand [TWh],Industry,Thies,Biomass,2030,0.15887670291914527
+Final Energy Demand [TWh],Industry,Thies,Biomass,2035,0.38948577886001345
+Final Energy Demand [TWh],Industry,Thies,Biomass,2040,1.2458761791396908
+Final Energy Demand [TWh],Industry,Thies,Biomass,2045,1.802650267756033
+Final Energy Demand [TWh],Industry,Thies,Biomass,2050,2.2722222222222244
+Final Energy Demand [TWh],Industry,Thies,Power,2025,0.3337366030639904
+Final Energy Demand [TWh],Industry,Thies,Power,2030,0.42836506366281607
+Final Energy Demand [TWh],Industry,Thies,Power,2035,0.5957093463160077
+Final Energy Demand [TWh],Industry,Thies,Power,2040,1.28618565347615
+Final Energy Demand [TWh],Industry,Thies,Power,2045,3.6301885229762467
+Final Energy Demand [TWh],Industry,Thies,Power,2050,8.021055004176572
+Final Energy Demand [TWh],Industry,Thies,Gas_Bio,2050,0.11905547786632881
+Final Energy Demand [TWh],Industry,LS,H2,2035,2.1509587999431728e-10
+Final Energy Demand [TWh],Industry,LS,H2,2050,0.015602048703325235
+Final Energy Demand [TWh],Industry,LS,Oil,2025,0.06298725736173659
+Final Energy Demand [TWh],Industry,LS,Gas_Natural,2030,0.061369653153125
+Final Energy Demand [TWh],Industry,LS,Gas_Natural,2035,0.10010071818145434
+Final Energy Demand [TWh],Industry,LS,Gas_Natural,2040,0.01290597039834236
+Final Energy Demand [TWh],Industry,LS,Gas_Natural,2045,0.007214608090138638
+Final Energy Demand [TWh],Industry,LS,Gas_Natural,2050,0.00225794385493326
+Final Energy Demand [TWh],Industry,LS,Hardcoal,2025,6.089486299999999e-10
+Final Energy Demand [TWh],Industry,LS,Hardcoal,2035,6.147133247213057e-9
+Final Energy Demand [TWh],Industry,LS,Hardcoal,2040,8.259494800261912e-9
+Final Energy Demand [TWh],Industry,LS,Hardcoal,2045,1.5209888590700792e-8
+Final Energy Demand [TWh],Industry,LS,Hardcoal,2050,6.58075132798825e-9
+Final Energy Demand [TWh],Industry,LS,Biomass,2025,0.02696035414301458
+Final Energy Demand [TWh],Industry,LS,Biomass,2030,0.07886001271419633
+Final Energy Demand [TWh],Industry,LS,Biomass,2035,0.1733810620192387
+Final Energy Demand [TWh],Industry,LS,Biomass,2040,0.4970377380314653
+Final Energy Demand [TWh],Industry,LS,Biomass,2045,0.7235130207477051
+Final Energy Demand [TWh],Industry,LS,Biomass,2050,0.968094914320476
+Final Energy Demand [TWh],Industry,LS,Power,2025,0.17169278713854175
+Final Energy Demand [TWh],Industry,LS,Power,2030,0.26654999446923466
+Final Energy Demand [TWh],Industry,LS,Power,2035,0.5314828611351269
+Final Energy Demand [TWh],Industry,LS,Power,2040,0.9479652939532818
+Final Energy Demand [TWh],Industry,LS,Power,2045,1.6766659900839298
+Final Energy Demand [TWh],Industry,LS,Power,2050,2.6022184904513326
+Final Energy Demand [TWh],Industry,LS,Gas_Bio,2025,6.496349797222223e-10
+Final Energy Demand [TWh],Industry,LS,Gas_Bio,2040,2.0905285821789535e-11
+Final Energy Demand [TWh],Industry,LS,Gas_Bio,2045,8.872979165301168e-12
+Final Energy Demand [TWh],Industry,LS,Gas_Bio,2050,0.004096924672742004
+Final Energy Demand [TWh],Industry,FKK,Oil,2025,0.06817539696424765
+Final Energy Demand [TWh],Industry,FKK,Gas_Natural,2030,0.03999139968172425
+Final Energy Demand [TWh],Industry,FKK,Gas_Natural,2035,0.05940496865703275
+Final Energy Demand [TWh],Industry,FKK,Gas_Natural,2040,0.010303689211174338
+Final Energy Demand [TWh],Industry,FKK,Gas_Natural,2045,0.004520901561565033
+Final Energy Demand [TWh],Industry,FKK,Biomass,2025,0.029181026813738728
+Final Energy Demand [TWh],Industry,FKK,Biomass,2030,0.10993861186441554
+Final Energy Demand [TWh],Industry,FKK,Biomass,2035,0.20525496426695192
+Final Energy Demand [TWh],Industry,FKK,Biomass,2040,0.43632447103460903
+Final Energy Demand [TWh],Industry,FKK,Biomass,2045,0.6795690394627146
+Final Energy Demand [TWh],Industry,FKK,Biomass,2050,0.8921968907588441
+Final Energy Demand [TWh],Industry,FKK,Power,2025,0.18583479354015628
+Final Energy Demand [TWh],Industry,FKK,Power,2030,0.26362196482230604
+Final Energy Demand [TWh],Industry,FKK,Power,2035,0.46263273727617715
+Final Energy Demand [TWh],Industry,FKK,Power,2040,0.7741179660068596
+Final Energy Demand [TWh],Industry,FKK,Power,2045,1.2605484377021807
+Final Energy Demand [TWh],Industry,FKK,Power,2050,1.9431288541601683
+Final Energy Demand [TWh],Industry,FKK,Gas_Bio,2050,0.006441451399156694
+Final Energy Demand [TWh],Industry,ZS,Oil,2025,0.022887261683994388
+Final Energy Demand [TWh],Industry,ZS,Gas_Natural,2030,0.02578777958187932
+Final Energy Demand [TWh],Industry,ZS,Gas_Natural,2035,0.05309011922752075
+Final Energy Demand [TWh],Industry,ZS,Gas_Natural,2040,0.007408463576849483
+Final Energy Demand [TWh],Industry,ZS,Gas_Natural,2045,0.0031025224136506037
+Final Energy Demand [TWh],Industry,ZS,Biomass,2025,0.00979640495887303
+Final Energy Demand [TWh],Industry,ZS,Biomass,2030,0.03328747274923145
+Final Energy Demand [TWh],Industry,ZS,Biomass,2035,0.09176468819864439
+Final Energy Demand [TWh],Industry,ZS,Biomass,2040,0.302646355445923
+Final Energy Demand [TWh],Industry,ZS,Biomass,2045,0.5540084749667872
+Final Energy Demand [TWh],Industry,ZS,Biomass,2050,0.7945440816145856
+Final Energy Demand [TWh],Industry,ZS,Power,2025,0.06238686885791208
+Final Energy Demand [TWh],Industry,ZS,Power,2030,0.09954462401961227
+Final Energy Demand [TWh],Industry,ZS,Power,2035,0.20178569439006364
+Final Energy Demand [TWh],Industry,ZS,Power,2040,0.35838887334282027
+Final Energy Demand [TWh],Industry,ZS,Power,2045,0.6010004850377386
+Final Energy Demand [TWh],Industry,ZS,Power,2050,0.9581236093015534
+Final Energy Demand [TWh],Industry,ZS,Gas_Bio,2050,0.004759328985932327
+Final Energy Demand [TWh],Industry,MTKK,H2,2035,1.0683245642783054e-13
+Final Energy Demand [TWh],Industry,MTKK,H2,2040,0.024031429095192715
+Final Energy Demand [TWh],Industry,MTKK,H2,2045,0.08423190777251573
+Final Energy Demand [TWh],Industry,MTKK,H2,2050,0.3691534775986505
+Final Energy Demand [TWh],Industry,MTKK,Oil,2025,0.2012025389598841
+Final Energy Demand [TWh],Industry,MTKK,Gas_Natural,2030,0.15297302276479374
+Final Energy Demand [TWh],Industry,MTKK,Gas_Natural,2035,0.21400052585618276
+Final Energy Demand [TWh],Industry,MTKK,Gas_Natural,2040,0.040171376627182474
+Final Energy Demand [TWh],Industry,MTKK,Gas_Natural,2045,0.018830549847008167
+Final Energy Demand [TWh],Industry,MTKK,Hardcoal,2025,6.089486299999999e-10
+Final Energy Demand [TWh],Industry,MTKK,Hardcoal,2030,3.866286054696984e-9
+Final Energy Demand [TWh],Industry,MTKK,Hardcoal,2035,5.860515786082828e-9
+Final Energy Demand [TWh],Industry,MTKK,Hardcoal,2040,1.0398008185203286e-8
+Final Energy Demand [TWh],Industry,MTKK,Hardcoal,2045,1.432400691431536e-8
+Final Energy Demand [TWh],Industry,MTKK,Hardcoal,2050,2.20425058423852e-8
+Final Energy Demand [TWh],Industry,MTKK,Biomass,2025,0.08612046201153346
+Final Energy Demand [TWh],Industry,MTKK,Biomass,2030,0.26459982125447673
+Final Energy Demand [TWh],Industry,MTKK,Biomass,2035,0.47092742501873486
+Final Energy Demand [TWh],Industry,MTKK,Biomass,2040,1.069197387796812
+Final Energy Demand [TWh],Industry,MTKK,Biomass,2045,1.5414541423493318
+Final Energy Demand [TWh],Industry,MTKK,Biomass,2050,2.8966666666666665
+Final Energy Demand [TWh],Industry,MTKK,Power,2025,0.5484446575142451
+Final Energy Demand [TWh],Industry,MTKK,Power,2030,0.7795935135270835
+Final Energy Demand [TWh],Industry,MTKK,Power,2035,1.3709116846199418
+Final Energy Demand [TWh],Industry,MTKK,Power,2040,2.277662195295317
+Final Energy Demand [TWh],Industry,MTKK,Power,2045,3.715734424818772
+Final Energy Demand [TWh],Industry,MTKK,Power,2050,4.756775569104145
+Final Energy Demand [TWh],Industry,MTKK,Gas_Bio,2025,6.496349797222223e-10
+Final Energy Demand [TWh],Industry,MTKK,Gas_Bio,2045,8.027158768814316e-11
+Final Energy Demand [TWh],Industry,MTKK,Gas_Bio,2050,0.2350393732833606
+Final Energy Demand [TWh],Buildings,LS,Power,2025,4.443532463888889e-10
+Final Energy Demand [TWh],Transportation,Dakar,H2,2040,0.013670214087708719
+Final Energy Demand [TWh],Transportation,Dakar,H2,2045,0.03433203766530336
+Final Energy Demand [TWh],Transportation,Dakar,H2,2050,0.08621111157813566
+Final Energy Demand [TWh],Transportation,Dakar,Oil,2025,8.230862347303072
+Final Energy Demand [TWh],Transportation,Dakar,Oil,2030,7.977251858986221
+Final Energy Demand [TWh],Transportation,Dakar,Oil,2035,8.460533881073722
+Final Energy Demand [TWh],Transportation,Dakar,Oil,2040,7.945018124556533
+Final Energy Demand [TWh],Transportation,Dakar,Oil,2045,6.180533503509048
+Final Energy Demand [TWh],Transportation,Dakar,Oil,2050,6.228436901645528
+Final Energy Demand [TWh],Transportation,Dakar,Power,2025,0.02466714741857069
+Final Energy Demand [TWh],Transportation,Dakar,Power,2030,0.26041389327919906
+Final Energy Demand [TWh],Transportation,Dakar,Power,2035,0.60377316475407
+Final Energy Demand [TWh],Transportation,Dakar,Power,2040,1.6956144360827445
+Final Energy Demand [TWh],Transportation,Dakar,Power,2045,3.668857346037721
+Final Energy Demand [TWh],Transportation,Dakar,Power,2050,5.291554463771237
+Final Energy Demand [TWh],Transportation,Diourbel,Oil,2025,1.6382965592711636
+Final Energy Demand [TWh],Transportation,Diourbel,Oil,2030,1.6940604251120344
+Final Energy Demand [TWh],Transportation,Diourbel,Oil,2035,1.9626790019828106
+Final Energy Demand [TWh],Transportation,Diourbel,Oil,2040,2.032239154024835
+Final Energy Demand [TWh],Transportation,Diourbel,Oil,2045,1.7131958399828002
+Final Energy Demand [TWh],Transportation,Diourbel,Oil,2050,1.5730282336220336
+Final Energy Demand [TWh],Transportation,Diourbel,Power,2030,0.028236467662330414
+Final Energy Demand [TWh],Transportation,Diourbel,Power,2035,0.0723678419794917
+Final Energy Demand [TWh],Transportation,Diourbel,Power,2040,0.2215466386660242
+Final Energy Demand [TWh],Transportation,Diourbel,Power,2045,0.6089867977063886
+Final Energy Demand [TWh],Transportation,Diourbel,Power,2050,1.005778382144998
+Final Energy Demand [TWh],Transportation,Thies,H2,2040,0.0019997667275636114
+Final Energy Demand [TWh],Transportation,Thies,H2,2045,0.005022405456982778
+Final Energy Demand [TWh],Transportation,Thies,H2,2050,0.012612327617706705
+Final Energy Demand [TWh],Transportation,Thies,Oil,2025,2.5604728079848673
+Final Energy Demand [TWh],Transportation,Thies,Oil,2030,2.5251415224546765
+Final Energy Demand [TWh],Transportation,Thies,Oil,2035,1.7870567513998257
+Final Energy Demand [TWh],Transportation,Thies,Oil,2040,2.552201516527245
+Final Energy Demand [TWh],Transportation,Thies,Oil,2045,2.403611577908786
+Final Energy Demand [TWh],Transportation,Thies,Oil,2050,2.459697060958311
+Final Energy Demand [TWh],Transportation,Thies,Power,2030,0.11335362816121165
+Final Energy Demand [TWh],Transportation,Thies,Power,2035,0.22080282910732252
+Final Energy Demand [TWh],Transportation,Thies,Power,2040,0.6035770022334257
+Final Energy Demand [TWh],Transportation,Thies,Power,2045,1.0499712351573969
+Final Energy Demand [TWh],Transportation,Thies,Power,2050,1.5158898749239786
+Final Energy Demand [TWh],Transportation,LS,Biofuel,2050,0.025190554819090275
+Final Energy Demand [TWh],Transportation,LS,Oil,2025,1.7749465530148756
+Final Energy Demand [TWh],Transportation,LS,Oil,2030,1.8229614696917458
+Final Energy Demand [TWh],Transportation,LS,Oil,2035,2.0378350077017577
+Final Energy Demand [TWh],Transportation,LS,Oil,2040,1.8186903310028135
+Final Energy Demand [TWh],Transportation,LS,Oil,2045,1.6357714754475319
+Final Energy Demand [TWh],Transportation,LS,Oil,2050,1.5173889075472033
+Final Energy Demand [TWh],Transportation,LS,Power,2030,0.0320249263906243
+Final Energy Demand [TWh],Transportation,LS,Power,2035,0.08805123190087669
+Final Energy Demand [TWh],Transportation,LS,Power,2040,0.3319286707215673
+Final Energy Demand [TWh],Transportation,LS,Power,2045,0.663961202518275
+Final Energy Demand [TWh],Transportation,LS,Power,2050,1.0695244169535316
+Final Energy Demand [TWh],Transportation,LS,Powerfuel,2035,-1.5997090179725075e-10
+Final Energy Demand [TWh],Transportation,FKK,Biofuel,2050,0.15946217642097163
+Final Energy Demand [TWh],Transportation,FKK,Oil,2025,2.2709131132446063
+Final Energy Demand [TWh],Transportation,FKK,Oil,2030,2.267460612768946
+Final Energy Demand [TWh],Transportation,FKK,Oil,2035,2.5392536839842608
+Final Energy Demand [TWh],Transportation,FKK,Oil,2040,2.4492295875892034
+Final Energy Demand [TWh],Transportation,FKK,Oil,2045,2.073014866777609
+Final Energy Demand [TWh],Transportation,FKK,Oil,2050,1.823027495698469
+Final Energy Demand [TWh],Transportation,FKK,Power,2030,0.03760399358192805
+Final Energy Demand [TWh],Transportation,FKK,Power,2035,0.11154460651858411
+Final Energy Demand [TWh],Transportation,FKK,Power,2040,0.34023520247497907
+Final Energy Demand [TWh],Transportation,FKK,Power,2045,0.8298909683434035
+Final Energy Demand [TWh],Transportation,FKK,Power,2050,1.3241324828245298
+Final Energy Demand [TWh],Transportation,ZS,Biofuel,2050,0.03181914286024165
+Final Energy Demand [TWh],Transportation,ZS,Oil,2025,0.8273500026089398
+Final Energy Demand [TWh],Transportation,ZS,Oil,2030,0.818666958164862
+Final Energy Demand [TWh],Transportation,ZS,Oil,2035,0.921069933598967
+Final Energy Demand [TWh],Transportation,ZS,Oil,2040,0.9581730028748001
+Final Energy Demand [TWh],Transportation,ZS,Oil,2045,0.8525198688267521
+Final Energy Demand [TWh],Transportation,ZS,Oil,2050,0.8035633032684463
+Final Energy Demand [TWh],Transportation,ZS,Power,2030,0.014610342470027224
+Final Energy Demand [TWh],Transportation,ZS,Power,2035,0.04539977684070682
+Final Energy Demand [TWh],Transportation,ZS,Power,2040,0.11690837833620392
+Final Energy Demand [TWh],Transportation,ZS,Power,2045,0.29078582048161655
+Final Energy Demand [TWh],Transportation,ZS,Power,2050,0.4793996486757364
+Final Energy Demand [TWh],Transportation,MTKK,H2,2040,0.004485786028146271
+Final Energy Demand [TWh],Transportation,MTKK,H2,2045,0.01126569781236585
+Final Energy Demand [TWh],Transportation,MTKK,H2,2050,0.02828965388588121
+Final Energy Demand [TWh],Transportation,MTKK,Oil,2025,2.53056804058694
+Final Energy Demand [TWh],Transportation,MTKK,Oil,2030,2.64950549824019
+Final Energy Demand [TWh],Transportation,MTKK,Oil,2035,3.100722187552603
+Final Energy Demand [TWh],Transportation,MTKK,Oil,2040,3.182449831327708
+Final Energy Demand [TWh],Transportation,MTKK,Oil,2045,2.949652312715004
+Final Energy Demand [TWh],Transportation,MTKK,Oil,2050,2.7163072341457988
+Final Energy Demand [TWh],Transportation,MTKK,Power,2030,0.03635317839000507
+Final Energy Demand [TWh],Transportation,MTKK,Power,2035,0.08511180465704396
+Final Energy Demand [TWh],Transportation,MTKK,Power,2040,0.3050300170711521
+Final Energy Demand [TWh],Transportation,MTKK,Power,2045,0.7678889552305778
+Final Energy Demand [TWh],Transportation,MTKK,Power,2050,1.317038637111537
+Final Energy Demand [TWh],Exogenous,Dakar,Power,2025,2.248006664529855
+Final Energy Demand [TWh],Exogenous,Diourbel,Power,2025,0.32656702420423417
+Final Energy Demand [TWh],Exogenous,Thies,Power,2025,0.7783435300825114
+Final Energy Demand [TWh],Exogenous,LS,Power,2025,0.24595728810778433
+Final Energy Demand [TWh],Exogenous,FKK,Power,2025,0.28956278850648054
+Final Energy Demand [TWh],Exogenous,ZS,Power,2025,0.0950387192551986
+Final Energy Demand [TWh],Exogenous,MTKK,Power,2025,0.27095928381370304
+Final Energy Demand [TWh],Exogenous,Dakar,Power,2030,2.766620677506861
+Final Energy Demand [TWh],Exogenous,Diourbel,Power,2030,0.41637972865145306
+Final Energy Demand [TWh],Exogenous,Thies,Power,2030,1.0217816975637608
+Final Energy Demand [TWh],Exogenous,LS,Power,2030,0.31457683940042225
+Final Energy Demand [TWh],Exogenous,FKK,Power,2030,0.376956852187005
+Final Energy Demand [TWh],Exogenous,ZS,Power,2030,0.12162254314612692
+Final Energy Demand [TWh],Exogenous,MTKK,Power,2030,0.36294672594087807
+Final Energy Demand [TWh],Exogenous,Dakar,Power,2035,3.162115173026511
+Final Energy Demand [TWh],Exogenous,Diourbel,Power,2035,0.4998594268605619
+Final Energy Demand [TWh],Exogenous,Thies,Power,2035,1.339118085598417
+Final Energy Demand [TWh],Exogenous,LS,Power,2035,0.38839388104064804
+Final Energy Demand [TWh],Exogenous,FKK,Power,2035,0.47655131981491083
+Final Energy Demand [TWh],Exogenous,ZS,Power,2035,0.15088645299049416
+Final Energy Demand [TWh],Exogenous,MTKK,Power,2035,0.4893780782325364
+Final Energy Demand [TWh],Exogenous,Dakar,Power,2040,3.4865584008850057
+Final Energy Demand [TWh],Exogenous,Diourbel,Power,2040,0.5819613124965517
+Final Energy Demand [TWh],Exogenous,Thies,Power,2040,1.6926569216753646
+Final Energy Demand [TWh],Exogenous,LS,Power,2040,0.46645219248707304
+Final Energy Demand [TWh],Exogenous,FKK,Power,2040,0.5860512808493535
+Final Energy Demand [TWh],Exogenous,ZS,Power,2040,0.18241812708482186
+Final Energy Demand [TWh],Exogenous,MTKK,Power,2040,0.63510743487169
+Final Energy Demand [TWh],Exogenous,Dakar,Power,2045,3.7363839331456306
+Final Energy Demand [TWh],Exogenous,Diourbel,Power,2045,0.6623500786428654
+Final Energy Demand [TWh],Exogenous,Thies,Power,2045,2.0831881612578687
+Final Energy Demand [TWh],Exogenous,LS,Power,2045,0.549115213229553
+Final Energy Demand [TWh],Exogenous,FKK,Power,2045,0.7065689105789642
+Final Energy Demand [TWh],Exogenous,ZS,Power,2045,0.21637136862861706
+Final Energy Demand [TWh],Exogenous,MTKK,Power,2045,0.8016359132277753
+Final Energy Demand [TWh],Exogenous,Dakar,Power,2050,3.999599360103825
+Final Energy Demand [TWh],Exogenous,Diourbel,Power,2050,0.7500975784235562
+Final Energy Demand [TWh],Exogenous,Thies,Power,2050,2.4521276796857987
+Final Energy Demand [TWh],Exogenous,LS,Power,2050,0.63201736168036
+Final Energy Demand [TWh],Exogenous,FKK,Power,2050,0.8310171905634711
+Final Energy Demand [TWh],Exogenous,ZS,Power,2050,0.2508533233074843
+Final Energy Demand [TWh],Exogenous,MTKK,Power,2050,0.96518716899878
+Final Energy Demand [TWh],Power,Total,Oil,2025,13.29046073537737
+Final Energy Demand [TWh],Power,Total,Oil,2030,6.608868251961624
+Final Energy Demand [TWh],Power,Total,Gas_Natural,2030,6.951096544220219
+Final Energy Demand [TWh],Power,Total,Gas_Natural,2035,13.330183272505955
+Final Energy Demand [TWh],Power,Total,Gas_Natural,2040,15.968938559359449
+Final Energy Demand [TWh],Power,Total,Gas_Natural,2045,18.891875001567495
+Final Energy Demand [TWh],Power,Total,Gas_Natural,2050,21.17038407282519
+Final Energy Demand [TWh],Power,Total,Hardcoal,2025,1.5310046204855066
+Final Energy Demand [TWh],Power,Total,Gas_Bio,2050,0.560046192203792
+Final Energy Demand [TWh],Power,Total,Hardcoal,2030,9.00928529753251e-9
+Final Energy Demand [TWh],Power,Total,Hardcoal,2035,7.37751437458959e-9
+Final Energy Demand [TWh],Power,Total,Hardcoal,2040,2.2762478691716757e-8
+Final Energy Demand [TWh],Power,Total,Hardcoal,2045,2.4096385732975204e-9
+Final Energy Demand [TWh],Power,Total,Gas_Bio,2040,-2.090528582178953e-11
+Final Energy Demand [TWh],Power,Total,Gas_Bio,2045,-8.027158768814319e-11
+Final Energy Demand [TWh],Industry,Total,Oil,2025,1.1516318839553197
+Final Energy Demand [TWh],Industry,Total,Oil,2035,0.00011321923339810161
+Final Energy Demand [TWh],Industry,Total,Gas_Natural,2030,0.9830462845389998
+Final Energy Demand [TWh],Industry,Total,Gas_Natural,2035,1.3423688306715507
+Final Energy Demand [TWh],Industry,Total,Gas_Natural,2040,0.8854787660717595
+Final Energy Demand [TWh],Industry,Total,Gas_Natural,2045,1.9082297423073251
+Final Energy Demand [TWh],Industry,Total,Gas_Natural,2050,0.6829972846774688
+Final Energy Demand [TWh],Industry,Total,Hardcoal,2025,5.392957456950001
+Final Energy Demand [TWh],Industry,Total,Hardcoal,2030,6.99150795286335
+Final Energy Demand [TWh],Industry,Total,Hardcoal,2035,8.499092348282774
+Final Energy Demand [TWh],Industry,Total,Hardcoal,2040,8.981994319418174
+Final Energy Demand [TWh],Industry,Total,Hardcoal,2045,6.1446212953325325
+Final Energy Demand [TWh],Industry,Total,Hardcoal,2050,3.1030017241705075
+Final Energy Demand [TWh],Industry,Total,Biomass,2025,0.49293150288336646
+Final Energy Demand [TWh],Industry,Total,Biomass,2030,1.3820748984842388
+Final Energy Demand [TWh],Industry,Total,Biomass,2035,2.4523613864460825
+Final Energy Demand [TWh],Industry,Total,Biomass,2040,5.011275891260806
+Final Energy Demand [TWh],Industry,Total,Biomass,2045,7.057696758655478
+Final Energy Demand [TWh],Industry,Total,Biomass,2050,9.876669113895527
+Final Energy Demand [TWh],Industry,Total,Power,2025,3.139156980699479
+Final Energy Demand [TWh],Industry,Total,Power,2030,3.9381912303025137
+Final Energy Demand [TWh],Industry,Total,Power,2035,5.492085664937406
+Final Energy Demand [TWh],Industry,Total,Power,2040,8.550076306952217
+Final Energy Demand [TWh],Industry,Total,Power,2045,14.329247633518587
+Final Energy Demand [TWh],Industry,Total,Power,2050,23.545288761410486
+Final Energy Demand [TWh],Industry,Total,Gas_Bio,2050,0.7463219015036431
+Final Energy Demand [TWh],Industry,Total,Oil,2030,2.52168538437243e-5
+Final Energy Demand [TWh],Industry,Total,Oil,2040,0.0004792337658023365
+Final Energy Demand [TWh],Industry,Total,Oil,2045,0.0015623249587264593
+Final Energy Demand [TWh],Industry,Total,H2,2045,0.08423190777247073
+Final Energy Demand [TWh],Industry,Total,H2,2035,2.1520271245074512e-10
+Final Energy Demand [TWh],Industry,Total,H2,2050,0.38475552630197574
+Final Energy Demand [TWh],Industry,Total,Gas_Bio,2025,1.2992699594444446e-9
+Final Energy Demand [TWh],Industry,Total,Gas_Bio,2040,2.0905285821789535e-11
+Final Energy Demand [TWh],Industry,Total,Gas_Bio,2045,8.914456685344432e-11
+Final Energy Demand [TWh],Industry,Total,H2,2040,0.024031429095192715
+Final Energy Demand [TWh],Buildings,Total,Power,2025,4.443532463888889e-10
+Final Energy Demand [TWh],Transportation,Total,H2,2040,0.0201557668434186
+Final Energy Demand [TWh],Transportation,Total,H2,2045,0.05062014093465199
+Final Energy Demand [TWh],Transportation,Total,H2,2050,0.12711309308172355
+Final Energy Demand [TWh],Transportation,Total,Oil,2025,19.833409424014466
+Final Energy Demand [TWh],Transportation,Total,Oil,2030,19.755048345418672
+Final Energy Demand [TWh],Transportation,Total,Oil,2035,20.809150447293945
+Final Energy Demand [TWh],Transportation,Total,Oil,2040,20.93800154790314
+Final Energy Demand [TWh],Transportation,Total,Oil,2045,17.80829944516753
+Final Energy Demand [TWh],Transportation,Total,Oil,2050,17.12144913688579
+Final Energy Demand [TWh],Transportation,Total,Power,2025,0.02466714741857069
+Final Energy Demand [TWh],Transportation,Total,Power,2030,0.5225964299353258
+Final Energy Demand [TWh],Transportation,Total,Power,2035,1.2270512557580957
+Final Energy Demand [TWh],Transportation,Total,Power,2040,3.6148403455860967
+Final Energy Demand [TWh],Transportation,Total,Power,2045,7.880342325475379
+Final Energy Demand [TWh],Transportation,Total,Power,2050,12.003317906405549
+Final Energy Demand [TWh],Transportation,Total,Biofuel,2050,0.21647187410030355
+Final Energy Demand [TWh],Transportation,Total,Powerfuel,2035,-1.5997090179725075e-10
+Final Energy Demand [TWh],Power,EU27,Oil,2025,13.29046073537737
+Final Energy Demand [TWh],Power,EU27,Oil,2030,6.608868251961624
+Final Energy Demand [TWh],Power,EU27,Gas_Natural,2030,6.951096544220219
+Final Energy Demand [TWh],Power,EU27,Gas_Natural,2035,13.330183272505955
+Final Energy Demand [TWh],Power,EU27,Gas_Natural,2040,15.968938559359449
+Final Energy Demand [TWh],Power,EU27,Gas_Natural,2045,18.891875001567495
+Final Energy Demand [TWh],Power,EU27,Gas_Natural,2050,21.17038407282519
+Final Energy Demand [TWh],Power,EU27,Hardcoal,2025,1.5310046204855066
+Final Energy Demand [TWh],Power,EU27,Gas_Bio,2050,0.560046192203792
+Final Energy Demand [TWh],Power,EU27,Hardcoal,2030,9.00928529753251e-9
+Final Energy Demand [TWh],Power,EU27,Hardcoal,2035,7.37751437458959e-9
+Final Energy Demand [TWh],Power,EU27,Hardcoal,2040,2.2762478691716757e-8
+Final Energy Demand [TWh],Power,EU27,Hardcoal,2045,2.4096385732975204e-9
+Final Energy Demand [TWh],Power,EU27,Gas_Bio,2040,-2.090528582178953e-11
+Final Energy Demand [TWh],Power,EU27,Gas_Bio,2045,-8.027158768814319e-11
+Final Energy Demand [TWh],Industry,EU27,Oil,2025,1.1516318839553197
+Final Energy Demand [TWh],Industry,EU27,Oil,2035,0.00011321923339810161
+Final Energy Demand [TWh],Industry,EU27,Gas_Natural,2030,0.9830462845389998
+Final Energy Demand [TWh],Industry,EU27,Gas_Natural,2035,1.3423688306715507
+Final Energy Demand [TWh],Industry,EU27,Gas_Natural,2040,0.8854787660717595
+Final Energy Demand [TWh],Industry,EU27,Gas_Natural,2045,1.9082297423073251
+Final Energy Demand [TWh],Industry,EU27,Gas_Natural,2050,0.6829972846774688
+Final Energy Demand [TWh],Industry,EU27,Hardcoal,2025,5.392957456950001
+Final Energy Demand [TWh],Industry,EU27,Hardcoal,2030,6.99150795286335
+Final Energy Demand [TWh],Industry,EU27,Hardcoal,2035,8.499092348282774
+Final Energy Demand [TWh],Industry,EU27,Hardcoal,2040,8.981994319418174
+Final Energy Demand [TWh],Industry,EU27,Hardcoal,2045,6.1446212953325325
+Final Energy Demand [TWh],Industry,EU27,Hardcoal,2050,3.1030017241705075
+Final Energy Demand [TWh],Industry,EU27,Biomass,2025,0.49293150288336646
+Final Energy Demand [TWh],Industry,EU27,Biomass,2030,1.3820748984842388
+Final Energy Demand [TWh],Industry,EU27,Biomass,2035,2.4523613864460825
+Final Energy Demand [TWh],Industry,EU27,Biomass,2040,5.011275891260806
+Final Energy Demand [TWh],Industry,EU27,Biomass,2045,7.057696758655478
+Final Energy Demand [TWh],Industry,EU27,Biomass,2050,9.876669113895527
+Final Energy Demand [TWh],Industry,EU27,Power,2025,3.139156980699479
+Final Energy Demand [TWh],Industry,EU27,Power,2030,3.9381912303025137
+Final Energy Demand [TWh],Industry,EU27,Power,2035,5.492085664937406
+Final Energy Demand [TWh],Industry,EU27,Power,2040,8.550076306952217
+Final Energy Demand [TWh],Industry,EU27,Power,2045,14.329247633518587
+Final Energy Demand [TWh],Industry,EU27,Power,2050,23.545288761410486
+Final Energy Demand [TWh],Industry,EU27,Gas_Bio,2050,0.7463219015036431
+Final Energy Demand [TWh],Industry,EU27,Oil,2030,2.52168538437243e-5
+Final Energy Demand [TWh],Industry,EU27,Oil,2040,0.0004792337658023365
+Final Energy Demand [TWh],Industry,EU27,Oil,2045,0.0015623249587264593
+Final Energy Demand [TWh],Industry,EU27,H2,2045,0.08423190777247073
+Final Energy Demand [TWh],Industry,EU27,H2,2035,2.1520271245074512e-10
+Final Energy Demand [TWh],Industry,EU27,H2,2050,0.38475552630197574
+Final Energy Demand [TWh],Industry,EU27,Gas_Bio,2025,1.2992699594444446e-9
+Final Energy Demand [TWh],Industry,EU27,Gas_Bio,2040,2.0905285821789535e-11
+Final Energy Demand [TWh],Industry,EU27,Gas_Bio,2045,8.914456685344432e-11
+Final Energy Demand [TWh],Industry,EU27,H2,2040,0.024031429095192715
+Final Energy Demand [TWh],Buildings,EU27,Power,2025,4.443532463888889e-10
+Final Energy Demand [TWh],Transportation,EU27,H2,2040,0.0201557668434186
+Final Energy Demand [TWh],Transportation,EU27,H2,2045,0.05062014093465199
+Final Energy Demand [TWh],Transportation,EU27,H2,2050,0.12711309308172355
+Final Energy Demand [TWh],Transportation,EU27,Oil,2025,19.833409424014466
+Final Energy Demand [TWh],Transportation,EU27,Oil,2030,19.755048345418672
+Final Energy Demand [TWh],Transportation,EU27,Oil,2035,20.809150447293945
+Final Energy Demand [TWh],Transportation,EU27,Oil,2040,20.93800154790314
+Final Energy Demand [TWh],Transportation,EU27,Oil,2045,17.80829944516753
+Final Energy Demand [TWh],Transportation,EU27,Oil,2050,17.12144913688579
+Final Energy Demand [TWh],Transportation,EU27,Power,2025,0.02466714741857069
+Final Energy Demand [TWh],Transportation,EU27,Power,2030,0.5225964299353258
+Final Energy Demand [TWh],Transportation,EU27,Power,2035,1.2270512557580957
+Final Energy Demand [TWh],Transportation,EU27,Power,2040,3.6148403455860967
+Final Energy Demand [TWh],Transportation,EU27,Power,2045,7.880342325475379
+Final Energy Demand [TWh],Transportation,EU27,Power,2050,12.003317906405549
+Final Energy Demand [TWh],Transportation,EU27,Biofuel,2050,0.21647187410030355
+Final Energy Demand [TWh],Transportation,EU27,Powerfuel,2035,-1.5997090179725075e-10
+Final Energy Demand [TWh],Exogenous,Total,Power,2025,4.254435298499767
+Final Energy Demand [TWh],Exogenous,Total,Power,2030,5.380885064396506
+Final Energy Demand [TWh],Exogenous,Total,Power,2035,6.506302417564079
+Final Energy Demand [TWh],Exogenous,Total,Power,2040,7.631205670349861
+Final Energy Demand [TWh],Exogenous,Total,Power,2045,8.755613578711273
+Final Energy Demand [TWh],Exogenous,Total,Power,2050,9.880899662763277
+Final Energy Demand [TWh],Exogenous,EU27,Power,2025,4.254435298499767
+Final Energy Demand [TWh],Exogenous,EU27,Power,2030,5.380885064396506
+Final Energy Demand [TWh],Exogenous,EU27,Power,2035,6.506302417564079
+Final Energy Demand [TWh],Exogenous,EU27,Power,2040,7.631205670349861
+Final Energy Demand [TWh],Exogenous,EU27,Power,2045,8.755613578711273
+Final Energy Demand [TWh],Exogenous,EU27,Power,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Residential,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Residential,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Residential,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Residential,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Residential,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Residential,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,H2,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,H2,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,H2,2035,6.506302417779282
+Final Energy Demand [TWh],Total,Total,H2,2040,7.6753928662884725
+Final Energy Demand [TWh],Total,Total,H2,2045,8.890465627418395
+Final Energy Demand [TWh],Total,Total,H2,2050,10.392768282146976
+Final Energy Demand [TWh],Total,Total,Nuclear,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Nuclear,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Nuclear,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Nuclear,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Nuclear,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Nuclear,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Lignite,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Lignite,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Lignite,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Lignite,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Lignite,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Lignite,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Gas_Synth,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Gas_Synth,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Gas_Synth,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Gas_Synth,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Gas_Synth,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Gas_Synth,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Heat_Low_Residential,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Heat_Low_Residential,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Heat_Low_Residential,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Heat_Low_Residential,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Heat_Low_Residential,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Heat_Low_Residential,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Biofuel,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Biofuel,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Biofuel,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Biofuel,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Biofuel,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Biofuel,2050,10.09737153686358
+Final Energy Demand [TWh],Total,Total,LNG,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,LNG,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,LNG,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,LNG,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,LNG,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,LNG,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,LBG,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,LBG,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,LBG,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,LBG,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,LBG,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,LBG,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,LSG,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,LSG,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,LSG,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,LSG,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,LSG,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,LSG,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,LH2,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,LH2,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,LH2,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,LH2,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,LH2,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,LH2,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Air,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Air,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Air,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Air,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Air,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Air,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,DAC_Dummy,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,DAC_Dummy,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,DAC_Dummy,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,DAC_Dummy,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,DAC_Dummy,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,DAC_Dummy,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,ETS,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,ETS,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,ETS,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,ETS,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,ETS,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,ETS,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,ETS_Source,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,ETS_Source,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,ETS_Source,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,ETS_Source,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,ETS_Source,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,ETS_Source,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Heat_District,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Heat_District,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Heat_District,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Heat_District,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Heat_District,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Heat_District,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Oil,2025,38.52993734184692
+Final Energy Demand [TWh],Total,Total,Oil,2030,31.74482687863065
+Final Energy Demand [TWh],Total,Total,Oil,2035,27.315566084091422
+Final Energy Demand [TWh],Total,Total,Oil,2040,28.569686452018804
+Final Energy Demand [TWh],Total,Total,Oil,2045,26.56547534883753
+Final Energy Demand [TWh],Total,Total,Oil,2050,27.002348799649067
+Final Energy Demand [TWh],Total,Total,Gas_Natural,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Gas_Natural,2030,13.315027893155726
+Final Energy Demand [TWh],Total,Total,Gas_Natural,2035,21.178854520741588
+Final Energy Demand [TWh],Total,Total,Gas_Natural,2040,24.485622995781064
+Final Energy Demand [TWh],Total,Total,Gas_Natural,2045,29.555718322586095
+Final Energy Demand [TWh],Total,Total,Gas_Natural,2050,31.734281020265936
+Final Energy Demand [TWh],Total,Total,Hardcoal,2025,11.178397375935276
+Final Energy Demand [TWh],Total,Total,Hardcoal,2030,12.372393026269144
+Final Energy Demand [TWh],Total,Total,Hardcoal,2035,15.005394773224367
+Final Energy Demand [TWh],Total,Total,Hardcoal,2040,16.613200012530513
+Final Energy Demand [TWh],Total,Total,Hardcoal,2045,14.900234876453444
+Final Energy Demand [TWh],Total,Total,Hardcoal,2050,12.983901386933784
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Commercial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Commercial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Commercial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Commercial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Commercial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Area_Rooftop_Commercial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Biomass,2025,4.747366801383134
+Final Energy Demand [TWh],Total,Total,Biomass,2030,6.762959962880744
+Final Energy Demand [TWh],Total,Total,Biomass,2035,8.958663804010161
+Final Energy Demand [TWh],Total,Total,Biomass,2040,12.642481561610667
+Final Energy Demand [TWh],Total,Total,Biomass,2045,15.813310337366751
+Final Energy Demand [TWh],Total,Total,Biomass,2050,19.757568776658804
+Final Energy Demand [TWh],Total,Total,Power,2025,7.41825942706217
+Final Energy Demand [TWh],Total,Total,Power,2030,9.841672724634346
+Final Energy Demand [TWh],Total,Total,Power,2035,13.22543933825958
+Final Energy Demand [TWh],Total,Total,Power,2040,19.796122322888174
+Final Energy Demand [TWh],Total,Total,Power,2045,30.96520353770524
+Final Energy Demand [TWh],Total,Total,Power,2050,45.429506330579315
+Final Energy Demand [TWh],Total,Total,Mobility_Freight,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Mobility_Freight,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Mobility_Freight,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Mobility_Freight,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Mobility_Freight,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Mobility_Freight,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Mobility_Passenger,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Mobility_Passenger,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Mobility_Passenger,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Mobility_Passenger,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Mobility_Passenger,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Mobility_Passenger,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Gas_Bio,2025,4.254435299799037
+Final Energy Demand [TWh],Total,Total,Gas_Bio,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Gas_Bio,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Gas_Bio,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Gas_Bio,2045,8.755613578720146
+Final Energy Demand [TWh],Total,Total,Gas_Bio,2050,11.187267756470712
+Final Energy Demand [TWh],Total,Total,Heat_High_Industrial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Heat_High_Industrial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Heat_High_Industrial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Heat_High_Industrial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Heat_High_Industrial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Heat_High_Industrial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Heat_Low_Industrial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Heat_Low_Industrial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Heat_Low_Industrial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Heat_Low_Industrial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Heat_Low_Industrial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Heat_Low_Industrial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Heat_Medium_Industrial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Heat_Medium_Industrial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Heat_Medium_Industrial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,Total,Heat_Medium_Industrial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Heat_Medium_Industrial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Heat_Medium_Industrial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,Total,Powerfuel,2025,4.254435298499767
+Final Energy Demand [TWh],Total,Total,Powerfuel,2030,5.380885064396506
+Final Energy Demand [TWh],Total,Total,Powerfuel,2035,6.506302417404108
+Final Energy Demand [TWh],Total,Total,Powerfuel,2040,7.631205670349861
+Final Energy Demand [TWh],Total,Total,Powerfuel,2045,8.755613578711273
+Final Energy Demand [TWh],Total,Total,Powerfuel,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Residential,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Residential,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Residential,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Residential,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Residential,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Residential,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,H2,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,H2,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,H2,2035,6.506302417779282
+Final Energy Demand [TWh],Total,EU27,H2,2040,7.6753928662884725
+Final Energy Demand [TWh],Total,EU27,H2,2045,8.890465627418395
+Final Energy Demand [TWh],Total,EU27,H2,2050,10.392768282146976
+Final Energy Demand [TWh],Total,EU27,Nuclear,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Nuclear,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Nuclear,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Nuclear,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Nuclear,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Nuclear,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Lignite,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Lignite,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Lignite,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Lignite,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Lignite,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Lignite,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Gas_Synth,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Gas_Synth,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Gas_Synth,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Gas_Synth,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Gas_Synth,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Gas_Synth,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Residential,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Residential,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Residential,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Residential,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Residential,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Residential,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Biofuel,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Biofuel,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Biofuel,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Biofuel,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Biofuel,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Biofuel,2050,10.09737153686358
+Final Energy Demand [TWh],Total,EU27,LNG,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,LNG,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,LNG,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,LNG,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,LNG,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,LNG,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,LBG,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,LBG,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,LBG,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,LBG,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,LBG,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,LBG,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,LSG,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,LSG,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,LSG,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,LSG,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,LSG,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,LSG,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,LH2,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,LH2,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,LH2,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,LH2,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,LH2,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,LH2,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Air,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Air,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Air,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Air,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Air,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Air,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,DAC_Dummy,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,DAC_Dummy,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,DAC_Dummy,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,DAC_Dummy,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,DAC_Dummy,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,DAC_Dummy,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,ETS,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,ETS,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,ETS,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,ETS,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,ETS,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,ETS,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,ETS_Source,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,ETS_Source,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,ETS_Source,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,ETS_Source,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,ETS_Source,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,ETS_Source,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Heat_District,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Heat_District,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Heat_District,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Heat_District,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Heat_District,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Heat_District,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Oil,2025,38.52993734184692
+Final Energy Demand [TWh],Total,EU27,Oil,2030,31.74482687863065
+Final Energy Demand [TWh],Total,EU27,Oil,2035,27.315566084091422
+Final Energy Demand [TWh],Total,EU27,Oil,2040,28.569686452018804
+Final Energy Demand [TWh],Total,EU27,Oil,2045,26.56547534883753
+Final Energy Demand [TWh],Total,EU27,Oil,2050,27.002348799649067
+Final Energy Demand [TWh],Total,EU27,Gas_Natural,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Gas_Natural,2030,13.315027893155726
+Final Energy Demand [TWh],Total,EU27,Gas_Natural,2035,21.178854520741588
+Final Energy Demand [TWh],Total,EU27,Gas_Natural,2040,24.485622995781064
+Final Energy Demand [TWh],Total,EU27,Gas_Natural,2045,29.555718322586095
+Final Energy Demand [TWh],Total,EU27,Gas_Natural,2050,31.734281020265936
+Final Energy Demand [TWh],Total,EU27,Hardcoal,2025,11.178397375935276
+Final Energy Demand [TWh],Total,EU27,Hardcoal,2030,12.372393026269144
+Final Energy Demand [TWh],Total,EU27,Hardcoal,2035,15.005394773224367
+Final Energy Demand [TWh],Total,EU27,Hardcoal,2040,16.613200012530513
+Final Energy Demand [TWh],Total,EU27,Hardcoal,2045,14.900234876453444
+Final Energy Demand [TWh],Total,EU27,Hardcoal,2050,12.983901386933784
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Commercial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Commercial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Commercial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Commercial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Commercial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Area_Rooftop_Commercial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Biomass,2025,4.747366801383134
+Final Energy Demand [TWh],Total,EU27,Biomass,2030,6.762959962880744
+Final Energy Demand [TWh],Total,EU27,Biomass,2035,8.958663804010161
+Final Energy Demand [TWh],Total,EU27,Biomass,2040,12.642481561610667
+Final Energy Demand [TWh],Total,EU27,Biomass,2045,15.813310337366751
+Final Energy Demand [TWh],Total,EU27,Biomass,2050,19.757568776658804
+Final Energy Demand [TWh],Total,EU27,Power,2025,7.41825942706217
+Final Energy Demand [TWh],Total,EU27,Power,2030,9.841672724634346
+Final Energy Demand [TWh],Total,EU27,Power,2035,13.22543933825958
+Final Energy Demand [TWh],Total,EU27,Power,2040,19.796122322888174
+Final Energy Demand [TWh],Total,EU27,Power,2045,30.96520353770524
+Final Energy Demand [TWh],Total,EU27,Power,2050,45.429506330579315
+Final Energy Demand [TWh],Total,EU27,Mobility_Freight,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Mobility_Freight,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Mobility_Freight,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Mobility_Freight,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Mobility_Freight,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Mobility_Freight,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Mobility_Passenger,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Mobility_Passenger,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Mobility_Passenger,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Mobility_Passenger,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Mobility_Passenger,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Mobility_Passenger,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Gas_Bio,2025,4.254435299799037
+Final Energy Demand [TWh],Total,EU27,Gas_Bio,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Gas_Bio,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Gas_Bio,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Gas_Bio,2045,8.755613578720146
+Final Energy Demand [TWh],Total,EU27,Gas_Bio,2050,11.187267756470712
+Final Energy Demand [TWh],Total,EU27,Heat_High_Industrial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Heat_High_Industrial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Heat_High_Industrial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Heat_High_Industrial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Heat_High_Industrial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Heat_High_Industrial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Industrial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Industrial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Industrial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Industrial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Industrial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Heat_Low_Industrial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Heat_Medium_Industrial,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Heat_Medium_Industrial,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Heat_Medium_Industrial,2035,6.506302417564079
+Final Energy Demand [TWh],Total,EU27,Heat_Medium_Industrial,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Heat_Medium_Industrial,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Heat_Medium_Industrial,2050,9.880899662763277
+Final Energy Demand [TWh],Total,EU27,Powerfuel,2025,4.254435298499767
+Final Energy Demand [TWh],Total,EU27,Powerfuel,2030,5.380885064396506
+Final Energy Demand [TWh],Total,EU27,Powerfuel,2035,6.506302417404108
+Final Energy Demand [TWh],Total,EU27,Powerfuel,2040,7.631205670349861
+Final Energy Demand [TWh],Total,EU27,Powerfuel,2045,8.755613578711273
+Final Energy Demand [TWh],Total,EU27,Powerfuel,2050,9.880899662763277
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Residential,2025,1.0
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Residential,2030,1.0
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Residential,2035,1.0
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Residential,2040,1.0
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Residential,2045,1.0
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Residential,2050,1.0
+Final Energy Demand [% of Total],Total,Total,H2,2025,0.5
+Final Energy Demand [% of Total],Total,Total,H2,2030,0.5
+Final Energy Demand [% of Total],Total,Total,H2,2035,0.500000000008269
+Final Energy Demand [% of Total],Total,Total,H2,2040,0.5014434035044705
+Final Energy Demand [% of Total],Total,Total,H2,2045,0.5038210201578456
+Final Energy Demand [% of Total],Total,Total,H2,2050,0.5126239765979843
+Final Energy Demand [% of Total],Total,Total,Nuclear,2025,0.33333333333333337
+Final Energy Demand [% of Total],Total,Total,Nuclear,2030,0.3333333333333333
+Final Energy Demand [% of Total],Total,Total,Nuclear,2035,0.33333333332965825
+Final Energy Demand [% of Total],Total,Total,Nuclear,2040,0.3326912027623355
+Final Energy Demand [% of Total],Total,Total,Nuclear,2045,0.33163076512042755
+Final Energy Demand [% of Total],Total,Total,Nuclear,2050,0.32767505710308553
+Final Energy Demand [% of Total],Total,Total,Lignite,2025,0.25
+Final Energy Demand [% of Total],Total,Total,Lignite,2030,0.25
+Final Energy Demand [% of Total],Total,Total,Lignite,2035,0.24999999999793276
+Final Energy Demand [% of Total],Total,Total,Lignite,2040,0.24963862751757487
+Final Energy Demand [% of Total],Total,Total,Lignite,2045,0.2490410809113712
+Final Energy Demand [% of Total],Total,Total,Lignite,2050,0.2468036552694261
+Final Energy Demand [% of Total],Total,Total,Gas_Synth,2025,0.19999999999999998
+Final Energy Demand [% of Total],Total,Total,Gas_Synth,2030,0.2
+Final Energy Demand [% of Total],Total,Total,Gas_Synth,2035,0.19999999999867696
+Final Energy Demand [% of Total],Total,Total,Gas_Synth,2040,0.19976865472979624
+Final Energy Demand [% of Total],Total,Total,Gas_Synth,2045,0.19938582062461607
+Final Energy Demand [% of Total],Total,Total,Gas_Synth,2050,0.19794909505305666
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Residential,2025,0.16666666666666666
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Residential,2030,0.16666666666666666
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Residential,2035,0.1666666666657479
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Residential,2040,0.1665059792504637
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Residential,2045,0.16623993480328117
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Residential,2050,0.1652399888029379
+Final Energy Demand [% of Total],Total,Total,Biofuel,2025,0.14285714285714285
+Final Energy Demand [% of Total],Total,Total,Biofuel,2030,0.14285714285714285
+Final Energy Demand [% of Total],Total,Total,Biofuel,2035,0.14285714285646783
+Final Energy Demand [% of Total],Total,Total,Biofuel,2040,0.14273907053391344
+Final Energy Demand [% of Total],Total,Total,Biofuel,2045,0.14254351085252637
+Final Energy Demand [% of Total],Total,Total,Biofuel,2050,0.14446561004686304
+Final Energy Demand [% of Total],Total,Total,LNG,2025,0.125
+Final Energy Demand [% of Total],Total,Total,LNG,2030,0.12499999999999999
+Final Energy Demand [% of Total],Total,Total,LNG,2035,0.12499999999948319
+Final Energy Demand [% of Total],Total,Total,LNG,2040,0.12490959153713238
+Final Energy Demand [% of Total],Total,Total,LNG,2045,0.12475980958148836
+Final Energy Demand [% of Total],Total,Total,LNG,2050,0.12385876592999247
+Final Energy Demand [% of Total],Total,Total,LBG,2025,0.11111111111111112
+Final Energy Demand [% of Total],Total,Total,LBG,2030,0.11111111111111109
+Final Energy Demand [% of Total],Total,Total,LBG,2035,0.11111111111070276
+Final Energy Demand [% of Total],Total,Total,LBG,2040,0.11103967152280185
+Final Energy Demand [% of Total],Total,Total,LBG,2045,0.11092129050015594
+Final Energy Demand [% of Total],Total,Total,LBG,2050,0.1102084796460162
+Final Energy Demand [% of Total],Total,Total,LSG,2025,0.10000000000000002
+Final Energy Demand [% of Total],Total,Total,LSG,2030,0.09999999999999998
+Final Energy Demand [% of Total],Total,Total,LSG,2035,0.09999999999966926
+Final Energy Demand [% of Total],Total,Total,LSG,2040,0.0999421302126951
+Final Energy Demand [% of Total],Total,Total,LSG,2045,0.09984621903340898
+Final Energy Demand [% of Total],Total,Total,LSG,2050,0.0992682740823197
+Final Energy Demand [% of Total],Total,Total,LH2,2025,0.09090909090909093
+Final Energy Demand [% of Total],Total,Total,LH2,2030,0.09090909090909088
+Final Energy Demand [% of Total],Total,Total,LH2,2035,0.09090909090881756
+Final Energy Demand [% of Total],Total,Total,LH2,2040,0.09086126212237125
+Final Energy Demand [% of Total],Total,Total,LH2,2045,0.09078198143114773
+Final Energy Demand [% of Total],Total,Total,LH2,2050,0.09030395620685938
+Final Energy Demand [% of Total],Total,Total,Air,2025,0.08333333333333336
+Final Energy Demand [% of Total],Total,Total,Air,2030,0.08333333333333331
+Final Energy Demand [% of Total],Total,Total,Air,2035,0.08333333333310364
+Final Energy Demand [% of Total],Total,Total,Air,2040,0.0832931421046085
+Final Energy Demand [% of Total],Total,Total,Air,2045,0.08322651361735761
+Final Energy Demand [% of Total],Total,Total,Air,2050,0.08282456987593131
+Final Energy Demand [% of Total],Total,Total,DAC_Dummy,2025,0.07692307692307694
+Final Energy Demand [% of Total],Total,Total,DAC_Dummy,2030,0.0769230769230769
+Final Energy Demand [% of Total],Total,Total,DAC_Dummy,2035,0.0769230769228812
+Final Energy Demand [% of Total],Total,Total,DAC_Dummy,2040,0.07688882987183657
+Final Energy Demand [% of Total],Total,Total,DAC_Dummy,2045,0.07683204996471939
+Final Energy Demand [% of Total],Total,Total,DAC_Dummy,2050,0.07648937065162942
+Final Energy Demand [% of Total],Total,Total,ETS,2025,0.07142857142857145
+Final Energy Demand [% of Total],Total,Total,ETS,2030,0.07142857142857141
+Final Energy Demand [% of Total],Total,Total,ETS,2035,0.07142857142840266
+Final Energy Demand [% of Total],Total,Total,ETS,2040,0.07139904114428164
+Final Energy Demand [% of Total],Total,Total,ETS,2045,0.07135007726342901
+Final Energy Demand [% of Total],Total,Total,ETS,2050,0.07105445974383215
+Final Energy Demand [% of Total],Total,Total,ETS_Source,2025,0.06666666666666668
+Final Energy Demand [% of Total],Total,Total,ETS_Source,2030,0.06666666666666665
+Final Energy Demand [% of Total],Total,Total,ETS_Source,2035,0.06666666666651964
+Final Energy Demand [% of Total],Total,Total,ETS_Source,2040,0.06664094179888908
+Final Energy Demand [% of Total],Total,Total,ETS_Source,2045,0.066598284517494
+Final Energy Demand [% of Total],Total,Total,ETS_Source,2050,0.06634065998924694
+Final Energy Demand [% of Total],Total,Total,Heat_District,2025,0.06250000000000001
+Final Energy Demand [% of Total],Total,Total,Heat_District,2030,0.06249999999999998
+Final Energy Demand [% of Total],Total,Total,Heat_District,2035,0.06249999999987078
+Final Energy Demand [% of Total],Total,Total,Heat_District,2040,0.062477389707636
+Final Energy Demand [% of Total],Total,Total,Heat_District,2045,0.06243989464845392
+Final Energy Demand [% of Total],Total,Total,Heat_District,2050,0.06221338309458811
+Final Energy Demand [% of Total],Total,Total,Oil,2025,0.3614410063739757
+Final Energy Demand [% of Total],Total,Total,Oil,2030,0.26939154385093733
+Final Energy Demand [% of Total],Total,Total,Oil,2035,0.20785507055126315
+Final Energy Demand [% of Total],Total,Total,Oil,2040,0.189563311013804
+Final Energy Demand [% of Total],Total,Total,Oil,2045,0.15927485046242237
+Final Energy Demand [% of Total],Total,Total,Oil,2050,0.14531056966757966
+Final Energy Demand [% of Total],Total,Total,Gas_Natural,2025,0.038378263037721384
+Final Energy Demand [% of Total],Total,Total,Gas_Natural,2030,0.10152207549057324
+Final Energy Demand [% of Total],Total,Total,Gas_Natural,2035,0.13879103859338873
+Final Energy Demand [% of Total],Total,Total,Gas_Natural,2040,0.13975908945170362
+Final Energy Demand [% of Total],Total,Total,Gas_Natural,2045,0.15052885695722684
+Final Energy Demand [% of Total],Total,Total,Gas_Natural,2050,0.14586492763611222
+Final Energy Demand [% of Total],Total,Total,Hardcoal,2025,0.09160087901073234
+Final Energy Demand [% of Total],Total,Total,Hardcoal,2030,0.08620290249902088
+Final Energy Demand [% of Total],Total,Total,Hardcoal,2035,0.0895306456734673
+Final Energy Demand [% of Total],Total,Total,Hardcoal,2040,0.08661189657274292
+Final Energy Demand [% of Total],Total,Total,Hardcoal,2045,0.07053495911963768
+Final Energy Demand [% of Total],Total,Total,Hardcoal,2050,0.05631871880301281
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Commercial,2025,0.03368831217873859
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Commercial,2030,0.036135805867712596
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Commercial,2035,0.037369571838037026
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Commercial,2040,0.03826255262746381
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Commercial,2045,0.03979793394157772
+Final Energy Demand [% of Total],Total,Total,Area_Rooftop_Commercial,2050,0.04109778076180088
+Final Energy Demand [% of Total],Total,Total,Biomass,2025,0.03622961308038211
+Final Energy Demand [% of Total],Total,Total,Biomass,2030,0.04344413781935975
+Final Energy Demand [% of Total],Total,Total,Biomass,2035,0.04893689918546776
+Final Energy Demand [% of Total],Total,Total,Biomass,2040,0.05961025696162894
+Final Energy Demand [% of Total],Total,Total,Biomass,2045,0.06705811283156145
+Final Energy Demand [% of Total],Total,Total,Biomass,2050,0.07593757031446231
+Final Energy Demand [% of Total],Total,Total,Power,2025,0.05357931399698426
+Final Energy Demand [% of Total],Total,Total,Power,2030,0.05946201538448577
+Final Energy Demand [% of Total],Total,Total,Power,2035,0.06737667708310924
+Final Energy Demand [% of Total],Total,Total,Power,2040,0.08537160995130151
+Final Energy Demand [% of Total],Total,Total,Power,2045,0.11607008541113863
+Final Energy Demand [% of Total],Total,Total,Power,2050,0.14865129362011215
+Final Energy Demand [% of Total],Total,Total,Mobility_Freight,2025,0.029812122610391907
+Final Energy Demand [% of Total],Total,Total,Mobility_Freight,2030,0.03148690113182501
+Final Energy Demand [% of Total],Total,Total,Mobility_Freight,2035,0.032082776384373166
+Final Energy Demand [% of Total],Total,Total,Mobility_Freight,2040,0.031861341920001264
+Final Energy Demand [% of Total],Total,Total,Mobility_Freight,2045,0.03177667781451716
+Final Energy Demand [% of Total],Total,Total,Mobility_Freight,2050,0.031319004142770286
+Final Energy Demand [% of Total],Total,Total,Mobility_Passenger,2025,0.028949088824885297
+Final Energy Demand [% of Total],Total,Total,Mobility_Passenger,2030,0.030525740169143414
+Final Energy Demand [% of Total],Total,Total,Mobility_Passenger,2035,0.031085468257465373
+Final Energy Demand [% of Total],Total,Total,Mobility_Passenger,2040,0.030877541996792265
+Final Energy Demand [% of Total],Total,Total,Mobility_Passenger,2045,0.030798019084736145
+Final Energy Demand [% of Total],Total,Total,Mobility_Passenger,2050,0.030367911399831676
+Final Energy Demand [% of Total],Total,Total,Gas_Bio,2025,0.028134617298256014
+Final Energy Demand [% of Total],Total,Total,Gas_Bio,2030,0.02962152130633159
+Final Energy Demand [% of Total],Total,Total,Gas_Bio,2035,0.030148294408609812
+Final Energy Demand [% of Total],Total,Total,Gas_Bio,2040,0.02995267695616202
+Final Energy Demand [% of Total],Total,Total,Gas_Bio,2045,0.02987784077438617
+Final Energy Demand [% of Total],Total,Total,Gas_Bio,2050,0.0332400092504883
+Final Energy Demand [% of Total],Total,Total,Heat_High_Industrial,2025,0.02736472132786611
+Final Energy Demand [% of Total],Total,Total,Heat_High_Industrial,2030,0.02876932998520593
+Final Energy Demand [% of Total],Total,Total,Heat_High_Industrial,2035,0.02926597517294092
+Final Energy Demand [% of Total],Total,Total,Heat_High_Industrial,2040,0.029081605035176674
+Final Energy Demand [% of Total],Total,Total,Heat_High_Industrial,2045,0.029011053147712167
+Final Energy Demand [% of Total],Total,Total,Heat_High_Industrial,2050,0.02852114425116784
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Industrial,2025,0.026635839015863114
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Industrial,2030,0.027964801386156844
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Industrial,2035,0.028433831369995055
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Industrial,2040,0.028259765690965385
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Industrial,2045,0.028193140451667913
+Final Energy Demand [% of Total],Total,Total,Heat_Low_Industrial,2050,0.027730245907519126
+Final Energy Demand [% of Total],Total,Total,Heat_Medium_Industrial,2025,0.025944778083527967
+Final Energy Demand [% of Total],Total,Total,Heat_Medium_Industrial,2030,0.027204045652582432
+Final Energy Demand [% of Total],Total,Total,Heat_Medium_Industrial,2035,0.0276477012936436
+Final Energy Demand [% of Total],Total,Total,Heat_Medium_Industrial,2040,0.027483099732075498
+Final Energy Demand [% of Total],Total,Total,Heat_Medium_Industrial,2045,0.02742008222237618
+Final Energy Demand [% of Total],Total,Total,Heat_Medium_Industrial,2050,0.026982027645817138
+Final Energy Demand [% of Total],Total,Total,Powerfuel,2025,0.025288669173786325
+Final Energy Demand [% of Total],Total,Total,Powerfuel,2030,0.026483584997272585
+Final Energy Demand [% of Total],Total,Total,Powerfuel,2035,0.026903871101135235
+Final Energy Demand [% of Total],Total,Total,Powerfuel,2040,0.02674798226777836
+Final Energy Demand [% of Total],Total,Total,Powerfuel,2045,0.026688287193165197
+Final Energy Demand [% of Total],Total,Total,Powerfuel,2050,0.026273125448620437
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Residential,2025,1.0
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Residential,2030,1.0
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Residential,2035,1.0
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Residential,2040,1.0
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Residential,2045,1.0
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Residential,2050,1.0
+Final Energy Demand [% of Total],Total,EU27,H2,2025,0.5
+Final Energy Demand [% of Total],Total,EU27,H2,2030,0.5
+Final Energy Demand [% of Total],Total,EU27,H2,2035,0.500000000008269
+Final Energy Demand [% of Total],Total,EU27,H2,2040,0.5014434035044705
+Final Energy Demand [% of Total],Total,EU27,H2,2045,0.5038210201578456
+Final Energy Demand [% of Total],Total,EU27,H2,2050,0.5126239765979843
+Final Energy Demand [% of Total],Total,EU27,Nuclear,2025,0.33333333333333337
+Final Energy Demand [% of Total],Total,EU27,Nuclear,2030,0.3333333333333333
+Final Energy Demand [% of Total],Total,EU27,Nuclear,2035,0.33333333332965825
+Final Energy Demand [% of Total],Total,EU27,Nuclear,2040,0.3326912027623355
+Final Energy Demand [% of Total],Total,EU27,Nuclear,2045,0.33163076512042755
+Final Energy Demand [% of Total],Total,EU27,Nuclear,2050,0.32767505710308553
+Final Energy Demand [% of Total],Total,EU27,Lignite,2025,0.25
+Final Energy Demand [% of Total],Total,EU27,Lignite,2030,0.25
+Final Energy Demand [% of Total],Total,EU27,Lignite,2035,0.24999999999793276
+Final Energy Demand [% of Total],Total,EU27,Lignite,2040,0.24963862751757487
+Final Energy Demand [% of Total],Total,EU27,Lignite,2045,0.2490410809113712
+Final Energy Demand [% of Total],Total,EU27,Lignite,2050,0.2468036552694261
+Final Energy Demand [% of Total],Total,EU27,Gas_Synth,2025,0.19999999999999998
+Final Energy Demand [% of Total],Total,EU27,Gas_Synth,2030,0.2
+Final Energy Demand [% of Total],Total,EU27,Gas_Synth,2035,0.19999999999867696
+Final Energy Demand [% of Total],Total,EU27,Gas_Synth,2040,0.19976865472979624
+Final Energy Demand [% of Total],Total,EU27,Gas_Synth,2045,0.19938582062461607
+Final Energy Demand [% of Total],Total,EU27,Gas_Synth,2050,0.19794909505305666
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Residential,2025,0.16666666666666666
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Residential,2030,0.16666666666666666
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Residential,2035,0.1666666666657479
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Residential,2040,0.1665059792504637
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Residential,2045,0.16623993480328117
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Residential,2050,0.1652399888029379
+Final Energy Demand [% of Total],Total,EU27,Biofuel,2025,0.14285714285714285
+Final Energy Demand [% of Total],Total,EU27,Biofuel,2030,0.14285714285714285
+Final Energy Demand [% of Total],Total,EU27,Biofuel,2035,0.14285714285646783
+Final Energy Demand [% of Total],Total,EU27,Biofuel,2040,0.14273907053391344
+Final Energy Demand [% of Total],Total,EU27,Biofuel,2045,0.14254351085252637
+Final Energy Demand [% of Total],Total,EU27,Biofuel,2050,0.14446561004686304
+Final Energy Demand [% of Total],Total,EU27,LNG,2025,0.125
+Final Energy Demand [% of Total],Total,EU27,LNG,2030,0.12499999999999999
+Final Energy Demand [% of Total],Total,EU27,LNG,2035,0.12499999999948319
+Final Energy Demand [% of Total],Total,EU27,LNG,2040,0.12490959153713238
+Final Energy Demand [% of Total],Total,EU27,LNG,2045,0.12475980958148836
+Final Energy Demand [% of Total],Total,EU27,LNG,2050,0.12385876592999247
+Final Energy Demand [% of Total],Total,EU27,LBG,2025,0.11111111111111112
+Final Energy Demand [% of Total],Total,EU27,LBG,2030,0.11111111111111109
+Final Energy Demand [% of Total],Total,EU27,LBG,2035,0.11111111111070276
+Final Energy Demand [% of Total],Total,EU27,LBG,2040,0.11103967152280185
+Final Energy Demand [% of Total],Total,EU27,LBG,2045,0.11092129050015594
+Final Energy Demand [% of Total],Total,EU27,LBG,2050,0.1102084796460162
+Final Energy Demand [% of Total],Total,EU27,LSG,2025,0.10000000000000002
+Final Energy Demand [% of Total],Total,EU27,LSG,2030,0.09999999999999998
+Final Energy Demand [% of Total],Total,EU27,LSG,2035,0.09999999999966926
+Final Energy Demand [% of Total],Total,EU27,LSG,2040,0.0999421302126951
+Final Energy Demand [% of Total],Total,EU27,LSG,2045,0.09984621903340898
+Final Energy Demand [% of Total],Total,EU27,LSG,2050,0.0992682740823197
+Final Energy Demand [% of Total],Total,EU27,LH2,2025,0.09090909090909093
+Final Energy Demand [% of Total],Total,EU27,LH2,2030,0.09090909090909088
+Final Energy Demand [% of Total],Total,EU27,LH2,2035,0.09090909090881756
+Final Energy Demand [% of Total],Total,EU27,LH2,2040,0.09086126212237125
+Final Energy Demand [% of Total],Total,EU27,LH2,2045,0.09078198143114773
+Final Energy Demand [% of Total],Total,EU27,LH2,2050,0.09030395620685938
+Final Energy Demand [% of Total],Total,EU27,Air,2025,0.08333333333333336
+Final Energy Demand [% of Total],Total,EU27,Air,2030,0.08333333333333331
+Final Energy Demand [% of Total],Total,EU27,Air,2035,0.08333333333310364
+Final Energy Demand [% of Total],Total,EU27,Air,2040,0.0832931421046085
+Final Energy Demand [% of Total],Total,EU27,Air,2045,0.08322651361735761
+Final Energy Demand [% of Total],Total,EU27,Air,2050,0.08282456987593131
+Final Energy Demand [% of Total],Total,EU27,DAC_Dummy,2025,0.07692307692307694
+Final Energy Demand [% of Total],Total,EU27,DAC_Dummy,2030,0.0769230769230769
+Final Energy Demand [% of Total],Total,EU27,DAC_Dummy,2035,0.0769230769228812
+Final Energy Demand [% of Total],Total,EU27,DAC_Dummy,2040,0.07688882987183657
+Final Energy Demand [% of Total],Total,EU27,DAC_Dummy,2045,0.07683204996471939
+Final Energy Demand [% of Total],Total,EU27,DAC_Dummy,2050,0.07648937065162942
+Final Energy Demand [% of Total],Total,EU27,ETS,2025,0.07142857142857145
+Final Energy Demand [% of Total],Total,EU27,ETS,2030,0.07142857142857141
+Final Energy Demand [% of Total],Total,EU27,ETS,2035,0.07142857142840266
+Final Energy Demand [% of Total],Total,EU27,ETS,2040,0.07139904114428164
+Final Energy Demand [% of Total],Total,EU27,ETS,2045,0.07135007726342901
+Final Energy Demand [% of Total],Total,EU27,ETS,2050,0.07105445974383215
+Final Energy Demand [% of Total],Total,EU27,ETS_Source,2025,0.06666666666666668
+Final Energy Demand [% of Total],Total,EU27,ETS_Source,2030,0.06666666666666665
+Final Energy Demand [% of Total],Total,EU27,ETS_Source,2035,0.06666666666651964
+Final Energy Demand [% of Total],Total,EU27,ETS_Source,2040,0.06664094179888908
+Final Energy Demand [% of Total],Total,EU27,ETS_Source,2045,0.066598284517494
+Final Energy Demand [% of Total],Total,EU27,ETS_Source,2050,0.06634065998924694
+Final Energy Demand [% of Total],Total,EU27,Heat_District,2025,0.06250000000000001
+Final Energy Demand [% of Total],Total,EU27,Heat_District,2030,0.06249999999999998
+Final Energy Demand [% of Total],Total,EU27,Heat_District,2035,0.06249999999987078
+Final Energy Demand [% of Total],Total,EU27,Heat_District,2040,0.062477389707636
+Final Energy Demand [% of Total],Total,EU27,Heat_District,2045,0.06243989464845392
+Final Energy Demand [% of Total],Total,EU27,Heat_District,2050,0.06221338309458811
+Final Energy Demand [% of Total],Total,EU27,Oil,2025,0.3614410063739757
+Final Energy Demand [% of Total],Total,EU27,Oil,2030,0.26939154385093733
+Final Energy Demand [% of Total],Total,EU27,Oil,2035,0.20785507055126315
+Final Energy Demand [% of Total],Total,EU27,Oil,2040,0.189563311013804
+Final Energy Demand [% of Total],Total,EU27,Oil,2045,0.15927485046242237
+Final Energy Demand [% of Total],Total,EU27,Oil,2050,0.14531056966757966
+Final Energy Demand [% of Total],Total,EU27,Gas_Natural,2025,0.038378263037721384
+Final Energy Demand [% of Total],Total,EU27,Gas_Natural,2030,0.10152207549057324
+Final Energy Demand [% of Total],Total,EU27,Gas_Natural,2035,0.13879103859338873
+Final Energy Demand [% of Total],Total,EU27,Gas_Natural,2040,0.13975908945170362
+Final Energy Demand [% of Total],Total,EU27,Gas_Natural,2045,0.15052885695722684
+Final Energy Demand [% of Total],Total,EU27,Gas_Natural,2050,0.14586492763611222
+Final Energy Demand [% of Total],Total,EU27,Hardcoal,2025,0.09160087901073234
+Final Energy Demand [% of Total],Total,EU27,Hardcoal,2030,0.08620290249902088
+Final Energy Demand [% of Total],Total,EU27,Hardcoal,2035,0.0895306456734673
+Final Energy Demand [% of Total],Total,EU27,Hardcoal,2040,0.08661189657274292
+Final Energy Demand [% of Total],Total,EU27,Hardcoal,2045,0.07053495911963768
+Final Energy Demand [% of Total],Total,EU27,Hardcoal,2050,0.05631871880301281
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Commercial,2025,0.03368831217873859
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Commercial,2030,0.036135805867712596
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Commercial,2035,0.037369571838037026
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Commercial,2040,0.03826255262746381
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Commercial,2045,0.03979793394157772
+Final Energy Demand [% of Total],Total,EU27,Area_Rooftop_Commercial,2050,0.04109778076180088
+Final Energy Demand [% of Total],Total,EU27,Biomass,2025,0.03622961308038211
+Final Energy Demand [% of Total],Total,EU27,Biomass,2030,0.04344413781935975
+Final Energy Demand [% of Total],Total,EU27,Biomass,2035,0.04893689918546776
+Final Energy Demand [% of Total],Total,EU27,Biomass,2040,0.05961025696162894
+Final Energy Demand [% of Total],Total,EU27,Biomass,2045,0.06705811283156145
+Final Energy Demand [% of Total],Total,EU27,Biomass,2050,0.07593757031446231
+Final Energy Demand [% of Total],Total,EU27,Power,2025,0.05357931399698426
+Final Energy Demand [% of Total],Total,EU27,Power,2030,0.05946201538448577
+Final Energy Demand [% of Total],Total,EU27,Power,2035,0.06737667708310924
+Final Energy Demand [% of Total],Total,EU27,Power,2040,0.08537160995130151
+Final Energy Demand [% of Total],Total,EU27,Power,2045,0.11607008541113863
+Final Energy Demand [% of Total],Total,EU27,Power,2050,0.14865129362011215
+Final Energy Demand [% of Total],Total,EU27,Mobility_Freight,2025,0.029812122610391907
+Final Energy Demand [% of Total],Total,EU27,Mobility_Freight,2030,0.03148690113182501
+Final Energy Demand [% of Total],Total,EU27,Mobility_Freight,2035,0.032082776384373166
+Final Energy Demand [% of Total],Total,EU27,Mobility_Freight,2040,0.031861341920001264
+Final Energy Demand [% of Total],Total,EU27,Mobility_Freight,2045,0.03177667781451716
+Final Energy Demand [% of Total],Total,EU27,Mobility_Freight,2050,0.031319004142770286
+Final Energy Demand [% of Total],Total,EU27,Mobility_Passenger,2025,0.028949088824885297
+Final Energy Demand [% of Total],Total,EU27,Mobility_Passenger,2030,0.030525740169143414
+Final Energy Demand [% of Total],Total,EU27,Mobility_Passenger,2035,0.031085468257465373
+Final Energy Demand [% of Total],Total,EU27,Mobility_Passenger,2040,0.030877541996792265
+Final Energy Demand [% of Total],Total,EU27,Mobility_Passenger,2045,0.030798019084736145
+Final Energy Demand [% of Total],Total,EU27,Mobility_Passenger,2050,0.030367911399831676
+Final Energy Demand [% of Total],Total,EU27,Gas_Bio,2025,0.028134617298256014
+Final Energy Demand [% of Total],Total,EU27,Gas_Bio,2030,0.02962152130633159
+Final Energy Demand [% of Total],Total,EU27,Gas_Bio,2035,0.030148294408609812
+Final Energy Demand [% of Total],Total,EU27,Gas_Bio,2040,0.02995267695616202
+Final Energy Demand [% of Total],Total,EU27,Gas_Bio,2045,0.02987784077438617
+Final Energy Demand [% of Total],Total,EU27,Gas_Bio,2050,0.0332400092504883
+Final Energy Demand [% of Total],Total,EU27,Heat_High_Industrial,2025,0.02736472132786611
+Final Energy Demand [% of Total],Total,EU27,Heat_High_Industrial,2030,0.02876932998520593
+Final Energy Demand [% of Total],Total,EU27,Heat_High_Industrial,2035,0.02926597517294092
+Final Energy Demand [% of Total],Total,EU27,Heat_High_Industrial,2040,0.029081605035176674
+Final Energy Demand [% of Total],Total,EU27,Heat_High_Industrial,2045,0.029011053147712167
+Final Energy Demand [% of Total],Total,EU27,Heat_High_Industrial,2050,0.02852114425116784
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Industrial,2025,0.026635839015863114
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Industrial,2030,0.027964801386156844
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Industrial,2035,0.028433831369995055
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Industrial,2040,0.028259765690965385
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Industrial,2045,0.028193140451667913
+Final Energy Demand [% of Total],Total,EU27,Heat_Low_Industrial,2050,0.027730245907519126
+Final Energy Demand [% of Total],Total,EU27,Heat_Medium_Industrial,2025,0.025944778083527967
+Final Energy Demand [% of Total],Total,EU27,Heat_Medium_Industrial,2030,0.027204045652582432
+Final Energy Demand [% of Total],Total,EU27,Heat_Medium_Industrial,2035,0.0276477012936436
+Final Energy Demand [% of Total],Total,EU27,Heat_Medium_Industrial,2040,0.027483099732075498
+Final Energy Demand [% of Total],Total,EU27,Heat_Medium_Industrial,2045,0.02742008222237618
+Final Energy Demand [% of Total],Total,EU27,Heat_Medium_Industrial,2050,0.026982027645817138
+Final Energy Demand [% of Total],Total,EU27,Powerfuel,2025,0.025288669173786325
+Final Energy Demand [% of Total],Total,EU27,Powerfuel,2030,0.026483584997272585
+Final Energy Demand [% of Total],Total,EU27,Powerfuel,2035,0.026903871101135235
+Final Energy Demand [% of Total],Total,EU27,Powerfuel,2040,0.02674798226777836
+Final Energy Demand [% of Total],Total,EU27,Powerfuel,2045,0.026688287193165197
+Final Energy Demand [% of Total],Total,EU27,Powerfuel,2050,0.026273125448620437
+Primary Energy [TWh],Total,Dakar,Oil,2025,18.026727004055896
+Primary Energy [TWh],Total,Dakar,Oil,2030,12.713204379600063
+Primary Energy [TWh],Total,Dakar,Oil,2035,8.460533881906473
+Primary Energy [TWh],Total,Dakar,Oil,2040,7.945018124556562
+Primary Energy [TWh],Total,Dakar,Oil,2045,6.18053350350904
+Primary Energy [TWh],Total,Dakar,Oil,2050,6.228436901645535
+Primary Energy [TWh],Total,Dakar,Hardcoal,2025,3.4185397294037276
+Primary Energy [TWh],Total,Dakar,Hardcoal,2030,2.3786279592362325
+Primary Energy [TWh],Total,Dakar,Hardcoal,2035,2.652268614294542
+Primary Energy [TWh],Total,Dakar,Hardcoal,2040,2.561012405444134
+Primary Energy [TWh],Total,Dakar,Hardcoal,2045,2.004310841888687
+Primary Energy [TWh],Total,Dakar,Hardcoal,2050,0.9441052121172678
+Primary Energy [TWh],Total,Dakar,Biomass,2025,0.26114879287650045
+Primary Energy [TWh],Total,Dakar,Biomass,2030,0.6586833276553256
+Primary Energy [TWh],Total,Dakar,Biomass,2035,0.9533333333333333
+Primary Energy [TWh],Total,Dakar,Biomass,2040,0.9766666666666667
+Primary Energy [TWh],Total,Dakar,Biomass,2045,0.9988888888888889
+Primary Energy [TWh],Total,Dakar,Biomass,2050,1.0233333333333334
+Primary Energy [TWh],Total,Dakar,Power,2025,0.02266624214665989
+Primary Energy [TWh],Total,Dakar,Power,2030,0.12759869999928644
+Primary Energy [TWh],Total,Dakar,Power,2035,0.26768129649275707
+Primary Energy [TWh],Total,Dakar,Power,2040,0.46608823060200844
+Primary Energy [TWh],Total,Dakar,Power,2045,0.6420485830418378
+Primary Energy [TWh],Total,Dakar,Power,2050,0.6872787025737414
+Primary Energy [TWh],Total,Dakar,Gas_Bio,2050,0.5555555555555556
+Primary Energy [TWh],Total,Diourbel,Oil,2025,1.7021214850062192
+Primary Energy [TWh],Total,Diourbel,Oil,2030,1.6940660251997626
+Primary Energy [TWh],Total,Diourbel,Oil,2035,1.962701690638732
+Primary Energy [TWh],Total,Diourbel,Oil,2040,2.032328812683819
+Primary Energy [TWh],Total,Diourbel,Oil,2045,1.7134740665802508
+Primary Energy [TWh],Total,Diourbel,Oil,2050,1.5730282336220354
+Primary Energy [TWh],Total,Diourbel,Biomass,2025,0.027318900251308616
+Primary Energy [TWh],Total,Diourbel,Biomass,2030,0.07782894932744706
+Primary Energy [TWh],Total,Diourbel,Biomass,2035,0.1682141347491687
+Primary Energy [TWh],Total,Diourbel,Biomass,2040,0.4835270931456379
+Primary Energy [TWh],Total,Diourbel,Biomass,2045,0.7576129244840114
+Primary Energy [TWh],Total,Diourbel,Biomass,2050,1.0296110049794005
+Primary Energy [TWh],Total,Diourbel,Power,2025,0.056307266946681304
+Primary Energy [TWh],Total,Diourbel,Power,2030,0.07179293313369424
+Primary Energy [TWh],Total,Diourbel,Power,2035,0.08618665112510111
+Primary Energy [TWh],Total,Diourbel,Power,2040,0.47963387430823806
+Primary Energy [TWh],Total,Diourbel,Power,2045,2.0523739024565737
+Primary Energy [TWh],Total,Diourbel,Power,2050,3.509913794202754
+Primary Energy [TWh],Total,Diourbel,Gas_Bio,2050,0.015683495594540766
+Primary Energy [TWh],Total,Thies,Oil,2025,5.588833860405156
+Primary Energy [TWh],Total,Thies,Oil,2030,4.390572512085099
+Primary Energy [TWh],Total,Thies,Oil,2035,1.7871472811445592
+Primary Energy [TWh],Total,Thies,Oil,2040,2.552591091634083
+Primary Energy [TWh],Total,Thies,Oil,2045,2.404895676270073
+Primary Energy [TWh],Total,Thies,Oil,2050,2.4596970609583146
+Primary Energy [TWh],Total,Thies,Hardcoal,2025,3.5054223468139205
+Primary Energy [TWh],Total,Thies,Hardcoal,2030,4.612879992020605
+Primary Energy [TWh],Total,Thies,Hardcoal,2035,5.846823729358153
+Primary Energy [TWh],Total,Thies,Hardcoal,2040,6.420981918079022
+Primary Energy [TWh],Total,Thies,Hardcoal,2045,4.140310426319611
+Primary Energy [TWh],Total,Thies,Hardcoal,2050,2.1588964834299893
+Primary Energy [TWh],Total,Thies,Biomass,2025,0.05240556182839868
+Primary Energy [TWh],Total,Thies,Biomass,2030,0.15887670291914546
+Primary Energy [TWh],Total,Thies,Biomass,2035,0.3894857788600141
+Primary Energy [TWh],Total,Thies,Biomass,2040,1.245876179139696
+Primary Energy [TWh],Total,Thies,Biomass,2045,1.8026502677560163
+Primary Energy [TWh],Total,Thies,Biomass,2050,2.272222222222222
+Primary Energy [TWh],Total,Thies,Power,2025,0.5813575735626956
+Primary Energy [TWh],Total,Thies,Power,2030,0.7631855414067212
+Primary Energy [TWh],Total,Thies,Power,2035,1.00020930459188
+Primary Energy [TWh],Total,Thies,Power,2040,2.287612954446727
+Primary Energy [TWh],Total,Thies,Power,2045,5.315177792793349
+Primary Energy [TWh],Total,Thies,Power,2050,7.759505398200624
+Primary Energy [TWh],Total,Thies,Gas_Bio,2050,0.26666666666666666
+Primary Energy [TWh],Total,LS,Oil,2025,1.8379338103766114
+Primary Energy [TWh],Total,LS,Oil,2030,1.8229614696917489
+Primary Energy [TWh],Total,LS,Oil,2035,2.037835007701767
+Primary Energy [TWh],Total,LS,Oil,2040,1.8186903310028224
+Primary Energy [TWh],Total,LS,Oil,2045,1.6357714754475345
+Primary Energy [TWh],Total,LS,Oil,2050,1.517388907547208
+Primary Energy [TWh],Total,LS,Gas_Natural,2030,7.934142828759203
+Primary Energy [TWh],Total,LS,Gas_Natural,2035,14.67255210317751
+Primary Energy [TWh],Total,LS,Gas_Natural,2040,16.85441732543119
+Primary Energy [TWh],Total,LS,Gas_Natural,2045,20.80010474387481
+Primary Energy [TWh],Total,LS,Gas_Natural,2050,21.853381357502656
+Primary Energy [TWh],Total,LS,Hardcoal,2035,6.147133247213054e-9
+Primary Energy [TWh],Total,LS,Hardcoal,2040,8.259494800261945e-9
+Primary Energy [TWh],Total,LS,Hardcoal,2045,1.520988859070084e-8
+Primary Energy [TWh],Total,LS,Hardcoal,2050,6.58075132798827e-9
+Primary Energy [TWh],Total,LS,Biomass,2025,0.026960354143014433
+Primary Energy [TWh],Total,LS,Biomass,2030,0.07886001271419628
+Primary Energy [TWh],Total,LS,Biomass,2035,0.1733810620192396
+Primary Energy [TWh],Total,LS,Biomass,2040,0.4970377380314636
+Primary Energy [TWh],Total,LS,Biomass,2045,0.7235130207477053
+Primary Energy [TWh],Total,LS,Biomass,2050,1.0040814212156952
+Primary Energy [TWh],Total,LS,Power,2025,0.07635282512640786
+Primary Energy [TWh],Total,LS,Power,2030,0.8339417424231985
+Primary Energy [TWh],Total,LS,Power,2035,2.016192668157061
+Primary Energy [TWh],Total,LS,Power,2040,4.698913879065528
+Primary Energy [TWh],Total,LS,Power,2045,7.398220617780278
+Primary Energy [TWh],Total,LS,Power,2050,8.714234150062609
+Primary Energy [TWh],Total,LS,Gas_Bio,2025,6.496349797222225e-10
+Primary Energy [TWh],Total,LS,Gas_Bio,2045,8.872979165301163e-12
+Primary Energy [TWh],Total,LS,Gas_Bio,2050,0.22222222222222224
+Primary Energy [TWh],Total,FKK,Oil,2025,3.5201779123469885
+Primary Energy [TWh],Total,FKK,Oil,2030,2.2674606127689456
+Primary Energy [TWh],Total,FKK,Oil,2035,2.5392536839842603
+Primary Energy [TWh],Total,FKK,Oil,2040,2.4492295875892096
+Primary Energy [TWh],Total,FKK,Oil,2045,2.073014866777617
+Primary Energy [TWh],Total,FKK,Oil,2050,1.8230274956984762
+Primary Energy [TWh],Total,FKK,Hardcoal,2030,2.2409057794244044e-9
+Primary Energy [TWh],Total,FKK,Biomass,2025,0.029181026813738714
+Primary Energy [TWh],Total,FKK,Biomass,2030,0.1099386118644154
+Primary Energy [TWh],Total,FKK,Biomass,2035,0.20525496426695186
+Primary Energy [TWh],Total,FKK,Biomass,2040,0.4363244710346084
+Primary Energy [TWh],Total,FKK,Biomass,2045,0.6795690394627186
+Primary Energy [TWh],Total,FKK,Biomass,2050,1.1199999999999999
+Primary Energy [TWh],Total,FKK,Power,2025,0.1056830922175553
+Primary Energy [TWh],Total,FKK,Power,2030,0.13757971449714446
+Primary Energy [TWh],Total,FKK,Power,2035,0.17392917556210702
+Primary Energy [TWh],Total,FKK,Power,2040,0.21389389112348772
+Primary Energy [TWh],Total,FKK,Power,2045,1.2045224358754432
+Primary Energy [TWh],Total,FKK,Power,2050,3.2572823863557034
+Primary Energy [TWh],Total,FKK,Gas_Bio,2050,0.006441451399156693
+Primary Energy [TWh],Total,ZS,Oil,2025,0.8584476055298615
+Primary Energy [TWh],Total,ZS,Oil,2030,0.8221479130083817
+Primary Energy [TWh],Total,ZS,Oil,2035,0.9210699335989684
+Primary Energy [TWh],Total,ZS,Oil,2040,0.9581730028748001
+Primary Energy [TWh],Total,ZS,Oil,2045,0.8525198688267545
+Primary Energy [TWh],Total,ZS,Oil,2050,0.8035633032684496
+Primary Energy [TWh],Total,ZS,Hardcoal,2030,2.202866659931702e-9
+Primary Energy [TWh],Total,ZS,Biomass,2025,0.009796404958873019
+Primary Energy [TWh],Total,ZS,Biomass,2030,0.033287472749231446
+Primary Energy [TWh],Total,ZS,Biomass,2035,0.09176468819864424
+Primary Energy [TWh],Total,ZS,Biomass,2040,0.3026463554459242
+Primary Energy [TWh],Total,ZS,Biomass,2045,0.5540084749667887
+Primary Energy [TWh],Total,ZS,Biomass,2050,0.84
+Primary Energy [TWh],Total,ZS,Gas_Bio,2050,0.004759328985932329
+Primary Energy [TWh],Total,MTKK,Oil,2025,2.741260365626511
+Primary Energy [TWh],Total,MTKK,Oil,2030,2.6535289018801644
+Primary Energy [TWh],Total,MTKK,Oil,2035,3.100722187552604
+Primary Energy [TWh],Total,MTKK,Oil,2040,3.1824498313277156
+Primary Energy [TWh],Total,MTKK,Oil,2045,2.9496523127150067
+Primary Energy [TWh],Total,MTKK,Oil,2050,2.7163072341458085
+Primary Energy [TWh],Total,MTKK,Hardcoal,2030,6.172043141468832e-9
+Primary Energy [TWh],Total,MTKK,Hardcoal,2035,5.860515786082838e-9
+Primary Energy [TWh],Total,MTKK,Hardcoal,2040,1.0398008185203311e-8
+Primary Energy [TWh],Total,MTKK,Hardcoal,2045,1.4324006914315418e-8
+Primary Energy [TWh],Total,MTKK,Hardcoal,2050,2.2042505842385213e-8
+Primary Energy [TWh],Total,MTKK,Biomass,2025,0.0861204620115334
+Primary Energy [TWh],Total,MTKK,Biomass,2030,0.2645998212544777
+Primary Energy [TWh],Total,MTKK,Biomass,2035,0.4709274250187358
+Primary Energy [TWh],Total,MTKK,Biomass,2040,1.0691973877968086
+Primary Energy [TWh],Total,MTKK,Biomass,2045,1.5414541423493342
+Primary Energy [TWh],Total,MTKK,Biomass,2050,2.8966666666666665
+Primary Energy [TWh],Total,MTKK,Power,2025,0.8029351499999999
+Primary Energy [TWh],Total,MTKK,Power,2030,1.0755220479388126
+Primary Energy [TWh],Total,MTKK,Power,2035,1.4501767760890483
+Primary Energy [TWh],Total,MTKK,Power,2040,1.8820173876582493
+Primary Energy [TWh],Total,MTKK,Power,2045,2.9133338971250033
+Primary Energy [TWh],Total,MTKK,Power,2050,8.912416639217767
+Primary Energy [TWh],Total,MTKK,Gas_Bio,2025,6.496349797222223e-10
+Primary Energy [TWh],Total,MTKK,Gas_Bio,2050,0.235039373283361
+Primary Energy [TWh],Total,Total,Oil,2025,34.275502043347245
+Primary Energy [TWh],Total,Total,Oil,2030,26.363941814234167
+Primary Energy [TWh],Total,Total,Oil,2035,20.809263666527364
+Primary Energy [TWh],Total,Total,Oil,2040,20.93848078166901
+Primary Energy [TWh],Total,Total,Oil,2045,17.809861770126275
+Primary Energy [TWh],Total,Total,Oil,2050,17.121449136885825
+Primary Energy [TWh],Total,Total,Hardcoal,2025,6.923962076217649
+Primary Energy [TWh],Total,Total,Hardcoal,2030,6.991507961872653
+Primary Energy [TWh],Total,Total,Hardcoal,2035,8.499092355660343
+Primary Energy [TWh],Total,Total,Hardcoal,2040,8.98199434218066
+Primary Energy [TWh],Total,Total,Hardcoal,2045,6.1446212977421935
+Primary Energy [TWh],Total,Total,Hardcoal,2050,3.1030017241705146
+Primary Energy [TWh],Total,Total,Biomass,2025,0.49293150288336735
+Primary Energy [TWh],Total,Total,Biomass,2030,1.3820748984842388
+Primary Energy [TWh],Total,Total,Biomass,2035,2.4523613864460874
+Primary Energy [TWh],Total,Total,Biomass,2040,5.011275891260806
+Primary Energy [TWh],Total,Total,Biomass,2045,7.057696758655463
+Primary Energy [TWh],Total,Total,Biomass,2050,10.185914648417318
+Primary Energy [TWh],Total,Total,Power,2025,1.64530215
+Primary Energy [TWh],Total,Total,Power,2030,3.0096206793988576
+Primary Energy [TWh],Total,Total,Power,2035,4.9943758720179545
+Primary Energy [TWh],Total,Total,Power,2040,10.02816021720424
+Primary Energy [TWh],Total,Total,Power,2045,19.525677229072485
+Primary Energy [TWh],Total,Total,Power,2050,32.8406310706132
+Primary Energy [TWh],Total,Total,Gas_Bio,2050,1.3063680937074351
+Primary Energy [TWh],Total,Total,Gas_Natural,2030,7.934142828759203
+Primary Energy [TWh],Total,Total,Gas_Natural,2035,14.67255210317751
+Primary Energy [TWh],Total,Total,Gas_Natural,2040,16.85441732543119
+Primary Energy [TWh],Total,Total,Gas_Natural,2045,20.80010474387481
+Primary Energy [TWh],Total,Total,Gas_Natural,2050,21.853381357502656
+Primary Energy [TWh],Total,Total,Gas_Bio,2025,1.2992699594444449e-9
+Primary Energy [TWh],Total,Total,Gas_Bio,2045,8.872979165301163e-12
+Primary Energy [TWh],Total,EU27,Oil,2025,34.275502043347245
+Primary Energy [TWh],Total,EU27,Oil,2030,26.363941814234167
+Primary Energy [TWh],Total,EU27,Oil,2035,20.809263666527364
+Primary Energy [TWh],Total,EU27,Oil,2040,20.93848078166901
+Primary Energy [TWh],Total,EU27,Oil,2045,17.809861770126275
+Primary Energy [TWh],Total,EU27,Oil,2050,17.121449136885825
+Primary Energy [TWh],Total,EU27,Hardcoal,2025,6.923962076217649
+Primary Energy [TWh],Total,EU27,Hardcoal,2030,6.991507961872653
+Primary Energy [TWh],Total,EU27,Hardcoal,2035,8.499092355660343
+Primary Energy [TWh],Total,EU27,Hardcoal,2040,8.98199434218066
+Primary Energy [TWh],Total,EU27,Hardcoal,2045,6.1446212977421935
+Primary Energy [TWh],Total,EU27,Hardcoal,2050,3.1030017241705146
+Primary Energy [TWh],Total,EU27,Biomass,2025,0.49293150288336735
+Primary Energy [TWh],Total,EU27,Biomass,2030,1.3820748984842388
+Primary Energy [TWh],Total,EU27,Biomass,2035,2.4523613864460874
+Primary Energy [TWh],Total,EU27,Biomass,2040,5.011275891260806
+Primary Energy [TWh],Total,EU27,Biomass,2045,7.057696758655463
+Primary Energy [TWh],Total,EU27,Biomass,2050,10.185914648417318
+Primary Energy [TWh],Total,EU27,Power,2025,1.64530215
+Primary Energy [TWh],Total,EU27,Power,2030,3.0096206793988576
+Primary Energy [TWh],Total,EU27,Power,2035,4.9943758720179545
+Primary Energy [TWh],Total,EU27,Power,2040,10.02816021720424
+Primary Energy [TWh],Total,EU27,Power,2045,19.525677229072485
+Primary Energy [TWh],Total,EU27,Power,2050,32.8406310706132
+Primary Energy [TWh],Total,EU27,Gas_Bio,2050,1.3063680937074351
+Primary Energy [TWh],Total,EU27,Gas_Natural,2030,7.934142828759203
+Primary Energy [TWh],Total,EU27,Gas_Natural,2035,14.67255210317751
+Primary Energy [TWh],Total,EU27,Gas_Natural,2040,16.85441732543119
+Primary Energy [TWh],Total,EU27,Gas_Natural,2045,20.80010474387481
+Primary Energy [TWh],Total,EU27,Gas_Natural,2050,21.853381357502656
+Primary Energy [TWh],Total,EU27,Gas_Bio,2025,1.2992699594444449e-9
+Primary Energy [TWh],Total,EU27,Gas_Bio,2045,8.872979165301163e-12
+Primary Energy [% of Total],Total,Dakar,H2,2025,NaN
+Primary Energy [% of Total],Total,Dakar,H2,2030,NaN
+Primary Energy [% of Total],Total,Dakar,H2,2035,NaN
+Primary Energy [% of Total],Total,Dakar,H2,2040,NaN
+Primary Energy [% of Total],Total,Dakar,H2,2045,NaN
+Primary Energy [% of Total],Total,Dakar,H2,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Lignite,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Lignite,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Lignite,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Lignite,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Lignite,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Lignite,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,Dakar,LNG,2025,NaN
+Primary Energy [% of Total],Total,Dakar,LNG,2030,NaN
+Primary Energy [% of Total],Total,Dakar,LNG,2035,NaN
+Primary Energy [% of Total],Total,Dakar,LNG,2040,NaN
+Primary Energy [% of Total],Total,Dakar,LNG,2045,NaN
+Primary Energy [% of Total],Total,Dakar,LNG,2050,NaN
+Primary Energy [% of Total],Total,Dakar,LBG,2025,NaN
+Primary Energy [% of Total],Total,Dakar,LBG,2030,NaN
+Primary Energy [% of Total],Total,Dakar,LBG,2035,NaN
+Primary Energy [% of Total],Total,Dakar,LBG,2040,NaN
+Primary Energy [% of Total],Total,Dakar,LBG,2045,NaN
+Primary Energy [% of Total],Total,Dakar,LBG,2050,NaN
+Primary Energy [% of Total],Total,Dakar,LSG,2025,NaN
+Primary Energy [% of Total],Total,Dakar,LSG,2030,NaN
+Primary Energy [% of Total],Total,Dakar,LSG,2035,NaN
+Primary Energy [% of Total],Total,Dakar,LSG,2040,NaN
+Primary Energy [% of Total],Total,Dakar,LSG,2045,NaN
+Primary Energy [% of Total],Total,Dakar,LSG,2050,NaN
+Primary Energy [% of Total],Total,Dakar,LH2,2025,NaN
+Primary Energy [% of Total],Total,Dakar,LH2,2030,NaN
+Primary Energy [% of Total],Total,Dakar,LH2,2035,NaN
+Primary Energy [% of Total],Total,Dakar,LH2,2040,NaN
+Primary Energy [% of Total],Total,Dakar,LH2,2045,NaN
+Primary Energy [% of Total],Total,Dakar,LH2,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Air,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Air,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Air,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Air,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Air,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Air,2050,NaN
+Primary Energy [% of Total],Total,Dakar,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,Dakar,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,Dakar,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,Dakar,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,Dakar,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,Dakar,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,Dakar,ETS,2025,NaN
+Primary Energy [% of Total],Total,Dakar,ETS,2030,NaN
+Primary Energy [% of Total],Total,Dakar,ETS,2035,NaN
+Primary Energy [% of Total],Total,Dakar,ETS,2040,NaN
+Primary Energy [% of Total],Total,Dakar,ETS,2045,NaN
+Primary Energy [% of Total],Total,Dakar,ETS,2050,NaN
+Primary Energy [% of Total],Total,Dakar,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,Dakar,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,Dakar,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,Dakar,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,Dakar,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,Dakar,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,Dakar,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,Dakar,Oil,2025,1.0
+Primary Energy [% of Total],Total,Dakar,Oil,2030,1.0
+Primary Energy [% of Total],Total,Dakar,Oil,2035,1.0
+Primary Energy [% of Total],Total,Dakar,Oil,2040,1.0
+Primary Energy [% of Total],Total,Dakar,Oil,2045,1.0
+Primary Energy [% of Total],Total,Dakar,Oil,2050,1.0
+Primary Energy [% of Total],Total,Dakar,Hardcoal,2025,0.15940765726499484
+Primary Energy [% of Total],Total,Dakar,Hardcoal,2030,0.15761028255762113
+Primary Energy [% of Total],Total,Dakar,Hardcoal,2035,0.23866784415553483
+Primary Energy [% of Total],Total,Dakar,Hardcoal,2040,0.24376593977439778
+Primary Energy [% of Total],Total,Dakar,Hardcoal,2045,0.24488075243797333
+Primary Energy [% of Total],Total,Dakar,Hardcoal,2050,0.1316276986796218
+Primary Energy [% of Total],Total,Dakar,Biomass,2025,0.012030949677511326
+Primary Energy [% of Total],Total,Dakar,Biomass,2030,0.04181979445007246
+Primary Energy [% of Total],Total,Dakar,Biomass,2035,0.07900900062801
+Primary Energy [% of Total],Total,Dakar,Biomass,2040,0.0850555100373217
+Primary Energy [% of Total],Total,Dakar,Biomass,2045,0.10876719340666711
+Primary Energy [% of Total],Total,Dakar,Biomass,2050,0.12485955160481464
+Primary Energy [% of Total],Total,Dakar,Power,2025,0.001043129313431754
+Primary Energy [% of Total],Total,Dakar,Power,2030,0.0080361368519029
+Primary Energy [% of Total],Total,Dakar,Power,2035,0.021703037572033547
+Primary Energy [% of Total],Total,Dakar,Power,2040,0.03900716381920355
+Primary Energy [% of Total],Total,Dakar,Power,2045,0.06534325664646248
+Primary Energy [% of Total],Total,Dakar,Power,2050,0.07736876913244634
+Primary Energy [% of Total],Total,Dakar,Gas_Bio,2050,0.058859269212188016
+Primary Energy [% of Total],Total,Diourbel,H2,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,H2,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,H2,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,H2,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,H2,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,H2,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Lignite,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Lignite,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Lignite,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Lignite,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Lignite,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Lignite,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,LNG,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,LNG,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,LNG,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,LNG,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,LNG,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,LNG,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,LBG,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,LBG,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,LBG,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,LBG,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,LBG,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,LBG,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,LSG,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,LSG,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,LSG,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,LSG,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,LSG,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,LSG,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,LH2,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,LH2,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,LH2,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,LH2,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,LH2,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,LH2,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Air,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Air,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Air,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Air,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Air,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Air,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,Diourbel,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,Diourbel,Oil,2025,1.0
+Primary Energy [% of Total],Total,Diourbel,Oil,2030,1.0
+Primary Energy [% of Total],Total,Diourbel,Oil,2035,1.0
+Primary Energy [% of Total],Total,Diourbel,Oil,2040,1.0
+Primary Energy [% of Total],Total,Diourbel,Oil,2045,1.0
+Primary Energy [% of Total],Total,Diourbel,Oil,2050,1.0
+Primary Energy [% of Total],Total,Diourbel,Biomass,2025,0.015796381583422205
+Primary Energy [% of Total],Total,Diourbel,Biomass,2030,0.043924132325175745
+Primary Energy [% of Total],Total,Diourbel,Biomass,2035,0.07893983082065097
+Primary Energy [% of Total],Total,Diourbel,Biomass,2040,0.19219188667572876
+Primary Energy [% of Total],Total,Diourbel,Biomass,2045,0.30659095662096386
+Primary Energy [% of Total],Total,Diourbel,Biomass,2050,0.3956026596804389
+Primary Energy [% of Total],Total,Diourbel,Power,2025,0.03153148031704218
+Primary Energy [% of Total],Total,Diourbel,Power,2030,0.03893985138991246
+Primary Energy [% of Total],Total,Diourbel,Power,2035,0.03887355322459119
+Primary Energy [% of Total],Total,Diourbel,Power,2040,0.16011868158875525
+Primary Energy [% of Total],Total,Diourbel,Power,2045,0.4537176181618558
+Primary Energy [% of Total],Total,Diourbel,Power,2050,0.5742140436845501
+Primary Energy [% of Total],Total,Diourbel,Gas_Bio,2050,0.0025592183855603834
+Primary Energy [% of Total],Total,Thies,H2,2025,NaN
+Primary Energy [% of Total],Total,Thies,H2,2030,NaN
+Primary Energy [% of Total],Total,Thies,H2,2035,NaN
+Primary Energy [% of Total],Total,Thies,H2,2040,NaN
+Primary Energy [% of Total],Total,Thies,H2,2045,NaN
+Primary Energy [% of Total],Total,Thies,H2,2050,NaN
+Primary Energy [% of Total],Total,Thies,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,Thies,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,Thies,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,Thies,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,Thies,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,Thies,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,Thies,Lignite,2025,NaN
+Primary Energy [% of Total],Total,Thies,Lignite,2030,NaN
+Primary Energy [% of Total],Total,Thies,Lignite,2035,NaN
+Primary Energy [% of Total],Total,Thies,Lignite,2040,NaN
+Primary Energy [% of Total],Total,Thies,Lignite,2045,NaN
+Primary Energy [% of Total],Total,Thies,Lignite,2050,NaN
+Primary Energy [% of Total],Total,Thies,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,Thies,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,Thies,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,Thies,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,Thies,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,Thies,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,Thies,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,Thies,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,Thies,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,Thies,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,Thies,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,Thies,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,Thies,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,Thies,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,Thies,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,Thies,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,Thies,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,Thies,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,Thies,LNG,2025,NaN
+Primary Energy [% of Total],Total,Thies,LNG,2030,NaN
+Primary Energy [% of Total],Total,Thies,LNG,2035,NaN
+Primary Energy [% of Total],Total,Thies,LNG,2040,NaN
+Primary Energy [% of Total],Total,Thies,LNG,2045,NaN
+Primary Energy [% of Total],Total,Thies,LNG,2050,NaN
+Primary Energy [% of Total],Total,Thies,LBG,2025,NaN
+Primary Energy [% of Total],Total,Thies,LBG,2030,NaN
+Primary Energy [% of Total],Total,Thies,LBG,2035,NaN
+Primary Energy [% of Total],Total,Thies,LBG,2040,NaN
+Primary Energy [% of Total],Total,Thies,LBG,2045,NaN
+Primary Energy [% of Total],Total,Thies,LBG,2050,NaN
+Primary Energy [% of Total],Total,Thies,LSG,2025,NaN
+Primary Energy [% of Total],Total,Thies,LSG,2030,NaN
+Primary Energy [% of Total],Total,Thies,LSG,2035,NaN
+Primary Energy [% of Total],Total,Thies,LSG,2040,NaN
+Primary Energy [% of Total],Total,Thies,LSG,2045,NaN
+Primary Energy [% of Total],Total,Thies,LSG,2050,NaN
+Primary Energy [% of Total],Total,Thies,LH2,2025,NaN
+Primary Energy [% of Total],Total,Thies,LH2,2030,NaN
+Primary Energy [% of Total],Total,Thies,LH2,2035,NaN
+Primary Energy [% of Total],Total,Thies,LH2,2040,NaN
+Primary Energy [% of Total],Total,Thies,LH2,2045,NaN
+Primary Energy [% of Total],Total,Thies,LH2,2050,NaN
+Primary Energy [% of Total],Total,Thies,Air,2025,NaN
+Primary Energy [% of Total],Total,Thies,Air,2030,NaN
+Primary Energy [% of Total],Total,Thies,Air,2035,NaN
+Primary Energy [% of Total],Total,Thies,Air,2040,NaN
+Primary Energy [% of Total],Total,Thies,Air,2045,NaN
+Primary Energy [% of Total],Total,Thies,Air,2050,NaN
+Primary Energy [% of Total],Total,Thies,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,Thies,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,Thies,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,Thies,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,Thies,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,Thies,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,Thies,ETS,2025,NaN
+Primary Energy [% of Total],Total,Thies,ETS,2030,NaN
+Primary Energy [% of Total],Total,Thies,ETS,2035,NaN
+Primary Energy [% of Total],Total,Thies,ETS,2040,NaN
+Primary Energy [% of Total],Total,Thies,ETS,2045,NaN
+Primary Energy [% of Total],Total,Thies,ETS,2050,NaN
+Primary Energy [% of Total],Total,Thies,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,Thies,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,Thies,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,Thies,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,Thies,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,Thies,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,Thies,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,Thies,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,Thies,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,Thies,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,Thies,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,Thies,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,Thies,Oil,2025,1.0
+Primary Energy [% of Total],Total,Thies,Oil,2030,1.0
+Primary Energy [% of Total],Total,Thies,Oil,2035,1.0
+Primary Energy [% of Total],Total,Thies,Oil,2040,1.0
+Primary Energy [% of Total],Total,Thies,Oil,2045,1.0
+Primary Energy [% of Total],Total,Thies,Oil,2050,1.0
+Primary Energy [% of Total],Total,Thies,Hardcoal,2025,0.3854545404198415
+Primary Energy [% of Total],Total,Thies,Hardcoal,2030,0.5123456796064693
+Primary Energy [% of Total],Total,Thies,Hardcoal,2035,0.7658954587742308
+Primary Energy [% of Total],Total,Thies,Hardcoal,2040,0.7155435088262917
+Primary Energy [% of Total],Total,Thies,Hardcoal,2045,0.6325714364718708
+Primary Energy [% of Total],Total,Thies,Hardcoal,2050,0.46743591153482156
+Primary Energy [% of Total],Total,Thies,Biomass,2025,0.005729474113248657
+Primary Energy [% of Total],Total,Thies,Biomass,2030,0.017340208950070587
+Primary Energy [% of Total],Total,Thies,Biomass,2035,0.04854338835305793
+Primary Energy [% of Total],Total,Thies,Biomass,2040,0.12191226318720545
+Primary Energy [% of Total],Total,Thies,Biomass,2045,0.21594169662041815
+Primary Energy [% of Total],Total,Thies,Biomass,2050,0.32974647693126313
+Primary Energy [% of Total],Total,Thies,Power,2025,0.05976114490400558
+Primary Energy [% of Total],Total,Thies,Power,2030,0.0768912807799031
+Primary Energy [% of Total],Total,Thies,Power,2035,0.11084289846030196
+Primary Energy [% of Total],Total,Thies,Power,2040,0.1829056998547242
+Primary Energy [% of Total],Total,Thies,Power,2045,0.38901884671656267
+Primary Energy [% of Total],Total,Thies,Power,2050,0.5296474603463512
+Primary Energy [% of Total],Total,Thies,Gas_Bio,2050,0.017876710075739745
+Primary Energy [% of Total],Total,LS,H2,2025,NaN
+Primary Energy [% of Total],Total,LS,H2,2030,NaN
+Primary Energy [% of Total],Total,LS,H2,2035,NaN
+Primary Energy [% of Total],Total,LS,H2,2040,NaN
+Primary Energy [% of Total],Total,LS,H2,2045,NaN
+Primary Energy [% of Total],Total,LS,H2,2050,NaN
+Primary Energy [% of Total],Total,LS,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,LS,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,LS,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,LS,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,LS,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,LS,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,LS,Lignite,2025,NaN
+Primary Energy [% of Total],Total,LS,Lignite,2030,NaN
+Primary Energy [% of Total],Total,LS,Lignite,2035,NaN
+Primary Energy [% of Total],Total,LS,Lignite,2040,NaN
+Primary Energy [% of Total],Total,LS,Lignite,2045,NaN
+Primary Energy [% of Total],Total,LS,Lignite,2050,NaN
+Primary Energy [% of Total],Total,LS,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,LS,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,LS,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,LS,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,LS,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,LS,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,LS,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,LS,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,LS,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,LS,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,LS,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,LS,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,LS,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,LS,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,LS,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,LS,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,LS,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,LS,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,LS,LNG,2025,NaN
+Primary Energy [% of Total],Total,LS,LNG,2030,NaN
+Primary Energy [% of Total],Total,LS,LNG,2035,NaN
+Primary Energy [% of Total],Total,LS,LNG,2040,NaN
+Primary Energy [% of Total],Total,LS,LNG,2045,NaN
+Primary Energy [% of Total],Total,LS,LNG,2050,NaN
+Primary Energy [% of Total],Total,LS,LBG,2025,NaN
+Primary Energy [% of Total],Total,LS,LBG,2030,NaN
+Primary Energy [% of Total],Total,LS,LBG,2035,NaN
+Primary Energy [% of Total],Total,LS,LBG,2040,NaN
+Primary Energy [% of Total],Total,LS,LBG,2045,NaN
+Primary Energy [% of Total],Total,LS,LBG,2050,NaN
+Primary Energy [% of Total],Total,LS,LSG,2025,NaN
+Primary Energy [% of Total],Total,LS,LSG,2030,NaN
+Primary Energy [% of Total],Total,LS,LSG,2035,NaN
+Primary Energy [% of Total],Total,LS,LSG,2040,NaN
+Primary Energy [% of Total],Total,LS,LSG,2045,NaN
+Primary Energy [% of Total],Total,LS,LSG,2050,NaN
+Primary Energy [% of Total],Total,LS,LH2,2025,NaN
+Primary Energy [% of Total],Total,LS,LH2,2030,NaN
+Primary Energy [% of Total],Total,LS,LH2,2035,NaN
+Primary Energy [% of Total],Total,LS,LH2,2040,NaN
+Primary Energy [% of Total],Total,LS,LH2,2045,NaN
+Primary Energy [% of Total],Total,LS,LH2,2050,NaN
+Primary Energy [% of Total],Total,LS,Air,2025,NaN
+Primary Energy [% of Total],Total,LS,Air,2030,NaN
+Primary Energy [% of Total],Total,LS,Air,2035,NaN
+Primary Energy [% of Total],Total,LS,Air,2040,NaN
+Primary Energy [% of Total],Total,LS,Air,2045,NaN
+Primary Energy [% of Total],Total,LS,Air,2050,NaN
+Primary Energy [% of Total],Total,LS,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,LS,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,LS,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,LS,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,LS,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,LS,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,LS,ETS,2025,NaN
+Primary Energy [% of Total],Total,LS,ETS,2030,NaN
+Primary Energy [% of Total],Total,LS,ETS,2035,NaN
+Primary Energy [% of Total],Total,LS,ETS,2040,NaN
+Primary Energy [% of Total],Total,LS,ETS,2045,NaN
+Primary Energy [% of Total],Total,LS,ETS,2050,NaN
+Primary Energy [% of Total],Total,LS,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,LS,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,LS,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,LS,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,LS,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,LS,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,LS,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,LS,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,LS,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,LS,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,LS,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,LS,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,LS,Oil,2025,1.0
+Primary Energy [% of Total],Total,LS,Oil,2030,1.0
+Primary Energy [% of Total],Total,LS,Oil,2035,1.0
+Primary Energy [% of Total],Total,LS,Oil,2040,1.0
+Primary Energy [% of Total],Total,LS,Oil,2045,1.0
+Primary Energy [% of Total],Total,LS,Oil,2050,1.0
+Primary Energy [% of Total],Total,LS,Gas_Natural,2030,0.8131657288954918
+Primary Energy [% of Total],Total,LS,Gas_Natural,2035,0.8780498025461638
+Primary Energy [% of Total],Total,LS,Gas_Natural,2040,0.9026037677035416
+Primary Energy [% of Total],Total,LS,Gas_Natural,2045,0.9270912595765364
+Primary Energy [% of Total],Total,LS,Gas_Natural,2050,0.9350732179411131
+Primary Energy [% of Total],Total,LS,Hardcoal,2035,3.6786300665348845e-10
+Primary Energy [% of Total],Total,LS,Hardcoal,2040,4.423203115718507e-10
+Primary Energy [% of Total],Total,LS,Hardcoal,2045,6.779271035240649e-10
+Primary Energy [% of Total],Total,LS,Hardcoal,2050,2.815804208206408e-10
+Primary Energy [% of Total],Total,LS,Biomass,2025,0.014456774360682873
+Primary Energy [% of Total],Total,LS,Biomass,2030,0.008017517166535417
+Primary Energy [% of Total],Total,LS,Biomass,2035,0.010269097524948364
+Primary Energy [% of Total],Total,LS,Biomass,2040,0.02592769786507782
+Primary Energy [% of Total],Total,LS,Biomass,2045,0.031240591570555205
+Primary Energy [% of Total],Total,LS,Biomass,2050,0.041193334583872754
+Primary Energy [% of Total],Total,LS,Power,2025,0.0393318447027341
+Primary Energy [% of Total],Total,LS,Power,2030,0.07815830226009718
+Primary Energy [% of Total],Total,LS,Power,2035,0.10667708173879459
+Primary Energy [% of Total],Total,LS,Power,2040,0.19686213116284348
+Primary Energy [% of Total],Total,LS,Power,2045,0.24210730644554093
+Primary Energy [% of Total],Total,LS,Power,2050,0.26335675126939456
+Primary Energy [% of Total],Total,LS,Gas_Bio,2025,3.34648286884544e-10
+Primary Energy [% of Total],Total,LS,Gas_Bio,2045,2.903688869043734e-13
+Primary Energy [% of Total],Total,LS,Gas_Bio,2050,0.006671074632906266
+Primary Energy [% of Total],Total,FKK,H2,2025,NaN
+Primary Energy [% of Total],Total,FKK,H2,2030,NaN
+Primary Energy [% of Total],Total,FKK,H2,2035,NaN
+Primary Energy [% of Total],Total,FKK,H2,2040,NaN
+Primary Energy [% of Total],Total,FKK,H2,2045,NaN
+Primary Energy [% of Total],Total,FKK,H2,2050,NaN
+Primary Energy [% of Total],Total,FKK,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,FKK,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,FKK,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,FKK,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,FKK,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,FKK,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,FKK,Lignite,2025,NaN
+Primary Energy [% of Total],Total,FKK,Lignite,2030,NaN
+Primary Energy [% of Total],Total,FKK,Lignite,2035,NaN
+Primary Energy [% of Total],Total,FKK,Lignite,2040,NaN
+Primary Energy [% of Total],Total,FKK,Lignite,2045,NaN
+Primary Energy [% of Total],Total,FKK,Lignite,2050,NaN
+Primary Energy [% of Total],Total,FKK,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,FKK,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,FKK,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,FKK,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,FKK,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,FKK,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,FKK,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,FKK,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,FKK,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,FKK,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,FKK,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,FKK,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,FKK,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,FKK,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,FKK,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,FKK,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,FKK,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,FKK,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,FKK,LNG,2025,NaN
+Primary Energy [% of Total],Total,FKK,LNG,2030,NaN
+Primary Energy [% of Total],Total,FKK,LNG,2035,NaN
+Primary Energy [% of Total],Total,FKK,LNG,2040,NaN
+Primary Energy [% of Total],Total,FKK,LNG,2045,NaN
+Primary Energy [% of Total],Total,FKK,LNG,2050,NaN
+Primary Energy [% of Total],Total,FKK,LBG,2025,NaN
+Primary Energy [% of Total],Total,FKK,LBG,2030,NaN
+Primary Energy [% of Total],Total,FKK,LBG,2035,NaN
+Primary Energy [% of Total],Total,FKK,LBG,2040,NaN
+Primary Energy [% of Total],Total,FKK,LBG,2045,NaN
+Primary Energy [% of Total],Total,FKK,LBG,2050,NaN
+Primary Energy [% of Total],Total,FKK,LSG,2025,NaN
+Primary Energy [% of Total],Total,FKK,LSG,2030,NaN
+Primary Energy [% of Total],Total,FKK,LSG,2035,NaN
+Primary Energy [% of Total],Total,FKK,LSG,2040,NaN
+Primary Energy [% of Total],Total,FKK,LSG,2045,NaN
+Primary Energy [% of Total],Total,FKK,LSG,2050,NaN
+Primary Energy [% of Total],Total,FKK,LH2,2025,NaN
+Primary Energy [% of Total],Total,FKK,LH2,2030,NaN
+Primary Energy [% of Total],Total,FKK,LH2,2035,NaN
+Primary Energy [% of Total],Total,FKK,LH2,2040,NaN
+Primary Energy [% of Total],Total,FKK,LH2,2045,NaN
+Primary Energy [% of Total],Total,FKK,LH2,2050,NaN
+Primary Energy [% of Total],Total,FKK,Air,2025,NaN
+Primary Energy [% of Total],Total,FKK,Air,2030,NaN
+Primary Energy [% of Total],Total,FKK,Air,2035,NaN
+Primary Energy [% of Total],Total,FKK,Air,2040,NaN
+Primary Energy [% of Total],Total,FKK,Air,2045,NaN
+Primary Energy [% of Total],Total,FKK,Air,2050,NaN
+Primary Energy [% of Total],Total,FKK,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,FKK,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,FKK,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,FKK,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,FKK,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,FKK,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,FKK,ETS,2025,NaN
+Primary Energy [% of Total],Total,FKK,ETS,2030,NaN
+Primary Energy [% of Total],Total,FKK,ETS,2035,NaN
+Primary Energy [% of Total],Total,FKK,ETS,2040,NaN
+Primary Energy [% of Total],Total,FKK,ETS,2045,NaN
+Primary Energy [% of Total],Total,FKK,ETS,2050,NaN
+Primary Energy [% of Total],Total,FKK,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,FKK,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,FKK,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,FKK,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,FKK,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,FKK,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,FKK,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,FKK,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,FKK,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,FKK,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,FKK,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,FKK,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,FKK,Oil,2025,1.0
+Primary Energy [% of Total],Total,FKK,Oil,2030,1.0
+Primary Energy [% of Total],Total,FKK,Oil,2035,1.0
+Primary Energy [% of Total],Total,FKK,Oil,2040,1.0
+Primary Energy [% of Total],Total,FKK,Oil,2045,1.0
+Primary Energy [% of Total],Total,FKK,Oil,2050,1.0
+Primary Energy [% of Total],Total,FKK,Hardcoal,2030,9.882887334802367e-10
+Primary Energy [% of Total],Total,FKK,Biomass,2025,0.008221492194485912
+Primary Energy [% of Total],Total,FKK,Biomass,2030,0.0462432268933474
+Primary Energy [% of Total],Total,FKK,Biomass,2035,0.07478750864849319
+Primary Energy [% of Total],Total,FKK,Biomass,2040,0.1512099451856053
+Primary Energy [% of Total],Total,FKK,Biomass,2045,0.2468840415444119
+Primary Energy [% of Total],Total,FKK,Biomass,2050,0.3805604948091685
+Primary Energy [% of Total],Total,FKK,Power,2025,0.028914330207497826
+Primary Energy [% of Total],Total,FKK,Power,2030,0.054704121865180554
+Primary Energy [% of Total],Total,FKK,Power,2035,0.05959666988376881
+Primary Energy [% of Total],Total,FKK,Power,2040,0.0690103188023939
+Primary Energy [% of Total],Total,FKK,Power,2045,0.30439476014470995
+Primary Energy [% of Total],Total,FKK,Power,2050,0.5253418697319298
+Primary Energy [% of Total],Total,FKK,Gas_Bio,2050,0.0010378136730624864
+Primary Energy [% of Total],Total,ZS,H2,2025,NaN
+Primary Energy [% of Total],Total,ZS,H2,2030,NaN
+Primary Energy [% of Total],Total,ZS,H2,2035,NaN
+Primary Energy [% of Total],Total,ZS,H2,2040,NaN
+Primary Energy [% of Total],Total,ZS,H2,2045,NaN
+Primary Energy [% of Total],Total,ZS,H2,2050,NaN
+Primary Energy [% of Total],Total,ZS,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,ZS,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,ZS,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,ZS,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,ZS,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,ZS,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,ZS,Lignite,2025,NaN
+Primary Energy [% of Total],Total,ZS,Lignite,2030,NaN
+Primary Energy [% of Total],Total,ZS,Lignite,2035,NaN
+Primary Energy [% of Total],Total,ZS,Lignite,2040,NaN
+Primary Energy [% of Total],Total,ZS,Lignite,2045,NaN
+Primary Energy [% of Total],Total,ZS,Lignite,2050,NaN
+Primary Energy [% of Total],Total,ZS,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,ZS,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,ZS,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,ZS,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,ZS,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,ZS,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,ZS,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,ZS,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,ZS,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,ZS,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,ZS,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,ZS,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,ZS,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,ZS,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,ZS,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,ZS,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,ZS,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,ZS,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,ZS,LNG,2025,NaN
+Primary Energy [% of Total],Total,ZS,LNG,2030,NaN
+Primary Energy [% of Total],Total,ZS,LNG,2035,NaN
+Primary Energy [% of Total],Total,ZS,LNG,2040,NaN
+Primary Energy [% of Total],Total,ZS,LNG,2045,NaN
+Primary Energy [% of Total],Total,ZS,LNG,2050,NaN
+Primary Energy [% of Total],Total,ZS,LBG,2025,NaN
+Primary Energy [% of Total],Total,ZS,LBG,2030,NaN
+Primary Energy [% of Total],Total,ZS,LBG,2035,NaN
+Primary Energy [% of Total],Total,ZS,LBG,2040,NaN
+Primary Energy [% of Total],Total,ZS,LBG,2045,NaN
+Primary Energy [% of Total],Total,ZS,LBG,2050,NaN
+Primary Energy [% of Total],Total,ZS,LSG,2025,NaN
+Primary Energy [% of Total],Total,ZS,LSG,2030,NaN
+Primary Energy [% of Total],Total,ZS,LSG,2035,NaN
+Primary Energy [% of Total],Total,ZS,LSG,2040,NaN
+Primary Energy [% of Total],Total,ZS,LSG,2045,NaN
+Primary Energy [% of Total],Total,ZS,LSG,2050,NaN
+Primary Energy [% of Total],Total,ZS,LH2,2025,NaN
+Primary Energy [% of Total],Total,ZS,LH2,2030,NaN
+Primary Energy [% of Total],Total,ZS,LH2,2035,NaN
+Primary Energy [% of Total],Total,ZS,LH2,2040,NaN
+Primary Energy [% of Total],Total,ZS,LH2,2045,NaN
+Primary Energy [% of Total],Total,ZS,LH2,2050,NaN
+Primary Energy [% of Total],Total,ZS,Air,2025,NaN
+Primary Energy [% of Total],Total,ZS,Air,2030,NaN
+Primary Energy [% of Total],Total,ZS,Air,2035,NaN
+Primary Energy [% of Total],Total,ZS,Air,2040,NaN
+Primary Energy [% of Total],Total,ZS,Air,2045,NaN
+Primary Energy [% of Total],Total,ZS,Air,2050,NaN
+Primary Energy [% of Total],Total,ZS,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,ZS,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,ZS,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,ZS,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,ZS,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,ZS,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,ZS,ETS,2025,NaN
+Primary Energy [% of Total],Total,ZS,ETS,2030,NaN
+Primary Energy [% of Total],Total,ZS,ETS,2035,NaN
+Primary Energy [% of Total],Total,ZS,ETS,2040,NaN
+Primary Energy [% of Total],Total,ZS,ETS,2045,NaN
+Primary Energy [% of Total],Total,ZS,ETS,2050,NaN
+Primary Energy [% of Total],Total,ZS,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,ZS,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,ZS,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,ZS,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,ZS,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,ZS,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,ZS,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,ZS,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,ZS,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,ZS,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,ZS,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,ZS,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,ZS,Oil,2025,1.0
+Primary Energy [% of Total],Total,ZS,Oil,2030,1.0
+Primary Energy [% of Total],Total,ZS,Oil,2035,1.0
+Primary Energy [% of Total],Total,ZS,Oil,2040,1.0
+Primary Energy [% of Total],Total,ZS,Oil,2045,1.0
+Primary Energy [% of Total],Total,ZS,Oil,2050,1.0
+Primary Energy [% of Total],Total,ZS,Hardcoal,2030,2.679404300825457e-9
+Primary Energy [% of Total],Total,ZS,Biomass,2025,0.011283008970437495
+Primary Energy [% of Total],Total,ZS,Biomass,2030,0.03891290121699909
+Primary Energy [% of Total],Total,ZS,Biomass,2035,0.09060184774862576
+Primary Energy [% of Total],Total,ZS,Biomass,2040,0.24003942630530084
+Primary Energy [% of Total],Total,ZS,Biomass,2045,0.3938836194886583
+Primary Energy [% of Total],Total,ZS,Biomass,2050,0.5110846648434809
+Primary Energy [% of Total],Total,ZS,Gas_Bio,2050,0.002887377078250196
+Primary Energy [% of Total],Total,MTKK,H2,2025,NaN
+Primary Energy [% of Total],Total,MTKK,H2,2030,NaN
+Primary Energy [% of Total],Total,MTKK,H2,2035,NaN
+Primary Energy [% of Total],Total,MTKK,H2,2040,NaN
+Primary Energy [% of Total],Total,MTKK,H2,2045,NaN
+Primary Energy [% of Total],Total,MTKK,H2,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Lignite,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Lignite,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Lignite,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Lignite,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Lignite,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Lignite,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,MTKK,LNG,2025,NaN
+Primary Energy [% of Total],Total,MTKK,LNG,2030,NaN
+Primary Energy [% of Total],Total,MTKK,LNG,2035,NaN
+Primary Energy [% of Total],Total,MTKK,LNG,2040,NaN
+Primary Energy [% of Total],Total,MTKK,LNG,2045,NaN
+Primary Energy [% of Total],Total,MTKK,LNG,2050,NaN
+Primary Energy [% of Total],Total,MTKK,LBG,2025,NaN
+Primary Energy [% of Total],Total,MTKK,LBG,2030,NaN
+Primary Energy [% of Total],Total,MTKK,LBG,2035,NaN
+Primary Energy [% of Total],Total,MTKK,LBG,2040,NaN
+Primary Energy [% of Total],Total,MTKK,LBG,2045,NaN
+Primary Energy [% of Total],Total,MTKK,LBG,2050,NaN
+Primary Energy [% of Total],Total,MTKK,LSG,2025,NaN
+Primary Energy [% of Total],Total,MTKK,LSG,2030,NaN
+Primary Energy [% of Total],Total,MTKK,LSG,2035,NaN
+Primary Energy [% of Total],Total,MTKK,LSG,2040,NaN
+Primary Energy [% of Total],Total,MTKK,LSG,2045,NaN
+Primary Energy [% of Total],Total,MTKK,LSG,2050,NaN
+Primary Energy [% of Total],Total,MTKK,LH2,2025,NaN
+Primary Energy [% of Total],Total,MTKK,LH2,2030,NaN
+Primary Energy [% of Total],Total,MTKK,LH2,2035,NaN
+Primary Energy [% of Total],Total,MTKK,LH2,2040,NaN
+Primary Energy [% of Total],Total,MTKK,LH2,2045,NaN
+Primary Energy [% of Total],Total,MTKK,LH2,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Air,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Air,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Air,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Air,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Air,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Air,2050,NaN
+Primary Energy [% of Total],Total,MTKK,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,MTKK,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,MTKK,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,MTKK,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,MTKK,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,MTKK,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,MTKK,ETS,2025,NaN
+Primary Energy [% of Total],Total,MTKK,ETS,2030,NaN
+Primary Energy [% of Total],Total,MTKK,ETS,2035,NaN
+Primary Energy [% of Total],Total,MTKK,ETS,2040,NaN
+Primary Energy [% of Total],Total,MTKK,ETS,2045,NaN
+Primary Energy [% of Total],Total,MTKK,ETS,2050,NaN
+Primary Energy [% of Total],Total,MTKK,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,MTKK,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,MTKK,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,MTKK,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,MTKK,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,MTKK,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,MTKK,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,MTKK,Oil,2025,1.0
+Primary Energy [% of Total],Total,MTKK,Oil,2030,1.0
+Primary Energy [% of Total],Total,MTKK,Oil,2035,1.0
+Primary Energy [% of Total],Total,MTKK,Oil,2040,1.0
+Primary Energy [% of Total],Total,MTKK,Oil,2045,1.0
+Primary Energy [% of Total],Total,MTKK,Oil,2050,1.0
+Primary Energy [% of Total],Total,MTKK,Hardcoal,2030,2.325975467137213e-9
+Primary Energy [% of Total],Total,MTKK,Hardcoal,2035,1.8900486469030867e-9
+Primary Energy [% of Total],Total,MTKK,Hardcoal,2040,3.267296800368379e-9
+Primary Energy [% of Total],Total,MTKK,Hardcoal,2045,4.8561678890116735e-9
+Primary Energy [% of Total],Total,MTKK,Hardcoal,2050,8.114879416593165e-9
+Primary Energy [% of Total],Total,MTKK,Biomass,2025,0.03045944896056937
+Primary Energy [% of Total],Total,MTKK,Biomass,2030,0.090674485534894
+Primary Energy [% of Total],Total,MTKK,Biomass,2035,0.13185151829800654
+Primary Energy [% of Total],Total,MTKK,Biomass,2040,0.2514783870995998
+Primary Energy [% of Total],Total,MTKK,Biomass,2045,0.3432236917240725
+Primary Energy [% of Total],Total,MTKK,Biomass,2050,0.516066296847021
+Primary Energy [% of Total],Total,MTKK,Power,2025,0.22117500375887544
+Primary Energy [% of Total],Total,MTKK,Power,2030,0.269307986083005
+Primary Energy [% of Total],Total,MTKK,Power,2035,0.2887747727940721
+Primary Energy [% of Total],Total,MTKK,Power,2040,0.3068340877958341
+Primary Energy [% of Total],Total,MTKK,Power,2045,0.3934576757887851
+Primary Energy [% of Total],Total,MTKK,Power,2050,0.6135750086120907
+Primary Energy [% of Total],Total,MTKK,Gas_Bio,2025,1.7894722762635044e-10
+Primary Energy [% of Total],Total,MTKK,Gas_Bio,2050,0.015923612951162354
+Primary Energy [% of Total],Total,Total,H2,2025,NaN
+Primary Energy [% of Total],Total,Total,H2,2030,NaN
+Primary Energy [% of Total],Total,Total,H2,2035,NaN
+Primary Energy [% of Total],Total,Total,H2,2040,NaN
+Primary Energy [% of Total],Total,Total,H2,2045,NaN
+Primary Energy [% of Total],Total,Total,H2,2050,NaN
+Primary Energy [% of Total],Total,Total,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,Total,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,Total,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,Total,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,Total,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,Total,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,Total,Lignite,2025,NaN
+Primary Energy [% of Total],Total,Total,Lignite,2030,NaN
+Primary Energy [% of Total],Total,Total,Lignite,2035,NaN
+Primary Energy [% of Total],Total,Total,Lignite,2040,NaN
+Primary Energy [% of Total],Total,Total,Lignite,2045,NaN
+Primary Energy [% of Total],Total,Total,Lignite,2050,NaN
+Primary Energy [% of Total],Total,Total,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,Total,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,Total,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,Total,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,Total,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,Total,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,Total,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,Total,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,Total,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,Total,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,Total,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,Total,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,Total,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,Total,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,Total,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,Total,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,Total,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,Total,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,Total,LNG,2025,NaN
+Primary Energy [% of Total],Total,Total,LNG,2030,NaN
+Primary Energy [% of Total],Total,Total,LNG,2035,NaN
+Primary Energy [% of Total],Total,Total,LNG,2040,NaN
+Primary Energy [% of Total],Total,Total,LNG,2045,NaN
+Primary Energy [% of Total],Total,Total,LNG,2050,NaN
+Primary Energy [% of Total],Total,Total,LBG,2025,NaN
+Primary Energy [% of Total],Total,Total,LBG,2030,NaN
+Primary Energy [% of Total],Total,Total,LBG,2035,NaN
+Primary Energy [% of Total],Total,Total,LBG,2040,NaN
+Primary Energy [% of Total],Total,Total,LBG,2045,NaN
+Primary Energy [% of Total],Total,Total,LBG,2050,NaN
+Primary Energy [% of Total],Total,Total,LSG,2025,NaN
+Primary Energy [% of Total],Total,Total,LSG,2030,NaN
+Primary Energy [% of Total],Total,Total,LSG,2035,NaN
+Primary Energy [% of Total],Total,Total,LSG,2040,NaN
+Primary Energy [% of Total],Total,Total,LSG,2045,NaN
+Primary Energy [% of Total],Total,Total,LSG,2050,NaN
+Primary Energy [% of Total],Total,Total,LH2,2025,NaN
+Primary Energy [% of Total],Total,Total,LH2,2030,NaN
+Primary Energy [% of Total],Total,Total,LH2,2035,NaN
+Primary Energy [% of Total],Total,Total,LH2,2040,NaN
+Primary Energy [% of Total],Total,Total,LH2,2045,NaN
+Primary Energy [% of Total],Total,Total,LH2,2050,NaN
+Primary Energy [% of Total],Total,Total,Air,2025,NaN
+Primary Energy [% of Total],Total,Total,Air,2030,NaN
+Primary Energy [% of Total],Total,Total,Air,2035,NaN
+Primary Energy [% of Total],Total,Total,Air,2040,NaN
+Primary Energy [% of Total],Total,Total,Air,2045,NaN
+Primary Energy [% of Total],Total,Total,Air,2050,NaN
+Primary Energy [% of Total],Total,Total,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,Total,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,Total,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,Total,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,Total,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,Total,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,Total,ETS,2025,NaN
+Primary Energy [% of Total],Total,Total,ETS,2030,NaN
+Primary Energy [% of Total],Total,Total,ETS,2035,NaN
+Primary Energy [% of Total],Total,Total,ETS,2040,NaN
+Primary Energy [% of Total],Total,Total,ETS,2045,NaN
+Primary Energy [% of Total],Total,Total,ETS,2050,NaN
+Primary Energy [% of Total],Total,Total,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,Total,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,Total,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,Total,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,Total,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,Total,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,Total,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,Total,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,Total,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,Total,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,Total,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,Total,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,Total,Oil,2025,7.0
+Primary Energy [% of Total],Total,Total,Oil,2030,7.0
+Primary Energy [% of Total],Total,Total,Oil,2035,7.0
+Primary Energy [% of Total],Total,Total,Oil,2040,7.0
+Primary Energy [% of Total],Total,Total,Oil,2045,7.0
+Primary Energy [% of Total],Total,Total,Oil,2050,7.0
+Primary Energy [% of Total],Total,Total,Hardcoal,2025,0.5448621976848363
+Primary Energy [% of Total],Total,Total,Hardcoal,2030,0.6699559681577588
+Primary Energy [% of Total],Total,Total,Hardcoal,2035,1.0045633051876772
+Primary Energy [% of Total],Total,Total,Hardcoal,2040,0.9593094523103065
+Primary Energy [% of Total],Total,Total,Hardcoal,2045,0.8774521944439392
+Primary Energy [% of Total],Total,Total,Hardcoal,2050,0.5990636186109032
+Primary Energy [% of Total],Total,Total,Biomass,2025,0.09797752986035783
+Primary Energy [% of Total],Total,Total,Biomass,2030,0.2869322665370947
+Primary Energy [% of Total],Total,Total,Biomass,2035,0.5140021920217928
+Primary Energy [% of Total],Total,Total,Biomass,2040,1.0678151163558396
+Primary Energy [% of Total],Total,Total,Biomass,2045,1.646531790975747
+Primary Energy [% of Total],Total,Total,Biomass,2050,2.29911347930006
+Primary Energy [% of Total],Total,Total,Power,2025,0.3817569332035869
+Primary Energy [% of Total],Total,Total,Power,2030,0.5260376792300012
+Primary Energy [% of Total],Total,Total,Power,2035,0.6264680136735622
+Primary Energy [% of Total],Total,Total,Power,2040,0.9547380830237545
+Primary Energy [% of Total],Total,Total,Power,2045,1.848039463903917
+Primary Energy [% of Total],Total,Total,Power,2050,2.5835039027767626
+Primary Energy [% of Total],Total,Total,Gas_Bio,2050,0.10581507600886944
+Primary Energy [% of Total],Total,Total,Gas_Natural,2030,0.8131657288954918
+Primary Energy [% of Total],Total,Total,Gas_Natural,2035,0.8780498025461638
+Primary Energy [% of Total],Total,Total,Gas_Natural,2040,0.9026037677035416
+Primary Energy [% of Total],Total,Total,Gas_Natural,2045,0.9270912595765364
+Primary Energy [% of Total],Total,Total,Gas_Natural,2050,0.9350732179411131
+Primary Energy [% of Total],Total,Total,Gas_Bio,2025,5.135955145108945e-10
+Primary Energy [% of Total],Total,Total,Gas_Bio,2045,2.903688869043734e-13
+Primary Energy [% of Total],Total,EU27,H2,2025,NaN
+Primary Energy [% of Total],Total,EU27,H2,2030,NaN
+Primary Energy [% of Total],Total,EU27,H2,2035,NaN
+Primary Energy [% of Total],Total,EU27,H2,2040,NaN
+Primary Energy [% of Total],Total,EU27,H2,2045,NaN
+Primary Energy [% of Total],Total,EU27,H2,2050,NaN
+Primary Energy [% of Total],Total,EU27,Nuclear,2025,NaN
+Primary Energy [% of Total],Total,EU27,Nuclear,2030,NaN
+Primary Energy [% of Total],Total,EU27,Nuclear,2035,NaN
+Primary Energy [% of Total],Total,EU27,Nuclear,2040,NaN
+Primary Energy [% of Total],Total,EU27,Nuclear,2045,NaN
+Primary Energy [% of Total],Total,EU27,Nuclear,2050,NaN
+Primary Energy [% of Total],Total,EU27,Lignite,2025,NaN
+Primary Energy [% of Total],Total,EU27,Lignite,2030,NaN
+Primary Energy [% of Total],Total,EU27,Lignite,2035,NaN
+Primary Energy [% of Total],Total,EU27,Lignite,2040,NaN
+Primary Energy [% of Total],Total,EU27,Lignite,2045,NaN
+Primary Energy [% of Total],Total,EU27,Lignite,2050,NaN
+Primary Energy [% of Total],Total,EU27,Gas_Synth,2025,NaN
+Primary Energy [% of Total],Total,EU27,Gas_Synth,2030,NaN
+Primary Energy [% of Total],Total,EU27,Gas_Synth,2035,NaN
+Primary Energy [% of Total],Total,EU27,Gas_Synth,2040,NaN
+Primary Energy [% of Total],Total,EU27,Gas_Synth,2045,NaN
+Primary Energy [% of Total],Total,EU27,Gas_Synth,2050,NaN
+Primary Energy [% of Total],Total,EU27,Heat_Low_Residential,2025,NaN
+Primary Energy [% of Total],Total,EU27,Heat_Low_Residential,2030,NaN
+Primary Energy [% of Total],Total,EU27,Heat_Low_Residential,2035,NaN
+Primary Energy [% of Total],Total,EU27,Heat_Low_Residential,2040,NaN
+Primary Energy [% of Total],Total,EU27,Heat_Low_Residential,2045,NaN
+Primary Energy [% of Total],Total,EU27,Heat_Low_Residential,2050,NaN
+Primary Energy [% of Total],Total,EU27,Biofuel,2025,NaN
+Primary Energy [% of Total],Total,EU27,Biofuel,2030,NaN
+Primary Energy [% of Total],Total,EU27,Biofuel,2035,NaN
+Primary Energy [% of Total],Total,EU27,Biofuel,2040,NaN
+Primary Energy [% of Total],Total,EU27,Biofuel,2045,NaN
+Primary Energy [% of Total],Total,EU27,Biofuel,2050,NaN
+Primary Energy [% of Total],Total,EU27,LNG,2025,NaN
+Primary Energy [% of Total],Total,EU27,LNG,2030,NaN
+Primary Energy [% of Total],Total,EU27,LNG,2035,NaN
+Primary Energy [% of Total],Total,EU27,LNG,2040,NaN
+Primary Energy [% of Total],Total,EU27,LNG,2045,NaN
+Primary Energy [% of Total],Total,EU27,LNG,2050,NaN
+Primary Energy [% of Total],Total,EU27,LBG,2025,NaN
+Primary Energy [% of Total],Total,EU27,LBG,2030,NaN
+Primary Energy [% of Total],Total,EU27,LBG,2035,NaN
+Primary Energy [% of Total],Total,EU27,LBG,2040,NaN
+Primary Energy [% of Total],Total,EU27,LBG,2045,NaN
+Primary Energy [% of Total],Total,EU27,LBG,2050,NaN
+Primary Energy [% of Total],Total,EU27,LSG,2025,NaN
+Primary Energy [% of Total],Total,EU27,LSG,2030,NaN
+Primary Energy [% of Total],Total,EU27,LSG,2035,NaN
+Primary Energy [% of Total],Total,EU27,LSG,2040,NaN
+Primary Energy [% of Total],Total,EU27,LSG,2045,NaN
+Primary Energy [% of Total],Total,EU27,LSG,2050,NaN
+Primary Energy [% of Total],Total,EU27,LH2,2025,NaN
+Primary Energy [% of Total],Total,EU27,LH2,2030,NaN
+Primary Energy [% of Total],Total,EU27,LH2,2035,NaN
+Primary Energy [% of Total],Total,EU27,LH2,2040,NaN
+Primary Energy [% of Total],Total,EU27,LH2,2045,NaN
+Primary Energy [% of Total],Total,EU27,LH2,2050,NaN
+Primary Energy [% of Total],Total,EU27,Air,2025,NaN
+Primary Energy [% of Total],Total,EU27,Air,2030,NaN
+Primary Energy [% of Total],Total,EU27,Air,2035,NaN
+Primary Energy [% of Total],Total,EU27,Air,2040,NaN
+Primary Energy [% of Total],Total,EU27,Air,2045,NaN
+Primary Energy [% of Total],Total,EU27,Air,2050,NaN
+Primary Energy [% of Total],Total,EU27,DAC_Dummy,2025,NaN
+Primary Energy [% of Total],Total,EU27,DAC_Dummy,2030,NaN
+Primary Energy [% of Total],Total,EU27,DAC_Dummy,2035,NaN
+Primary Energy [% of Total],Total,EU27,DAC_Dummy,2040,NaN
+Primary Energy [% of Total],Total,EU27,DAC_Dummy,2045,NaN
+Primary Energy [% of Total],Total,EU27,DAC_Dummy,2050,NaN
+Primary Energy [% of Total],Total,EU27,ETS,2025,NaN
+Primary Energy [% of Total],Total,EU27,ETS,2030,NaN
+Primary Energy [% of Total],Total,EU27,ETS,2035,NaN
+Primary Energy [% of Total],Total,EU27,ETS,2040,NaN
+Primary Energy [% of Total],Total,EU27,ETS,2045,NaN
+Primary Energy [% of Total],Total,EU27,ETS,2050,NaN
+Primary Energy [% of Total],Total,EU27,ETS_Source,2025,NaN
+Primary Energy [% of Total],Total,EU27,ETS_Source,2030,NaN
+Primary Energy [% of Total],Total,EU27,ETS_Source,2035,NaN
+Primary Energy [% of Total],Total,EU27,ETS_Source,2040,NaN
+Primary Energy [% of Total],Total,EU27,ETS_Source,2045,NaN
+Primary Energy [% of Total],Total,EU27,ETS_Source,2050,NaN
+Primary Energy [% of Total],Total,EU27,Heat_District,2025,NaN
+Primary Energy [% of Total],Total,EU27,Heat_District,2030,NaN
+Primary Energy [% of Total],Total,EU27,Heat_District,2035,NaN
+Primary Energy [% of Total],Total,EU27,Heat_District,2040,NaN
+Primary Energy [% of Total],Total,EU27,Heat_District,2045,NaN
+Primary Energy [% of Total],Total,EU27,Heat_District,2050,NaN
+Primary Energy [% of Total],Total,EU27,Oil,2025,7.0
+Primary Energy [% of Total],Total,EU27,Oil,2030,7.0
+Primary Energy [% of Total],Total,EU27,Oil,2035,7.0
+Primary Energy [% of Total],Total,EU27,Oil,2040,7.0
+Primary Energy [% of Total],Total,EU27,Oil,2045,7.0
+Primary Energy [% of Total],Total,EU27,Oil,2050,7.0
+Primary Energy [% of Total],Total,EU27,Hardcoal,2025,0.5448621976848363
+Primary Energy [% of Total],Total,EU27,Hardcoal,2030,0.6699559681577588
+Primary Energy [% of Total],Total,EU27,Hardcoal,2035,1.0045633051876772
+Primary Energy [% of Total],Total,EU27,Hardcoal,2040,0.9593094523103065
+Primary Energy [% of Total],Total,EU27,Hardcoal,2045,0.8774521944439392
+Primary Energy [% of Total],Total,EU27,Hardcoal,2050,0.5990636186109032
+Primary Energy [% of Total],Total,EU27,Biomass,2025,0.09797752986035783
+Primary Energy [% of Total],Total,EU27,Biomass,2030,0.2869322665370947
+Primary Energy [% of Total],Total,EU27,Biomass,2035,0.5140021920217928
+Primary Energy [% of Total],Total,EU27,Biomass,2040,1.0678151163558396
+Primary Energy [% of Total],Total,EU27,Biomass,2045,1.646531790975747
+Primary Energy [% of Total],Total,EU27,Biomass,2050,2.29911347930006
+Primary Energy [% of Total],Total,EU27,Power,2025,0.3817569332035869
+Primary Energy [% of Total],Total,EU27,Power,2030,0.5260376792300012
+Primary Energy [% of Total],Total,EU27,Power,2035,0.6264680136735622
+Primary Energy [% of Total],Total,EU27,Power,2040,0.9547380830237545
+Primary Energy [% of Total],Total,EU27,Power,2045,1.848039463903917
+Primary Energy [% of Total],Total,EU27,Power,2050,2.5835039027767626
+Primary Energy [% of Total],Total,EU27,Gas_Bio,2050,0.10581507600886944
+Primary Energy [% of Total],Total,EU27,Gas_Natural,2030,0.8131657288954918
+Primary Energy [% of Total],Total,EU27,Gas_Natural,2035,0.8780498025461638
+Primary Energy [% of Total],Total,EU27,Gas_Natural,2040,0.9026037677035416
+Primary Energy [% of Total],Total,EU27,Gas_Natural,2045,0.9270912595765364
+Primary Energy [% of Total],Total,EU27,Gas_Natural,2050,0.9350732179411131
+Primary Energy [% of Total],Total,EU27,Gas_Bio,2025,5.135955145108945e-10
+Primary Energy [% of Total],Total,EU27,Gas_Bio,2045,2.903688869043734e-13
+Electricity Generation [TWh],Power,Dakar,Oil,2025,0.029260971075486447
+Electricity Generation [TWh],Power,Dakar,Oil,2030,0.015150543584886074
+Electricity Generation [TWh],Power,Dakar,Gas_Natural,2030,0.01313926785640052
+Electricity Generation [TWh],Power,Dakar,Gas_Natural,2035,0.0251972976462254
+Electricity Generation [TWh],Power,Dakar,Gas_Natural,2040,0.03018518873659129
+Electricity Generation [TWh],Power,Dakar,Gas_Natural,2045,0.03599823742661435
+Electricity Generation [TWh],Power,Dakar,Gas_Natural,2050,0.040718200475686826
+Electricity Generation [TWh],Power,Dakar,Hardcoal,2025,0.0060268560359295915
+Electricity Generation [TWh],Power,Dakar,Gas_Bio,2050,0.0010201259559271876
+Electricity Generation [TWh],Power,Thies,Oil,2025,0.009256759106104417
+Electricity Generation [TWh],Power,Thies,Oil,2030,0.005967542154468095
+Electricity Generation [TWh],Power,Thies,Gas_Natural,2030,0.013139267856400518
+Electricity Generation [TWh],Power,Thies,Gas_Natural,2035,0.02519729764622541
+Electricity Generation [TWh],Power,Thies,Gas_Natural,2040,0.030185188736590554
+Electricity Generation [TWh],Power,Thies,Gas_Natural,2045,0.03599823742661435
+Electricity Generation [TWh],Power,Thies,Gas_Natural,2050,0.04096336769026492
+Electricity Generation [TWh],Power,Thies,Hardcoal,2025,2.3148148148148147e-12
+Electricity Generation [TWh],Power,Thies,Hardcoal,2030,9.116419625572603e-12
+Electricity Generation [TWh],Power,Thies,Hardcoal,2035,2.9869301891040235e-11
+Electricity Generation [TWh],Power,Thies,Hardcoal,2040,9.438764425485133e-11
+Electricity Generation [TWh],Power,Thies,Hardcoal,2045,1.0027214299914787e-11
+Electricity Generation [TWh],Power,Thies,Gas_Bio,2050,0.000774958741349017
+Electricity Generation [TWh],Power,LS,Gas_Natural,2030,0.00963546309469371
+Electricity Generation [TWh],Power,LS,Gas_Natural,2035,0.018478018273898642
+Electricity Generation [TWh],Power,LS,Gas_Natural,2040,0.022135805073607805
+Electricity Generation [TWh],Power,LS,Gas_Natural,2045,0.026398707446183892
+Electricity Generation [TWh],Power,LS,Gas_Natural,2050,0.029462948237497812
+Electricity Generation [TWh],Power,LS,Gas_Bio,2040,-1.0801064339961797e-13
+Electricity Generation [TWh],Power,LS,Gas_Bio,2050,0.0011451578123523526
+Electricity Generation [TWh],Power,FKK,Oil,2025,0.0037623321158129198
+Electricity Generation [TWh],Power,FKK,Hardcoal,2030,9.040374046220812e-12
+Electricity Generation [TWh],Power,ZS,Oil,2025,2.6153846153846153e-5
+Electricity Generation [TWh],Power,ZS,Oil,2030,1.113574467738458e-5
+Electricity Generation [TWh],Power,ZS,Hardcoal,2030,8.886914730010173e-12
+Electricity Generation [TWh],Power,MTKK,Oil,2025,3.02294871794872e-5
+Electricity Generation [TWh],Power,MTKK,Oil,2030,1.2871064889610345e-5
+Electricity Generation [TWh],Power,MTKK,Gas_Natural,2045,3.010184538606388e-13
+Electricity Generation [TWh],Power,MTKK,Hardcoal,2030,9.302000430154539e-12
+Electricity Generation [TWh],Power,MTKK,Gas_Bio,2045,-3.010184538606388e-13
+Electricity Generation [TWh],Power,Dakar,Solar,2025,0.02266624214665989
+Electricity Generation [TWh],Power,Dakar,Solar,2030,0.024887768819999996
+Electricity Generation [TWh],Power,Dakar,Solar,2035,0.024887768819999996
+Electricity Generation [TWh],Power,Dakar,Solar,2040,0.18592303761506718
+Electricity Generation [TWh],Power,Dakar,Solar,2045,0.36188339005489645
+Electricity Generation [TWh],Power,Dakar,Solar,2050,0.40711350958680004
+Electricity Generation [TWh],Power,Diourbel,Solar,2025,0.056307266946681304
+Electricity Generation [TWh],Power,Diourbel,Solar,2030,0.07179293313369424
+Electricity Generation [TWh],Power,Diourbel,Solar,2035,0.08618665112510111
+Electricity Generation [TWh],Power,Diourbel,Solar,2040,0.47963387430823806
+Electricity Generation [TWh],Power,Diourbel,Solar,2045,2.0523739024565737
+Electricity Generation [TWh],Power,Diourbel,Solar,2050,3.257556667184182
+Electricity Generation [TWh],Power,Thies,Solar,2025,0.17471102356269563
+Electricity Generation [TWh],Power,Thies,Solar,2030,0.31930200877344017
+Electricity Generation [TWh],Power,Thies,Solar,2035,0.5563257719585991
+Electricity Generation [TWh],Power,Thies,Solar,2040,1.2689697822102886
+Electricity Generation [TWh],Power,Thies,Solar,2045,3.5304236429156877
+Electricity Generation [TWh],Power,Thies,Solar,2050,4.937051416967798
+Electricity Generation [TWh],Power,LS,Solar,2025,0.07635282512640786
+Electricity Generation [TWh],Power,LS,Solar,2030,0.8339417424231985
+Electricity Generation [TWh],Power,LS,Solar,2035,1.7293900137810454
+Electricity Generation [TWh],Power,LS,Solar,2040,2.826106867984458
+Electricity Generation [TWh],Power,LS,Solar,2045,3.6138844593923025
+Electricity Generation [TWh],Power,LS,Solar,2050,4.043011621855352
+Electricity Generation [TWh],Power,FKK,Solar,2025,0.1056830922175553
+Electricity Generation [TWh],Power,FKK,Solar,2030,0.13757971449714446
+Electricity Generation [TWh],Power,FKK,Solar,2035,0.17392917556210702
+Electricity Generation [TWh],Power,FKK,Solar,2040,0.21389389112348772
+Electricity Generation [TWh],Power,FKK,Solar,2045,1.2045224358754432
+Electricity Generation [TWh],Power,FKK,Solar,2050,3.2572823863557034
+Electricity Generation [TWh],Power,MTKK,Solar,2030,0.22787338386663641
+Electricity Generation [TWh],Power,MTKK,Solar,2035,0.5618494479446956
+Electricity Generation [TWh],Power,MTKK,Solar,2040,1.0140141929721584
+Electricity Generation [TWh],Power,MTKK,Solar,2045,2.2422145723396585
+Electricity Generation [TWh],Power,MTKK,Solar,2050,6.961034299536472
+Electricity Generation [TWh],Power,Dakar,Wind,2030,0.10271093117928645
+Electricity Generation [TWh],Power,Dakar,Wind,2035,0.24279352767275708
+Electricity Generation [TWh],Power,Dakar,Wind,2040,0.28016519298694137
+Electricity Generation [TWh],Power,Dakar,Wind,2045,0.28016519298694137
+Electricity Generation [TWh],Power,Dakar,Wind,2050,0.28016519298694137
+Electricity Generation [TWh],Power,Diourbel,Wind,2050,0.2523571270185725
+Electricity Generation [TWh],Power,Thies,Wind,2025,0.40664655
+Electricity Generation [TWh],Power,Thies,Wind,2030,0.443883532633281
+Electricity Generation [TWh],Power,Thies,Wind,2035,0.443883532633281
+Electricity Generation [TWh],Power,Thies,Wind,2040,1.0186431722364384
+Electricity Generation [TWh],Power,Thies,Wind,2045,1.7847541498776616
+Electricity Generation [TWh],Power,Thies,Wind,2050,2.8224539812328273
+Electricity Generation [TWh],Power,LS,Wind,2035,0.28680265437601565
+Electricity Generation [TWh],Power,LS,Wind,2040,1.8728070110810704
+Electricity Generation [TWh],Power,LS,Wind,2045,3.7843361583879753
+Electricity Generation [TWh],Power,LS,Wind,2050,4.671222528207259
+Electricity Generation [TWh],Power,MTKK,Wind,2050,1.140620647763509
+Electricity Generation [TWh],Power,MTKK,Hydro,2025,0.8029351499999999
+Electricity Generation [TWh],Power,MTKK,Hydro,2030,0.8476486640721761
+Electricity Generation [TWh],Power,MTKK,Hydro,2035,0.8883273281443528
+Electricity Generation [TWh],Power,MTKK,Hydro,2040,0.8680031946860911
+Electricity Generation [TWh],Power,MTKK,Hydro,2045,0.6711193247853451
+Electricity Generation [TWh],Power,MTKK,Hydro,2050,0.8107616919177858
+Electricity Mix [%],Power,Dakar,Oil,2025,0.00687328133412053
+Electricity Mix [%],Power,Dakar,Oil,2030,0.004301228282016367
+Electricity Mix [%],Power,Dakar,Gas_Natural,2030,0.0037302285685192754
+Electricity Mix [%],Power,Dakar,Gas_Natural,2035,0.007655595409049332
+Electricity Mix [%],Power,Dakar,Gas_Natural,2040,0.007383290955610296
+Electricity Mix [%],Power,Dakar,Gas_Natural,2045,0.0072550220589740625
+Electricity Mix [%],Power,Dakar,Gas_Natural,2050,0.0071487137494514914
+Electricity Mix [%],Power,Dakar,Hardcoal,2025,0.0014156836076397324
+Electricity Mix [%],Power,Dakar,Gas_Bio,2050,0.00017909898674582875
+Electricity Mix [%],Power,Thies,Oil,2025,0.0054703525026102325
+Electricity Mix [%],Power,Thies,Oil,2030,0.0019527280093466512
+Electricity Mix [%],Power,Thies,Gas_Natural,2030,0.004299494783843442
+Electricity Mix [%],Power,Thies,Gas_Natural,2035,0.0062619328050250505
+Electricity Mix [%],Power,Thies,Gas_Natural,2040,0.0051076190113047565
+Electricity Mix [%],Power,Thies,Gas_Natural,2045,0.0037362079286096007
+Electricity Mix [%],Power,Thies,Gas_Natural,2050,0.0032082575346798906
+Electricity Mix [%],Power,Thies,Hardcoal,2025,1.3679574968037011e-12
+Electricity Mix [%],Power,Thies,Hardcoal,2030,2.9831189268573954e-12
+Electricity Mix [%],Power,Thies,Hardcoal,2035,7.423000831310194e-12
+Electricity Mix [%],Power,Thies,Hardcoal,2040,1.597128083032162e-11
+Electricity Mix [%],Power,Thies,Hardcoal,2045,1.040710886069976e-12
+Electricity Mix [%],Power,Thies,Gas_Bio,2050,6.0694893051722835e-5
+Electricity Mix [%],Power,LS,Gas_Natural,2030,0.004841461209874607
+Electricity Mix [%],Power,LS,Gas_Natural,2035,0.004364657806613457
+Electricity Mix [%],Power,LS,Gas_Natural,2040,0.003009540666452291
+Electricity Mix [%],Power,LS,Gas_Natural,2045,0.0024984425298040856
+Electricity Mix [%],Power,LS,Gas_Natural,2050,0.0023784981176406773
+Electricity Mix [%],Power,LS,Gas_Bio,2040,-1.4684915350487712e-14
+Electricity Mix [%],Power,LS,Gas_Bio,2050,9.24468141859284e-5
+Electricity Mix [%],Power,FKK,Oil,2025,0.006752660299231307
+Electricity Mix [%],Power,FKK,Hardcoal,2030,6.571007948357972e-11
+Electricity Mix [%],Power,ZS,Area_Rooftop_Residential,2035,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Residential,2040,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Residential,2045,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Residential,2050,NaN
+Electricity Mix [%],Power,ZS,H2,2035,NaN
+Electricity Mix [%],Power,ZS,H2,2040,NaN
+Electricity Mix [%],Power,ZS,H2,2045,NaN
+Electricity Mix [%],Power,ZS,H2,2050,NaN
+Electricity Mix [%],Power,ZS,Nuclear,2035,NaN
+Electricity Mix [%],Power,ZS,Nuclear,2040,NaN
+Electricity Mix [%],Power,ZS,Nuclear,2045,NaN
+Electricity Mix [%],Power,ZS,Nuclear,2050,NaN
+Electricity Mix [%],Power,ZS,Lignite,2035,NaN
+Electricity Mix [%],Power,ZS,Lignite,2040,NaN
+Electricity Mix [%],Power,ZS,Lignite,2045,NaN
+Electricity Mix [%],Power,ZS,Lignite,2050,NaN
+Electricity Mix [%],Power,ZS,Gas_Synth,2035,NaN
+Electricity Mix [%],Power,ZS,Gas_Synth,2040,NaN
+Electricity Mix [%],Power,ZS,Gas_Synth,2045,NaN
+Electricity Mix [%],Power,ZS,Gas_Synth,2050,NaN
+Electricity Mix [%],Power,ZS,Biofuel,2035,NaN
+Electricity Mix [%],Power,ZS,Biofuel,2040,NaN
+Electricity Mix [%],Power,ZS,Biofuel,2045,NaN
+Electricity Mix [%],Power,ZS,Biofuel,2050,NaN
+Electricity Mix [%],Power,ZS,LNG,2035,NaN
+Electricity Mix [%],Power,ZS,LNG,2040,NaN
+Electricity Mix [%],Power,ZS,LNG,2045,NaN
+Electricity Mix [%],Power,ZS,LNG,2050,NaN
+Electricity Mix [%],Power,ZS,LBG,2035,NaN
+Electricity Mix [%],Power,ZS,LBG,2040,NaN
+Electricity Mix [%],Power,ZS,LBG,2045,NaN
+Electricity Mix [%],Power,ZS,LBG,2050,NaN
+Electricity Mix [%],Power,ZS,LSG,2035,NaN
+Electricity Mix [%],Power,ZS,LSG,2040,NaN
+Electricity Mix [%],Power,ZS,LSG,2045,NaN
+Electricity Mix [%],Power,ZS,LSG,2050,NaN
+Electricity Mix [%],Power,ZS,LH2,2035,NaN
+Electricity Mix [%],Power,ZS,LH2,2040,NaN
+Electricity Mix [%],Power,ZS,LH2,2045,NaN
+Electricity Mix [%],Power,ZS,LH2,2050,NaN
+Electricity Mix [%],Power,ZS,Air,2035,NaN
+Electricity Mix [%],Power,ZS,Air,2040,NaN
+Electricity Mix [%],Power,ZS,Air,2045,NaN
+Electricity Mix [%],Power,ZS,Air,2050,NaN
+Electricity Mix [%],Power,ZS,ETS,2035,NaN
+Electricity Mix [%],Power,ZS,ETS,2040,NaN
+Electricity Mix [%],Power,ZS,ETS,2045,NaN
+Electricity Mix [%],Power,ZS,ETS,2050,NaN
+Electricity Mix [%],Power,ZS,ETS_Source,2035,NaN
+Electricity Mix [%],Power,ZS,ETS_Source,2040,NaN
+Electricity Mix [%],Power,ZS,ETS_Source,2045,NaN
+Electricity Mix [%],Power,ZS,ETS_Source,2050,NaN
+Electricity Mix [%],Power,ZS,Heat_District,2035,NaN
+Electricity Mix [%],Power,ZS,Heat_District,2040,NaN
+Electricity Mix [%],Power,ZS,Heat_District,2045,NaN
+Electricity Mix [%],Power,ZS,Heat_District,2050,NaN
+Electricity Mix [%],Power,ZS,Oil,2025,0.008333329645517244
+Electricity Mix [%],Power,ZS,Oil,2030,0.008333326682896762
+Electricity Mix [%],Power,ZS,Oil,2035,NaN
+Electricity Mix [%],Power,ZS,Oil,2040,NaN
+Electricity Mix [%],Power,ZS,Oil,2045,NaN
+Electricity Mix [%],Power,ZS,Oil,2050,NaN
+Electricity Mix [%],Power,ZS,Gas_Natural,2035,NaN
+Electricity Mix [%],Power,ZS,Gas_Natural,2040,NaN
+Electricity Mix [%],Power,ZS,Gas_Natural,2045,NaN
+Electricity Mix [%],Power,ZS,Gas_Natural,2050,NaN
+Electricity Mix [%],Power,ZS,Hardcoal,2030,6.650436571038169e-9
+Electricity Mix [%],Power,ZS,Hardcoal,2035,NaN
+Electricity Mix [%],Power,ZS,Hardcoal,2040,NaN
+Electricity Mix [%],Power,ZS,Hardcoal,2045,NaN
+Electricity Mix [%],Power,ZS,Hardcoal,2050,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Commercial,2035,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Commercial,2040,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Commercial,2045,NaN
+Electricity Mix [%],Power,ZS,Area_Rooftop_Commercial,2050,NaN
+Electricity Mix [%],Power,ZS,Biomass,2035,NaN
+Electricity Mix [%],Power,ZS,Biomass,2040,NaN
+Electricity Mix [%],Power,ZS,Biomass,2045,NaN
+Electricity Mix [%],Power,ZS,Biomass,2050,NaN
+Electricity Mix [%],Power,ZS,Power,2035,NaN
+Electricity Mix [%],Power,ZS,Power,2040,NaN
+Electricity Mix [%],Power,ZS,Power,2045,NaN
+Electricity Mix [%],Power,ZS,Power,2050,NaN
+Electricity Mix [%],Power,ZS,Gas_Bio,2035,NaN
+Electricity Mix [%],Power,ZS,Gas_Bio,2040,NaN
+Electricity Mix [%],Power,ZS,Gas_Bio,2045,NaN
+Electricity Mix [%],Power,ZS,Gas_Bio,2050,NaN
+Electricity Mix [%],Power,ZS,Heat_Low_Industrial,2035,NaN
+Electricity Mix [%],Power,ZS,Heat_Low_Industrial,2040,NaN
+Electricity Mix [%],Power,ZS,Heat_Low_Industrial,2045,NaN
+Electricity Mix [%],Power,ZS,Heat_Low_Industrial,2050,NaN
+Electricity Mix [%],Power,ZS,Heat_Medium_Industrial,2035,NaN
+Electricity Mix [%],Power,ZS,Heat_Medium_Industrial,2040,NaN
+Electricity Mix [%],Power,ZS,Heat_Medium_Industrial,2045,NaN
+Electricity Mix [%],Power,ZS,Heat_Medium_Industrial,2050,NaN
+Electricity Mix [%],Power,ZS,Powerfuel,2035,NaN
+Electricity Mix [%],Power,ZS,Powerfuel,2040,NaN
+Electricity Mix [%],Power,ZS,Powerfuel,2045,NaN
+Electricity Mix [%],Power,ZS,Powerfuel,2050,NaN
+Electricity Mix [%],Power,MTKK,Oil,2025,3.747940186161238e-5
+Electricity Mix [%],Power,MTKK,Oil,2030,1.1950110760424037e-5
+Electricity Mix [%],Power,MTKK,Gas_Natural,2045,1.0332439208485374e-13
+Electricity Mix [%],Power,MTKK,Hardcoal,2030,8.636421025550745e-12
+Electricity Mix [%],Power,MTKK,Gas_Bio,2045,-1.0332439208485374e-13
+Electricity Mix [%],Power,Dakar,Solar,2025,0.005324206727773594
+Electricity Mix [%],Power,Dakar,Solar,2030,0.007065619429764773
+Electricity Mix [%],Power,Dakar,Solar,2035,0.0075615524884834195
+Electricity Mix [%],Power,Dakar,Solar,2040,0.04547673675463443
+Electricity Mix [%],Power,Dakar,Solar,2045,0.072933348000075
+Electricity Mix [%],Power,Dakar,Solar,2050,0.07147511210148877
+Electricity Mix [%],Power,Diourbel,Solar,2025,0.9999999753337548
+Electricity Mix [%],Power,Diourbel,Solar,2030,1.0
+Electricity Mix [%],Power,Diourbel,Solar,2035,1.0
+Electricity Mix [%],Power,Diourbel,Solar,2040,1.0
+Electricity Mix [%],Power,Diourbel,Solar,2045,1.0
+Electricity Mix [%],Power,Diourbel,Solar,2050,0.9281016167874594
+Electricity Mix [%],Power,Thies,Solar,2025,0.10324681392535383
+Electricity Mix [%],Power,Thies,Solar,2030,0.10448354780463585
+Electricity Mix [%],Power,Thies,Solar,2035,0.13825588166714758
+Electricity Mix [%],Power,Thies,Solar,2040,0.21472167164327655
+Electricity Mix [%],Power,Thies,Solar,2045,0.36641785123236087
+Electricity Mix [%],Power,Thies,Solar,2050,0.3866706596819489
+Electricity Mix [%],Power,LS,Solar,2025,0.999999981809594
+Electricity Mix [%],Power,LS,Solar,2030,0.419024654815047
+Electricity Mix [%],Power,LS,Solar,2035,0.40849594975187853
+Electricity Mix [%],Power,LS,Solar,2040,0.3842319499406898
+Electricity Mix [%],Power,LS,Solar,2045,0.3420274515163426
+Electricity Mix [%],Power,LS,Solar,2050,0.32638605799617754
+Electricity Mix [%],Power,FKK,Solar,2025,0.18968076159945585
+Electricity Mix [%],Power,FKK,Solar,2030,0.9999999921147905
+Electricity Mix [%],Power,FKK,Solar,2035,1.0
+Electricity Mix [%],Power,FKK,Solar,2040,1.0
+Electricity Mix [%],Power,FKK,Solar,2045,1.0
+Electricity Mix [%],Power,FKK,Solar,2050,1.0
+Electricity Mix [%],Power,ZS,Solar,2035,NaN
+Electricity Mix [%],Power,ZS,Solar,2040,NaN
+Electricity Mix [%],Power,ZS,Solar,2045,NaN
+Electricity Mix [%],Power,ZS,Solar,2050,NaN
+Electricity Mix [%],Power,MTKK,Solar,2030,0.21156852210084443
+Electricity Mix [%],Power,MTKK,Solar,2035,0.38743514391392736
+Electricity Mix [%],Power,MTKK,Solar,2040,0.5387910864276726
+Electricity Mix [%],Power,MTKK,Solar,2045,0.7696387202827548
+Electricity Mix [%],Power,MTKK,Solar,2050,0.781049021979681
+Electricity Mix [%],Power,Dakar,Wind,2030,0.02915955850596007
+Electricity Mix [%],Power,Dakar,Wind,2035,0.07376699842559871
+Electricity Mix [%],Power,Dakar,Wind,2040,0.06852834857215111
+Electricity Mix [%],Power,Dakar,Wind,2045,0.056464004923036375
+Electricity Mix [%],Power,Dakar,Wind,2050,0.049187359554835414
+Electricity Mix [%],Power,Diourbel,Wind,2050,0.07189838321254075
+Electricity Mix [%],Power,Thies,Wind,2025,0.240310884940644
+Electricity Mix [%],Power,Thies,Wind,2030,0.14524971665457892
+Electricity Mix [%],Power,Thies,Wind,2035,0.11031218083908824
+Electricity Mix [%],Power,Thies,Wind,2040,0.17236404508359832
+Electricity Mix [%],Power,Thies,Wind,2045,0.18523719720960113
+Electricity Mix [%],Power,Thies,Wind,2050,0.2210550489902582
+Electricity Mix [%],Power,LS,Wind,2035,0.06774511345450812
+Electricity Mix [%],Power,LS,Wind,2040,0.2546231700867981
+Electricity Mix [%],Power,LS,Wind,2045,0.35815944490716733
+Electricity Mix [%],Power,LS,Wind,2050,0.3771005501846297
+Electricity Mix [%],Power,ZS,Wind,2035,NaN
+Electricity Mix [%],Power,ZS,Wind,2040,NaN
+Electricity Mix [%],Power,ZS,Wind,2045,NaN
+Electricity Mix [%],Power,ZS,Wind,2050,NaN
+Electricity Mix [%],Power,MTKK,Wind,2050,0.1279810733650374
+Electricity Mix [%],Power,ZS,Hydro,2035,NaN
+Electricity Mix [%],Power,ZS,Hydro,2040,NaN
+Electricity Mix [%],Power,ZS,Hydro,2045,NaN
+Electricity Mix [%],Power,ZS,Hydro,2050,NaN
+Electricity Mix [%],Power,MTKK,Hydro,2025,0.9955024700546212
+Electricity Mix [%],Power,MTKK,Hydro,2030,0.7869974635715342
+Electricity Mix [%],Power,MTKK,Hydro,2035,0.6125648560860727
+Electricity Mix [%],Power,MTKK,Hydro,2040,0.4612089135723275
+Electricity Mix [%],Power,MTKK,Hydro,2045,0.23036127971724524
+Electricity Mix [%],Power,MTKK,Hydro,2050,0.09096990465528162
+Electricity Mix [%],Power,Dakar,Other,2025,0.9863868283304662
+Electricity Mix [%],Power,Dakar,Other,2030,0.9557433652137395
+Electricity Mix [%],Power,Dakar,Other,2035,0.9110158536768684
+Electricity Mix [%],Power,Dakar,Other,2040,0.8786116237176043
+Electricity Mix [%],Power,Dakar,Other,2045,0.8633476250179145
+Electricity Mix [%],Power,Dakar,Other,2050,0.8720097156074785
+Electricity Mix [%],Power,Diourbel,Other,2025,2.4666245157511923e-8
+Electricity Mix [%],Power,Diourbel,Other,2050,-1.3877787807814457e-16
+Electricity Mix [%],Power,Thies,Other,2025,0.6509719486300239
+Electricity Mix [%],Power,Thies,Other,2030,0.744014512744612
+Electricity Mix [%],Power,Thies,Other,2035,0.7451700046813162
+Electricity Mix [%],Power,Thies,Other,2040,0.6078066642458491
+Electricity Mix [%],Power,Thies,Other,2045,0.4446087436283877
+Electricity Mix [%],Power,Thies,Other,2050,0.3890053389000613
+Electricity Mix [%],Power,LS,Other,2025,1.819040595929522e-8
+Electricity Mix [%],Power,LS,Other,2030,0.5761338839750784
+Electricity Mix [%],Power,LS,Other,2035,0.5193942789869999
+Electricity Mix [%],Power,LS,Other,2040,0.3581353393060744
+Electricity Mix [%],Power,LS,Other,2045,0.2973146610466859
+Electricity Mix [%],Power,LS,Other,2050,0.2940424468873661
+Electricity Mix [%],Power,FKK,Other,2025,0.8035665781013128
+Electricity Mix [%],Power,FKK,Other,2030,7.819499381334083e-9
+Electricity Mix [%],Power,ZS,Other,2025,0.9916666703544827
+Electricity Mix [%],Power,ZS,Other,2030,0.9916666666666667
+Electricity Mix [%],Power,ZS,Other,2035,NaN
+Electricity Mix [%],Power,ZS,Other,2040,NaN
+Electricity Mix [%],Power,ZS,Other,2045,NaN
+Electricity Mix [%],Power,ZS,Other,2050,NaN
+Electricity Mix [%],Power,MTKK,Other,2025,0.004460050543517169
+Electricity Mix [%],Power,MTKK,Other,2030,0.0014220642082245494
+Electricity Mix [%],Power,MTKK,Other,2035,-1.1102230246251565e-16
+Electricity Mix [%],Power,MTKK,Other,2040,-1.1102230246251565e-16
+Electricity Mix [%],Power,MTKK,Other,2045,-5.551115123125783e-17
+Electricity Mix [%],Power,MTKK,Other,2050,2.7755575615628914e-17
+Import Share of Primary Energy [%],Total,Dakar,Oil,2025,0.8296129213431828
+Import Share of Primary Energy [%],Total,Dakar,Oil,2030,0.8006746951281537
+Import Share of Primary Energy [%],Total,Dakar,Oil,2035,0.6859623258117602
+Import Share of Primary Energy [%],Total,Dakar,Oil,2040,0.6649226545172147
+Import Share of Primary Energy [%],Total,Dakar,Oil,2045,0.6290118810300913
+Import Share of Primary Energy [%],Total,Dakar,Oil,2050,0.6598822398571454
+Import Share of Primary Energy [%],Total,Dakar,Hardcoal,2025,0.1573255495021511
+Import Share of Primary Energy [%],Total,Dakar,Hardcoal,2030,0.1498054431611903
+Import Share of Primary Energy [%],Total,Dakar,Hardcoal,2035,0.21504037129735482
+Import Share of Primary Energy [%],Total,Dakar,Hardcoal,2040,0.21433244584001174
+Import Share of Primary Energy [%],Total,Dakar,Hardcoal,2045,0.2039848715502663
+Import Share of Primary Energy [%],Total,Dakar,Hardcoal,2050,0.10002481712035224
+Import Share of Primary Energy [%],Total,Diourbel,Oil,2025,0.9531702213945138
+Import Share of Primary Energy [%],Total,Diourbel,Oil,2030,0.918846415470085
+Import Share of Primary Energy [%],Total,Diourbel,Oil,2035,0.8852552876697047
+Import Share of Primary Energy [%],Total,Diourbel,Oil,2040,0.6784629432420891
+Import Share of Primary Energy [%],Total,Diourbel,Oil,2045,0.3787971438052089
+Import Share of Primary Energy [%],Total,Diourbel,Oil,2050,0.25668530030335784
+Import Share of Primary Energy [%],Total,Thies,Oil,2025,0.5745089173420157
+Import Share of Primary Energy [%],Total,Thies,Oil,2030,0.4423521221182909
+Import Share of Primary Energy [%],Total,Thies,Oil,2035,0.19805113160623888
+Import Share of Primary Energy [%],Total,Thies,Oil,2040,0.20409198118533342
+Import Share of Primary Energy [%],Total,Thies,Oil,2045,0.17601475979311715
+Import Share of Primary Energy [%],Total,Thies,Oil,2050,0.16489234212337853
+Import Share of Primary Energy [%],Total,Thies,Hardcoal,2025,0.3603428635734357
+Import Share of Primary Energy [%],Total,Thies,Hardcoal,2030,0.4647496990268975
+Import Share of Primary Energy [%],Total,Thies,Hardcoal,2035,0.6479432714465383
+Import Share of Primary Energy [%],Total,Thies,Hardcoal,2040,0.513388503591866
+Import Share of Primary Energy [%],Total,Thies,Hardcoal,2045,0.303030086647195
+Import Share of Primary Energy [%],Total,Thies,Hardcoal,2050,0.14472737444179498
+Import Share of Primary Energy [%],Total,LS,Oil,2025,0.9467799922238016
+Import Share of Primary Energy [%],Total,LS,Oil,2030,0.17085075168760996
+Import Share of Primary Energy [%],Total,LS,Oil,2035,0.10782218144136405
+Import Share of Primary Energy [%],Total,LS,Oil,2040,0.07619447040337637
+Import Share of Primary Energy [%],Total,LS,Oil,2045,0.053530740206522695
+Import Share of Primary Energy [%],Total,LS,Oil,2050,0.045551765922261886
+Import Share of Primary Energy [%],Total,LS,Hardcoal,2035,3.2524581912680843e-10
+Import Share of Primary Energy [%],Total,LS,Hardcoal,2040,3.4603352829087167e-10
+Import Share of Primary Energy [%],Total,LS,Hardcoal,2045,4.977447075828256e-10
+Import Share of Primary Energy [%],Total,LS,Hardcoal,2050,1.9755307462323048e-10
+Import Share of Primary Energy [%],Total,FKK,Oil,2025,0.963101896538126
+Import Share of Primary Energy [%],Total,FKK,Oil,2030,0.9015823454698613
+Import Share of Primary Energy [%],Total,FKK,Oil,2035,0.8700729079320919
+Import Share of Primary Energy [%],Total,FKK,Oil,2040,0.7902147825353519
+Import Share of Primary Energy [%],Total,FKK,Oil,2045,0.523871406920346
+Import Share of Primary Energy [%],Total,FKK,Oil,2050,0.29371685729902974
+Import Share of Primary Energy [%],Total,FKK,Hardcoal,2030,8.910236752131389e-10
+Import Share of Primary Energy [%],Total,ZS,Oil,2025,0.9887169910295625
+Import Share of Primary Energy [%],Total,ZS,Oil,2030,0.9610870962078599
+Import Share of Primary Energy [%],Total,ZS,Oil,2035,0.9093981522513743
+Import Share of Primary Energy [%],Total,ZS,Oil,2040,0.7599605736946992
+Import Share of Primary Energy [%],Total,ZS,Oil,2045,0.6061163805113416
+Import Share of Primary Energy [%],Total,ZS,Oil,2050,0.48750365222458314
+Import Share of Primary Energy [%],Total,ZS,Hardcoal,2030,2.5751409059470334e-9
+Import Share of Primary Energy [%],Total,MTKK,Oil,2025,0.755102415883779
+Import Share of Primary Energy [%],Total,MTKK,Oil,2030,0.6644368899251519
+Import Share of Primary Energy [%],Total,MTKK,Oil,2035,0.6174490999799728
+Import Share of Primary Energy [%],Total,MTKK,Oil,2040,0.5188496649154035
+Import Share of Primary Energy [%],Total,MTKK,Oil,2045,0.3983626265740266
+Import Share of Primary Energy [%],Total,MTKK,Oil,2050,0.18402629503625467
+Import Share of Primary Energy [%],Total,MTKK,Hardcoal,2030,1.5454639090215632e-9
+Import Share of Primary Energy [%],Total,MTKK,Hardcoal,2035,1.1670088381543798e-9
+Import Share of Primary Energy [%],Total,MTKK,Hardcoal,2040,1.695235855589142e-9
+Import Share of Primary Energy [%],Total,MTKK,Hardcoal,2045,1.9345158047454698e-9
+Import Share of Primary Energy [%],Total,MTKK,Hardcoal,2050,1.4933512058199692e-9
+Import Share of Primary Energy [%],Total,Total,Oil,2025,6.010993355754981
+Import Share of Primary Energy [%],Total,Total,Oil,2030,4.859830316007012
+Import Share of Primary Energy [%],Total,Total,Oil,2035,4.274011086692506
+Import Share of Primary Energy [%],Total,Total,Oil,2040,3.6926970704934683
+Import Share of Primary Energy [%],Total,Total,Oil,2045,2.765704938840654
+Import Share of Primary Energy [%],Total,Total,Oil,2050,2.0922584527660115
+Import Share of Primary Energy [%],Total,Total,Hardcoal,2025,0.5176684130755869
+Import Share of Primary Energy [%],Total,Total,Hardcoal,2030,0.6145551471997163
+Import Share of Primary Energy [%],Total,Total,Hardcoal,2035,0.8629836442361477
+Import Share of Primary Energy [%],Total,Total,Hardcoal,2040,0.7277209514731472
+Import Share of Primary Energy [%],Total,Total,Hardcoal,2045,0.5070149606297217
+Import Share of Primary Energy [%],Total,Total,Hardcoal,2050,0.2447521932530515
+Import Share of Primary Energy [%],Total,EU27,Oil,2025,6.010993355754981
+Import Share of Primary Energy [%],Total,EU27,Oil,2030,4.859830316007012
+Import Share of Primary Energy [%],Total,EU27,Oil,2035,4.274011086692506
+Import Share of Primary Energy [%],Total,EU27,Oil,2040,3.6926970704934683
+Import Share of Primary Energy [%],Total,EU27,Oil,2045,2.765704938840654
+Import Share of Primary Energy [%],Total,EU27,Oil,2050,2.0922584527660115
+Import Share of Primary Energy [%],Total,EU27,Hardcoal,2025,0.5176684130755869
+Import Share of Primary Energy [%],Total,EU27,Hardcoal,2030,0.6145551471997163
+Import Share of Primary Energy [%],Total,EU27,Hardcoal,2035,0.8629836442361477
+Import Share of Primary Energy [%],Total,EU27,Hardcoal,2040,0.7277209514731472
+Import Share of Primary Energy [%],Total,EU27,Hardcoal,2045,0.5070149606297217
+Import Share of Primary Energy [%],Total,EU27,Hardcoal,2050,0.2447521932530515
