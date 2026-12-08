@@ -50,3 +50,7 @@
 /scripts/**/.ipynb_checkpoints/
 
 /scripts/.runtime/
+
+# Operating-system metadata copied with third-party resources.
+**/._*
+**/.DS_Store
