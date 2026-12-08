@@ -41,3 +41,12 @@
 /analysis/paper_assets/*
 !/analysis/paper_assets/palettes.json
 !/analysis/paper_assets/geography.json
+
+# Portable calibration and hourly-data workflows.
+!/scripts/
+!/scripts/**
+/scripts/hourly/cache/
+/scripts/**/__pycache__/
+/scripts/**/.ipynb_checkpoints/
+
+/scripts/.runtime/

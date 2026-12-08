@@ -1,0 +1,45 @@
+{
+  "author": "Ahmany Dan-Baibe Sébastien",
+  "date": "2026-12-08",
+  "execution": "All notebooks executed in a relocated isolated copy, using only bundled local data and the copied ERA5 cache.",
+  "notebooks": [
+    {
+      "path": "scripts/hourly/download_hourly_2025.ipynb",
+      "code_cells": 3,
+      "status": "passed"
+    },
+    {
+      "path": "scripts/hourly/process_hourly_2025.ipynb",
+      "code_cells": 8,
+      "status": "passed"
+    },
+    {
+      "path": "scripts/calibration/industry/calibrate_industry_2025.ipynb",
+      "code_cells": 12,
+      "status": "passed"
+    },
+    {
+      "path": "scripts/calibration/transport/calibrate_transport_2025.ipynb",
+      "code_cells": 15,
+      "status": "passed"
+    },
+    {
+      "path": "scripts/calibration/electricity/calibrate_electricity_2025.ipynb",
+      "code_cells": 7,
+      "status": "passed"
+    }
+  ],
+  "calibration_parameter_sheets": {
+    "electricity": 3,
+    "industry": 4,
+    "transport": 7
+  },
+  "calibration_parameters": "All 14 parameter sheets match the previous exported values exactly.",
+  "documentation_difference": "The regenerated industry References table has 19 rows instead of 18, reflecting the current source workbook; parameter values are unchanged.",
+  "hourly_profiles": "Regenerated CSVs match the bundled references byte-for-byte.",
+  "hourly_v5": "Every ZIP component of the regenerated v5 workbook matches the current workbook byte-for-byte.",
+  "current_model_inputs": "All four current XLSX checksums are unchanged; see reference_hashes.json.",
+  "presentation": "First figures from electricity, industry, and transport notebooks visually inspected; headings and workflow narrative reviewed in English.",
+  "download_validation": "Used the copied ERA5 cache; no fresh CDS download was tested.",
+  "authorship": "Project scripts and notebooks signed; bundled upstream code retains its license and attribution."
+}

@@ -1,0 +1,8 @@
+# Author: Ahmany Dan-Baibe Sébastien
+# Calibration, hourly processing, and notebook execution.
+numpy
+pandas
+openpyxl
+matplotlib
+ipython
+nbformat

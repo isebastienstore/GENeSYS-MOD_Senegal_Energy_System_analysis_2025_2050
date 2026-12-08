@@ -1,0 +1,16 @@
+# Author: Ahmany Dan-Baibe Sébastien
+-r ../requirements.txt
+atlite
+cdsapi
+geopandas
+shapely
+xarray
+netCDF4
+h5netcdf
+dask
+scipy
+scikit-learn
+cartopy
+seaborn
+pyyaml
+requests

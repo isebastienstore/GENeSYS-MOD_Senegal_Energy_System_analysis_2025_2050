@@ -1,0 +1,248 @@
+{
+  "author": "Ahmany Dan-Baibe Sébastien",
+  "audit_date": "2026-12-08",
+  "audit_scope": "Local documentary and checksum audit; publication URLs were transcribed from the existing registers, not freshly authenticated online.",
+  "files": {
+    "source_data.xlsx": {
+      "bytes": 70605,
+      "sha256": "cb61d00fc5a5b414f73ce462347918efe8f1403d94982b581de63e2715a521cb"
+    },
+    "original_sources.zip": {
+      "bytes": 5888150,
+      "sha256": "9188836a27a67b973842f5868d0d14213a282297cb567d04054a48e3294b2518"
+    }
+  },
+  "archive_members": [
+    {
+      "document": "TSDK_Senegal.xlsx",
+      "bytes": 174588,
+      "sha256": "86470adb804a74d840d4c0268c8da380f4adc9d7ff49909f052e7bc7e0a361e1",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "Senegal.pdf",
+      "bytes": 292544,
+      "sha256": "b715a44485355f7bd7c3c77418585575109f00da1ec3797f4c4f6d9089f32676",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "bilan_energetique_fourni_historique.xlsx",
+      "bytes": 3506852,
+      "sha256": "a79c24b479bb22945a6fa6e536218f8a4958569e817d08cc2b6186879fa410fb",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "ANSD_Projections_demographiques_2023_2073.pdf",
+      "bytes": 3584000,
+      "sha256": "e13a160a4eebef869b7ae9f5f0515af7cdcc44d6e9a59af9af68a94d86508d1c",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "profils_electricite_reference.xlsx",
+      "bytes": 1777830,
+      "sha256": "cc2c450509b022b4700f496246ec6e4feebabc823c62b8954dad7266478ed40f",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "calage_BAU_2025_capacity.csv",
+      "bytes": 137953,
+      "sha256": "062e5378fa23ad9b4a2a7213d73bc27289f1dae9c3925fc02828b146dc79914a",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "calage_BAU_2025_annual_production.csv",
+      "bytes": 206932,
+      "sha256": "ed80a101c05d5f3d76c40f952b5d5749bc3f8f03fb2df5abaf198e43435f50f6",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "calage_BAU_2025_run.log",
+      "bytes": 27997,
+      "sha256": "ac7b33204a9caf8fa387182a383bc4dbdc16790ee249fff88f58619b84c61694",
+      "matches_workbook_register": true
+    },
+    {
+      "document": "calage_BAU_2025_input.xlsx",
+      "bytes": 296328,
+      "sha256": "ed9a12c1160d13073588d08007f997ecb3dc3ea1128df3f1f02efbd3e34ec08e",
+      "matches_workbook_register": true
+    }
+  ],
+  "historical_file_checks": [
+    {
+      "register": "Provenance_modele",
+      "historical_path_relative_to_Run_folder": "Inputdata/input_data_Senegal_ID_v3_up.xlsx",
+      "registered_sha256": "053f24ab8b25cc83bcd27eb8d4e2aa22d75be8b858c936fae56df78b196a05c2",
+      "current_local_sha256": "053f24ab8b25cc83bcd27eb8d4e2aa22d75be8b858c936fae56df78b196a05c2",
+      "status": "match"
+    },
+    {
+      "register": "Provenance_modele",
+      "historical_path_relative_to_Run_folder": "Inputdata/input_data_Senegal_NZ_v3_up.xlsx",
+      "registered_sha256": "9593db852ac56ede62811019a0510323ae2154bc4da56a451cf5f0a8f33072c1",
+      "current_local_sha256": "9593db852ac56ede62811019a0510323ae2154bc4da56a451cf5f0a8f33072c1",
+      "status": "match"
+    },
+    {
+      "register": "Provenance_modele",
+      "historical_path_relative_to_Run_folder": "Inputdata/input_data_senegal_BAU_v3_up.xlsx",
+      "registered_sha256": "dec79590aad674022727483797372dc352558a2010d954bc33ede2790351eda9",
+      "current_local_sha256": "dec79590aad674022727483797372dc352558a2010d954bc33ede2790351eda9",
+      "status": "match"
+    },
+    {
+      "register": "E_Provenance",
+      "historical_path_relative_to_Run_folder": "Inputdata/input_data_senegal_BAU_v3_up.xlsx",
+      "registered_sha256": "dec79590aad674022727483797372dc352558a2010d954bc33ede2790351eda9",
+      "current_local_sha256": "dec79590aad674022727483797372dc352558a2010d954bc33ede2790351eda9",
+      "status": "match"
+    },
+    {
+      "register": "E_Provenance",
+      "historical_path_relative_to_Run_folder": "Inputdata/Hourly_Data_Senegal_v4.xlsx",
+      "registered_sha256": "fca786a4c36fad354a4e87c8cd9a8e4aa0270bd72673712f4b1f6c3e84862845",
+      "current_local_sha256": "fca786a4c36fad354a4e87c8cd9a8e4aa0270bd72673712f4b1f6c3e84862845",
+      "status": "match"
+    },
+    {
+      "register": "E_Provenance",
+      "historical_path_relative_to_Run_folder": "../models/senegal_case_study/OM4A_GENeSYS_MOD_Training/src/genesysmod_equ.jl",
+      "registered_sha256": "f9f43931e9f2b0032a684862a029022200d2c17b42188dfe27336077accaf5e0",
+      "current_local_sha256": "f9f43931e9f2b0032a684862a029022200d2c17b42188dfe27336077accaf5e0",
+      "status": "match"
+    },
+    {
+      "register": "E_Provenance",
+      "historical_path_relative_to_Run_folder": "../models/senegal_case_study/OM4A_GENeSYS_MOD_Training/src/genesysmod_bounds.jl",
+      "registered_sha256": "fa26973ba293df515291eacbf3b9746c3210acde5c8f4a0a8385f3fee5b8398f",
+      "current_local_sha256": "fa26973ba293df515291eacbf3b9746c3210acde5c8f4a0a8385f3fee5b8398f",
+      "status": "match"
+    },
+    {
+      "register": "C_Run_calage",
+      "historical_path_relative_to_Run_folder": "Results_BAU/244/output_capacity_Senegal_BAU_BAU_inv_run.csv",
+      "registered_sha256": "062e5378fa23ad9b4a2a7213d73bc27289f1dae9c3925fc02828b146dc79914a",
+      "current_local_sha256": "8b391c43c8f9ca17165f0f5d8aa27e5d2c9d180a6481dd3a78017c07224ef516",
+      "status": "changed"
+    },
+    {
+      "register": "C_Run_calage",
+      "historical_path_relative_to_Run_folder": "Results_BAU/244/output_annual_production_Senegal_BAU_BAU_inv_run.csv",
+      "registered_sha256": "ed80a101c05d5f3d76c40f952b5d5749bc3f8f03fb2df5abaf198e43435f50f6",
+      "current_local_sha256": "bca833426a7d83a5f4ab9d5ba9d4379b49087a18fb8dce17b395ef55b0b6a068",
+      "status": "changed"
+    },
+    {
+      "register": "C_Run_calage",
+      "historical_path_relative_to_Run_folder": "Results_BAU/244/Run_122_2026-11-03.log",
+      "registered_sha256": "ac7b33204a9caf8fa387182a383bc4dbdc16790ee249fff88f58619b84c61694",
+      "current_local_sha256": "a4473539120aee97c1b0cdf43701fa22a11e2943c61de108213644a56b3efc0f",
+      "status": "changed"
+    },
+    {
+      "register": "C_Run_calage",
+      "historical_path_relative_to_Run_folder": "Inputdata/input_senegal_base_year_2025_BAU.xlsx",
+      "registered_sha256": "ed9a12c1160d13073588d08007f997ecb3dc3ea1128df3f1f02efbd3e34ec08e",
+      "current_local_sha256": "b588ef520f2e158296389a2f202377c99142178682cd619589087036f43e8b8c",
+      "status": "changed"
+    }
+  ],
+  "initial_transcription_checks": [
+    {
+      "worksheet": "I_AFREC",
+      "historical_path_relative_to_project": "inputs/v1/calibration/industry/sources/afrec_industry_2022_ktoe.csv",
+      "sha256": "5865a60358ec5d794ad166d584b40a181ebc8774e17671dc9fd44bf4195257d3",
+      "matches_registered_initial_transcription": true
+    },
+    {
+      "worksheet": "I_Activite",
+      "historical_path_relative_to_project": "inputs/v1/calibration/industry/sources/ansd_activity_branches_2022_2025.csv",
+      "sha256": "9bfa4db3e2271f5589ceb52f61715b9f0b63454ef3c976ce8296b49e4f3eddbb",
+      "matches_registered_initial_transcription": true
+    },
+    {
+      "worksheet": "I_Controle_AIE",
+      "historical_path_relative_to_project": "inputs/v1/calibration/industry/sources/iea_country_profile_2022.csv",
+      "sha256": "4115bef805bb2c15d66f11c19e08bec6f17a73f64e9fdd467089e044edfd2788",
+      "matches_registered_initial_transcription": true
+    }
+  ],
+  "historical_balance": {
+    "archived_document": "bilan_energetique_fourni_historique.xlsx",
+    "historical_path_relative_to_project": "inputs/v1/calibration/industry/sources/Modèle BILAN_ENERGETIQUE 2022 .xlsx",
+    "sha256_matches": true,
+    "institutional_origin": "Not authenticated by this audit."
+  },
+  "reference_profile_checks": [
+    {
+      "sheet": "TS_LOAD",
+      "rows": 8760,
+      "columns": [
+        "HOUR",
+        "Dakar",
+        "Diourbel",
+        "Thies",
+        "LS",
+        "FKK",
+        "ZS",
+        "MTKK"
+      ],
+      "selected_values_match": true,
+      "comparison": "First 8760 rows and archived columns; numeric dtype differences ignored."
+    },
+    {
+      "sheet": "TS_PV_OPT",
+      "rows": 8760,
+      "columns": [
+        "HOUR",
+        "Dakar",
+        "Diourbel",
+        "Thies",
+        "LS",
+        "FKK",
+        "ZS",
+        "MTKK"
+      ],
+      "selected_values_match": true,
+      "comparison": "First 8760 rows and archived columns; numeric dtype differences ignored."
+    },
+    {
+      "sheet": "TS_WIND_ONSHORE_OPT",
+      "rows": 8760,
+      "columns": [
+        "HOUR",
+        "Dakar",
+        "Diourbel",
+        "Thies",
+        "LS",
+        "FKK",
+        "ZS",
+        "MTKK"
+      ],
+      "selected_values_match": true,
+      "comparison": "First 8760 rows and archived columns; numeric dtype differences ignored."
+    },
+    {
+      "sheet": "TS_HYDRO_ROR",
+      "rows": 8760,
+      "columns": [
+        "HOUR",
+        "Dakar",
+        "Diourbel",
+        "Thies",
+        "LS",
+        "FKK",
+        "ZS",
+        "MTKK"
+      ],
+      "selected_values_match": true,
+      "comparison": "First 8760 rows and archived columns; numeric dtype differences ignored."
+    }
+  ],
+  "limitations": [
+    "Current Run_folder calibration files differ from the archived snapshot; do not replace the snapshot with current run files.",
+    "The archived calibration predates later TER intensity and stock corrections.",
+    "The initial physical provenance of historical reference profiles remains unresolved despite their exact match to selected v4 cells.",
+    "Many statistical sources are transcriptions with source URLs; their full publications are not all bundled."
+  ]
+}

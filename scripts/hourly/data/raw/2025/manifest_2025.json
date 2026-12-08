@@ -1,0 +1,44 @@
+{
+  "year": 2025,
+  "atlite": "0.4.1",
+  "bounds": [
+    -18.536040818999936,
+    11.305606588000089,
+    -10.37777624499995,
+    17.691385397000047
+  ],
+  "pv_slope": 36.7,
+  "pv_azimuth": 180,
+  "onshore_turbine": "Vestas_V112_3MW",
+  "offshore_turbine": "Vestas_V164_7MW_offshore",
+  "files": {
+    "pv_inf_senegal_2025.csv": "77521f2ce1d52843e376d06bfb26368fcf6538d328518aa1cf14aa2669b0a486",
+    "pv_avg_senegal_2025.csv": "e814133ddc443204629c4dca3793a524d20efff294c752b44ad5aafcfc07330f",
+    "pv_opt_senegal_2025.csv": "db7c880cfb4b21ccc0bfe7df62ab2f981854e73fbbb4cde73fbb2273dd068e78",
+    "pv_horizontal_senegal_2025.csv": "3af1eac1165332db3a2529e8c7c6e587c4968945ea39e6351ceb6491a1ae4552",
+    "wind_onshore_inf_senegal_2025.csv": "25346b2a01635cd8b8f450179c46318d1db9513d8bd91f994152fd7d6e51d765",
+    "wind_onshore_avg_senegal_2025.csv": "9ed62089dc69345562518fa010c54fe73eb92ac6a57357a0b08ed38ceb50da2d",
+    "wind_onshore_opt_senegal_2025.csv": "0f949dad68f4da8c446b916c0421b45d625ae541c6fb5fcafdbc6d3585033423",
+    "wind_offshore_shallow_senegal_2025.csv": "624b240db574299e1c8b07aa64cccad44aeaae0c61e1a48e656b6403ad4676d2",
+    "wind_offshore_transitional_senegal_2025.csv": "b25cbcbbf5b80a3ef40e8c9e910d301d4f0ecc7e59e683bfe9f0afbafb9dad2a",
+    "wind_offshore_deep_senegal_2025.csv": "db566856f6e670512a769f436203c78ff7b68b5a0da1b7f7fb837d0d11dfabcf"
+  },
+  "small_region_average_fallback": {
+    "pv/SN-DK": {
+      "grid_points": 2,
+      "method": "Mean of all available grid points; no intermediate quantile class"
+    },
+    "wind_onshore/SN-DK": {
+      "grid_points": 2,
+      "method": "Mean of all available grid points; no intermediate quantile class"
+    }
+  },
+  "offshore_grid_points": {
+    "wind_offshore_shallow": 0,
+    "wind_offshore_transitional": 24,
+    "wind_offshore_deep": 99
+  },
+  "absent_spatial_domains": [
+    "wind_offshore_shallow"
+  ]
+}
