@@ -18,7 +18,8 @@
 !/outputs/
 !/outputs/**
 
-# English manuscript PDF only.
+# French and English manuscript PDFs.
+!/main_v2.pdf
 !/main_v2_en.pdf
 
 # Notebook checkpoints and Python caches are not source data.
