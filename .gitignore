@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/LICENSE
+!/README.md
 
 # Current analysis notebooks only; archives and generated assets stay local.
 !/analysis/
