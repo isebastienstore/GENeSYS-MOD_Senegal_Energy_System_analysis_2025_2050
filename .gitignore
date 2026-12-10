@@ -18,9 +18,7 @@
 !/outputs/
 !/outputs/**
 
-# French and English manuscript PDFs.
-!/main_v2.pdf
-!/main_v2_en.pdf
+# Manuscript sources and PDFs remain local.
 
 # Notebook checkpoints and Python caches are not source data.
 **/.ipynb_checkpoints/
